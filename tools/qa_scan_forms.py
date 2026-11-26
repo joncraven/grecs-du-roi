@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""qa_scan_forms.py — visual-class gates for t_8ad4e391 (π / πρὸς / ἦν).
+"""qa_scan_forms.py — visual-class gates for π / πρὸς / ἦν / σ / ς.
 
 These are silhouette tests against hb-view rasters, not qa_cursive shaping.
 They exist because six review rounds passed glyph names while πρὸς still
@@ -8,6 +8,8 @@ read as ω/œ and ἦν as a bare w.
   π     two-stem gateway (not varpi)
   πρ    italic æ: left a-curl sticks out past the left bowl; two holes
   ἦν    double-u with a two-hump wave sitting on the right bowl
+  σ/ς   t_dce75f19: lunate initial matches omicron x-height; final ς is
+        not a full-height C; ος ligature is nested (scan λόγος)
 
 Usage: python3 tools/qa_scan_forms.py
 """
@@ -229,6 +231,54 @@ def main() -> int:
                 check(len(peaks) >= 2,
                       "ἦν wave is two-hump (breathing+circumflex)",
                       f"peaks={len(peaks)} cap={cap:.1f}")
+
+    # --- σ / ς (t_dce75f19): scan σκοτίᾳ + λόγος -----------------------------
+    check(shape_names("σκοτίᾳ")[0] == "lunateSigma",
+          "shape σκοτίᾳ starts with lunateSigma", str(shape_names("σκοτίᾳ")))
+    check(shape_names("λόγος")[-1] == "omicronsigma",
+          "shape λόγος ends with omicronsigma", str(shape_names("λόγος")))
+    check(shape_names("ς") == ["sigma.cursive"],
+          "shape ς = [sigma.cursive]", str(shape_names("ς")))
+    estin = shape_names("ἐστὶν")
+    check("sigma.medial" in estin,
+          "shape ἐστὶν uses sigma.medial", str(estin))
+    check(not any("uni03C2" in n for n in estin),
+          "shape ἐστὶν is not a letter+ς ligature", str(estin))
+
+    o_bb = ink_bbox(ink_mask(hb_png("ο", 180)))
+    s_bb = ink_bbox(ink_mask(hb_png("σ", 180)))
+    f_bb = ink_bbox(ink_mask(hb_png("ς", 180)))
+    os_bb = ink_bbox(ink_mask(hb_png("ος", 180)))
+    check(o_bb is not None and s_bb is not None and f_bb is not None,
+          "ο / σ / ς have ink")
+    if o_bb and s_bb:
+        oh = o_bb[3] - o_bb[1] + 1
+        sh = s_bb[3] - s_bb[1] + 1
+        sw = s_bb[2] - s_bb[0] + 1
+        check(0.70 * oh <= sh <= 1.18 * oh,
+              "initial σ x-height matches omicron (not a tall Latin C)",
+              f"σh={sh} οh={oh}")
+        check(sw <= sh * 0.95,
+              "initial σ is a compact c (not a wide Latin C)",
+              f"σw={sw} σh={sh}")
+    if o_bb and f_bb:
+        oh = o_bb[3] - o_bb[1] + 1
+        fh = f_bb[3] - f_bb[1] + 1
+        check(fh <= 1.55 * oh,
+              "final ς is x-height plus a tail, not a second full letter",
+              f"ςh={fh} οh={oh}")
+        # descender: ς must drop below isolated σ (the live KO's better ς)
+        if s_bb:
+            sh = s_bb[3] - s_bb[1] + 1
+            check(fh >= sh * 1.08,
+                  "final ς has a descending tail (not the same c as σ)",
+                  f"ςh={fh} σh={sh}")
+    if o_bb and os_bb:
+        ow = o_bb[2] - o_bb[0] + 1
+        osw = os_bb[2] - os_bb[0] + 1
+        check(osw <= ow * 1.58,
+              "ος ligature is nested/compact (scan λόγος), not o + full C",
+              f"οςw={osw} οw={ow}")
 
     print()
     if FAILS:

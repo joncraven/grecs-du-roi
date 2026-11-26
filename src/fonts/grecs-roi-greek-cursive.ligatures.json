@@ -2,7 +2,7 @@
   "engine": "tools/ligature_engine.py",
   "overlap": 0.05,
   "cap": 150,
-  "projected_word_coverage": 97.25,
+  "projected_word_coverage": 96.38,
   "ligatures": [
     {
       "seq": "ον",
@@ -125,16 +125,6 @@
       "rules": 1
     },
     {
-      "seq": "ης",
-      "glyph": "lig2_eta_uni03C2",
-      "parts": [
-        "eta",
-        "uni03C2"
-      ],
-      "advance": 881,
-      "rules": 2
-    },
-    {
       "seq": "ὸς",
       "glyph": "lig2_uni1F78_uni03C2",
       "parts": [
@@ -145,14 +135,14 @@
       "rules": 2
     },
     {
-      "seq": "ας",
-      "glyph": "lig2_alpha_uni03C2",
+      "seq": "κα",
+      "glyph": "lig2_kappa_alpha",
       "parts": [
-        "alpha",
-        "uni03C2"
+        "kappa",
+        "alpha"
       ],
-      "advance": 1003,
-      "rules": 2
+      "advance": 1061,
+      "rules": 1
     },
     {
       "seq": "ιν",
@@ -196,26 +186,6 @@
       "rules": 1
     },
     {
-      "seq": "τ᾽",
-      "glyph": "lig2_tau_uni1FBD",
-      "parts": [
-        "tau",
-        "uni1FBD"
-      ],
-      "advance": 685,
-      "rules": 1
-    },
-    {
-      "seq": "ες",
-      "glyph": "lig2_epsilon_uni03C2",
-      "parts": [
-        "epsilon",
-        "uni03C2"
-      ],
-      "advance": 905,
-      "rules": 2
-    },
-    {
       "seq": "πα",
       "glyph": "lig2_pi_alpha",
       "parts": [
@@ -226,43 +196,13 @@
       "rules": 1
     },
     {
-      "seq": "ὲν",
-      "glyph": "lig2_uni1F72_nu",
-      "parts": [
-        "uni1F72",
-        "nu"
-      ],
-      "advance": 912,
-      "rules": 1
-    },
-    {
-      "seq": "σε",
-      "glyph": "lig2_sigma_epsilon",
-      "parts": [
-        "sigma",
-        "epsilon"
-      ],
-      "advance": 1042,
-      "rules": 2
-    },
-    {
-      "seq": "ερ",
-      "glyph": "lig2_epsilon_rho",
-      "parts": [
-        "epsilon",
-        "rho"
-      ],
-      "advance": 979,
-      "rules": 1
-    },
-    {
-      "seq": "τα",
-      "glyph": "lig2_tau_alpha",
+      "seq": "τ᾽",
+      "glyph": "lig2_tau_uni1FBD",
       "parts": [
         "tau",
-        "alpha"
+        "uni1FBD"
       ],
-      "advance": 1120,
+      "advance": 685,
       "rules": 1
     },
     {
@@ -276,6 +216,16 @@
       "rules": 1
     },
     {
+      "seq": "ὲν",
+      "glyph": "lig2_uni1F72_nu",
+      "parts": [
+        "uni1F72",
+        "nu"
+      ],
+      "advance": 912,
+      "rules": 1
+    },
+    {
       "seq": "ἐπ",
       "glyph": "lig2_uni1F10_pi",
       "parts": [
@@ -286,23 +236,33 @@
       "rules": 1
     },
     {
-      "seq": "ῶν",
-      "glyph": "lig2_uni1FF6_nu",
+      "seq": "να",
+      "glyph": "lig2_nu_alpha",
       "parts": [
-        "uni1FF6",
-        "nu"
+        "nu",
+        "alpha"
       ],
-      "advance": 1118,
+      "advance": 1068,
       "rules": 1
     },
     {
-      "seq": "ῆς",
-      "glyph": "lig2_uni1FC6_uni03C2",
+      "seq": "ερ",
+      "glyph": "lig2_epsilon_rho",
       "parts": [
-        "uni1FC6",
-        "uni03C2"
+        "epsilon",
+        "rho"
       ],
-      "advance": 868,
+      "advance": 979,
+      "rules": 1
+    },
+    {
+      "seq": "σε",
+      "glyph": "lig2_sigma_epsilon",
+      "parts": [
+        "sigma",
+        "epsilon"
+      ],
+      "advance": 1042,
       "rules": 2
     },
     {
@@ -316,13 +276,33 @@
       "rules": 1
     },
     {
-      "seq": "με",
-      "glyph": "lig2_uni03BC_epsilon",
+      "seq": "τα",
+      "glyph": "lig2_tau_alpha",
       "parts": [
-        "uni03BC",
-        "epsilon"
+        "tau",
+        "alpha"
       ],
-      "advance": 1124,
+      "advance": 1120,
+      "rules": 1
+    },
+    {
+      "seq": "ῶν",
+      "glyph": "lig2_uni1FF6_nu",
+      "parts": [
+        "uni1FF6",
+        "nu"
+      ],
+      "advance": 1118,
+      "rules": 1
+    },
+    {
+      "seq": "ρη",
+      "glyph": "lig2_rho_eta",
+      "parts": [
+        "rho",
+        "eta"
+      ],
+      "advance": 950,
       "rules": 1
     },
     {
@@ -333,6 +313,16 @@
         "uni1F31"
       ],
       "advance": 707,
+      "rules": 1
+    },
+    {
+      "seq": "με",
+      "glyph": "lig2_uni03BC_epsilon",
+      "parts": [
+        "uni03BC",
+        "epsilon"
+      ],
+      "advance": 1124,
       "rules": 1
     },
     {
@@ -356,23 +346,23 @@
       "rules": 1
     },
     {
-      "seq": "να",
-      "glyph": "lig2_nu_alpha",
+      "seq": "δε",
+      "glyph": "lig2_delta_epsilon",
       "parts": [
-        "nu",
-        "alpha"
+        "delta",
+        "epsilon"
       ],
-      "advance": 1068,
+      "advance": 1079,
       "rules": 1
     },
     {
-      "seq": "τὰ",
-      "glyph": "lig2_tau_uni1F70",
+      "seq": "λα",
+      "glyph": "lig2_lambda_alpha",
       "parts": [
-        "tau",
-        "uni1F70"
+        "lambda",
+        "alpha"
       ],
-      "advance": 1120,
+      "advance": 1205,
       "rules": 1
     },
     {
@@ -396,6 +386,16 @@
       "rules": 1
     },
     {
+      "seq": "ρε",
+      "glyph": "lig2_rho_epsilon",
+      "parts": [
+        "rho",
+        "epsilon"
+      ],
+      "advance": 975,
+      "rules": 1
+    },
+    {
       "seq": "ἐκ",
       "glyph": "lig2_uni1F10_kappa",
       "parts": [
@@ -403,6 +403,16 @@
         "kappa"
       ],
       "advance": 917,
+      "rules": 1
+    },
+    {
+      "seq": "νη",
+      "glyph": "lig2_nu_eta",
+      "parts": [
+        "nu",
+        "eta"
+      ],
+      "advance": 939,
       "rules": 1
     },
     {
@@ -416,6 +426,16 @@
       "rules": 1
     },
     {
+      "seq": "τὰ",
+      "glyph": "lig2_tau_uni1F70",
+      "parts": [
+        "tau",
+        "uni1F70"
+      ],
+      "advance": 1120,
+      "rules": 1
+    },
+    {
       "seq": "τί",
       "glyph": "lig2_tau_iotatonos",
       "parts": [
@@ -426,14 +446,14 @@
       "rules": 1
     },
     {
-      "seq": "λα",
-      "glyph": "lig2_lambda_alpha",
+      "seq": "σα",
+      "glyph": "lig2_sigma_alpha",
       "parts": [
-        "lambda",
+        "sigma",
         "alpha"
       ],
-      "advance": 1205,
-      "rules": 1
+      "advance": 1146,
+      "rules": 2
     },
     {
       "seq": "ἦν",
@@ -443,16 +463,6 @@
         "nu"
       ],
       "advance": 939,
-      "rules": 1
-    },
-    {
-      "seq": "κα",
-      "glyph": "lig2_kappa_alpha",
-      "parts": [
-        "kappa",
-        "alpha"
-      ],
-      "advance": 1061,
       "rules": 1
     },
     {
@@ -486,44 +496,14 @@
       "rules": 1
     },
     {
-      "seq": "σσ",
-      "glyph": "lig2_sigma_sigma",
+      "seq": "λε",
+      "glyph": "lig2_lambda_epsilon",
       "parts": [
-        "sigma",
-        "sigma"
+        "lambda",
+        "epsilon"
       ],
-      "advance": 1176,
-      "rules": 4
-    },
-    {
-      "seq": "ρη",
-      "glyph": "lig2_rho_eta",
-      "parts": [
-        "rho",
-        "eta"
-      ],
-      "advance": 950,
+      "advance": 1101,
       "rules": 1
-    },
-    {
-      "seq": "μα",
-      "glyph": "lig2_uni03BC_alpha",
-      "parts": [
-        "uni03BC",
-        "alpha"
-      ],
-      "advance": 1228,
-      "rules": 1
-    },
-    {
-      "seq": "ὡς",
-      "glyph": "lig2_uni1F61_uni03C2",
-      "parts": [
-        "uni1F61",
-        "uni03C2"
-      ],
-      "advance": 1055,
-      "rules": 2
     },
     {
       "seq": "δι",
@@ -536,16 +516,6 @@
       "rules": 1
     },
     {
-      "seq": "λε",
-      "glyph": "lig2_lambda_epsilon",
-      "parts": [
-        "lambda",
-        "epsilon"
-      ],
-      "advance": 1101,
-      "rules": 1
-    },
-    {
       "seq": "μέ",
       "glyph": "lig2_uni03BC_epsilontonos",
       "parts": [
@@ -553,6 +523,16 @@
         "epsilontonos"
       ],
       "advance": 1139,
+      "rules": 1
+    },
+    {
+      "seq": "μα",
+      "glyph": "lig2_uni03BC_alpha",
+      "parts": [
+        "uni03BC",
+        "alpha"
+      ],
+      "advance": 1228,
       "rules": 1
     },
     {
@@ -576,33 +556,53 @@
       "rules": 1
     },
     {
-      "seq": "ρε",
-      "glyph": "lig2_rho_epsilon",
-      "parts": [
-        "rho",
-        "epsilon"
-      ],
-      "advance": 975,
-      "rules": 1
-    },
-    {
-      "seq": "δε",
-      "glyph": "lig2_delta_epsilon",
+      "seq": "δα",
+      "glyph": "lig2_delta_alpha",
       "parts": [
         "delta",
-        "epsilon"
+        "alpha"
       ],
-      "advance": 1079,
+      "advance": 1183,
       "rules": 1
     },
     {
-      "seq": "θι",
-      "glyph": "lig2_theta_iota",
+      "seq": "σι",
+      "glyph": "lig2_sigma_iota",
       "parts": [
-        "theta",
+        "sigma",
         "iota"
       ],
-      "advance": 1099,
+      "advance": 854,
+      "rules": 2
+    },
+    {
+      "seq": "ρυ",
+      "glyph": "lig2_rho_upsilon",
+      "parts": [
+        "rho",
+        "upsilon"
+      ],
+      "advance": 1020,
+      "rules": 1
+    },
+    {
+      "seq": "λη",
+      "glyph": "lig2_lambda_eta",
+      "parts": [
+        "lambda",
+        "eta"
+      ],
+      "advance": 1076,
+      "rules": 1
+    },
+    {
+      "seq": "ἀν",
+      "glyph": "lig2_uni1F00_nu",
+      "parts": [
+        "uni1F00",
+        "nu"
+      ],
+      "advance": 1062,
       "rules": 1
     },
     {
@@ -616,23 +616,13 @@
       "rules": 1
     },
     {
-      "seq": "ρυ",
-      "glyph": "lig2_rho_upsilon",
+      "seq": "ὑπ",
+      "glyph": "lig2_uni1F51_pi",
       "parts": [
-        "rho",
-        "upsilon"
+        "uni1F51",
+        "pi"
       ],
-      "advance": 1020,
-      "rules": 1
-    },
-    {
-      "seq": "ἀν",
-      "glyph": "lig2_uni1F00_nu",
-      "parts": [
-        "uni1F00",
-        "nu"
-      ],
-      "advance": 1062,
+      "advance": 950,
       "rules": 1
     },
     {
@@ -666,24 +656,24 @@
       "rules": 1
     },
     {
-      "seq": "ὑπ",
-      "glyph": "lig2_uni1F51_pi",
+      "seq": "θι",
+      "glyph": "lig2_theta_iota",
       "parts": [
-        "uni1F51",
-        "pi"
+        "theta",
+        "iota"
       ],
-      "advance": 950,
+      "advance": 1099,
       "rules": 1
     },
     {
-      "seq": "σι",
-      "glyph": "lig2_sigma_iota",
+      "seq": "νε",
+      "glyph": "lig2_nu_epsilon",
       "parts": [
-        "sigma",
-        "iota"
+        "nu",
+        "epsilon"
       ],
-      "advance": 854,
-      "rules": 2
+      "advance": 964,
+      "rules": 1
     },
     {
       "seq": "νῦν",
@@ -697,6 +687,16 @@
       "rules": 1
     },
     {
+      "seq": "λῆ",
+      "glyph": "lig2_lambda_uni1FC6",
+      "parts": [
+        "lambda",
+        "uni1FC6"
+      ],
+      "advance": 1062,
+      "rules": 1
+    },
+    {
       "seq": "πω",
       "glyph": "lig2_pi_omega",
       "parts": [
@@ -704,6 +704,16 @@
         "omega"
       ],
       "advance": 1070,
+      "rules": 1
+    },
+    {
+      "seq": "δη",
+      "glyph": "lig2_delta_eta",
+      "parts": [
+        "delta",
+        "eta"
+      ],
+      "advance": 1054,
       "rules": 1
     },
     {
@@ -758,6 +768,16 @@
       "rules": 1
     },
     {
+      "seq": "τῆ",
+      "glyph": "lig2_tau_uni1FC6",
+      "parts": [
+        "tau",
+        "uni1FC6"
+      ],
+      "advance": 977,
+      "rules": 1
+    },
+    {
       "seq": "ἐξ",
       "glyph": "lig2_uni1F10_xi",
       "parts": [
@@ -768,44 +788,34 @@
       "rules": 1
     },
     {
-      "seq": "άρ",
-      "glyph": "lig2_alphatonos_rho",
+      "seq": "ἐμ",
+      "glyph": "lig2_uni1F10_uni03BC",
       "parts": [
-        "alphatonos",
-        "rho"
+        "uni1F10",
+        "uni03BC"
       ],
-      "advance": 1080,
+      "advance": 1092,
       "rules": 1
     },
     {
-      "seq": "φί",
-      "glyph": "lig2_phi_iotatonos",
+      "seq": "λυ",
+      "glyph": "lig2_lambda_upsilon",
       "parts": [
-        "phi",
-        "iotatonos"
+        "lambda",
+        "upsilon"
       ],
-      "advance": 1021,
+      "advance": 1146,
       "rules": 1
     },
     {
-      "seq": "δα",
-      "glyph": "lig2_delta_alpha",
+      "seq": "ρέ",
+      "glyph": "lig2_rho_epsilontonos",
       "parts": [
-        "delta",
-        "alpha"
+        "rho",
+        "epsilontonos"
       ],
-      "advance": 1183,
+      "advance": 990,
       "rules": 1
-    },
-    {
-      "seq": "ᾶς",
-      "glyph": "lig2_uni1FB6_uni03C2",
-      "parts": [
-        "uni1FB6",
-        "uni03C2"
-      ],
-      "advance": 998,
-      "rules": 2
     },
     {
       "seq": "μή",
@@ -828,13 +838,13 @@
       "rules": 1
     },
     {
-      "seq": "κ᾽",
-      "glyph": "lig2_kappa_uni1FBD",
+      "seq": "ἡμ",
+      "glyph": "lig2_uni1F21_uni03BC",
       "parts": [
-        "kappa",
-        "uni1FBD"
+        "uni1F21",
+        "uni03BC"
       ],
-      "advance": 626,
+      "advance": 1098,
       "rules": 1
     },
     {
@@ -848,23 +858,23 @@
       "rules": 1
     },
     {
-      "seq": "ὰς",
-      "glyph": "lig2_uni1F70_uni03C2",
+      "seq": "άρ",
+      "glyph": "lig2_alphatonos_rho",
       "parts": [
-        "uni1F70",
-        "uni03C2"
+        "alphatonos",
+        "rho"
       ],
-      "advance": 1003,
-      "rules": 2
+      "advance": 1080,
+      "rules": 1
     },
     {
-      "seq": "ρέ",
-      "glyph": "lig2_rho_epsilontonos",
+      "seq": "θα",
+      "glyph": "lig2_theta_alpha",
       "parts": [
-        "rho",
-        "epsilontonos"
+        "theta",
+        "alpha"
       ],
-      "advance": 990,
+      "advance": 1391,
       "rules": 1
     },
     {
@@ -886,16 +896,6 @@
       ],
       "advance": 832,
       "rules": 1
-    },
-    {
-      "seq": "ὣς",
-      "glyph": "lig2_uni1F63_uni03C2",
-      "parts": [
-        "uni1F63",
-        "uni03C2"
-      ],
-      "advance": 1056,
-      "rules": 2
     },
     {
       "seq": "οἳ",
@@ -928,24 +928,14 @@
       "rules": 2
     },
     {
-      "seq": "ἐς",
-      "glyph": "lig2_uni1F10_uni03C2",
+      "seq": "άκ",
+      "glyph": "lig2_alphatonos_kappa",
       "parts": [
-        "uni1F10",
-        "uni03C2"
+        "alphatonos",
+        "kappa"
       ],
-      "advance": 862,
-      "rules": 2
-    },
-    {
-      "seq": "ῶς",
-      "glyph": "lig2_uni1FF6_uni03C2",
-      "parts": [
-        "uni1FF6",
-        "uni03C2"
-      ],
-      "advance": 1056,
-      "rules": 2
+      "advance": 1061,
+      "rules": 1
     },
     {
       "seq": "Δι",
@@ -968,26 +958,6 @@
       "rules": 1
     },
     {
-      "seq": "ἐμ",
-      "glyph": "lig2_uni1F10_uni03BC",
-      "parts": [
-        "uni1F10",
-        "uni03BC"
-      ],
-      "advance": 1092,
-      "rules": 1
-    },
-    {
-      "seq": "δη",
-      "glyph": "lig2_delta_eta",
-      "parts": [
-        "delta",
-        "eta"
-      ],
-      "advance": 1054,
-      "rules": 1
-    },
-    {
       "seq": "σω",
       "glyph": "lig2_sigma_omega",
       "parts": [
@@ -998,6 +968,16 @@
       "rules": 2
     },
     {
+      "seq": "κέ",
+      "glyph": "lig2_kappa_epsilontonos",
+      "parts": [
+        "kappa",
+        "epsilontonos"
+      ],
+      "advance": 972,
+      "rules": 1
+    },
+    {
       "seq": "υρ",
       "glyph": "lig2_upsilon_rho",
       "parts": [
@@ -1005,6 +985,16 @@
         "rho"
       ],
       "advance": 1021,
+      "rules": 1
+    },
+    {
+      "seq": "ία",
+      "glyph": "lig2_iotatonos_alpha",
+      "parts": [
+        "iotatonos",
+        "alpha"
+      ],
+      "advance": 847,
       "rules": 1
     },
     {
@@ -1018,35 +1008,25 @@
       "rules": 1
     },
     {
-      "seq": "κλ",
-      "glyph": "lig2_kappa_lambda",
+      "seq": "τη",
+      "glyph": "lig2_tau_eta",
       "parts": [
-        "kappa",
-        "lambda"
-      ],
-      "advance": 1153,
-      "rules": 1
-    },
-    {
-      "seq": "νη",
-      "glyph": "lig2_nu_eta",
-      "parts": [
-        "nu",
+        "tau",
         "eta"
       ],
-      "advance": 939,
+      "advance": 991,
       "rules": 1
     },
     {
-      "seq": "ΦΙΣΜ",
-      "glyph": "lig2_Phi_Iota_Sigma_Mu",
+      "seq": "ΗΦΙΣ",
+      "glyph": "lig2_Eta_Phi_Iota_Sigma",
       "parts": [
+        "Eta",
         "Phi",
         "Iota",
-        "Sigma",
-        "Mu"
+        "Sigma"
       ],
-      "advance": 2557,
+      "advance": 2386,
       "rules": 1
     },
     {
@@ -1061,17 +1041,6 @@
       "rules": 1
     },
     {
-      "seq": "μῖν",
-      "glyph": "lig2_uni03BC_uni1FD6_nu",
-      "parts": [
-        "uni03BC",
-        "uni1FD6",
-        "nu"
-      ],
-      "advance": 1447,
-      "rules": 1
-    },
-    {
       "seq": "αἵ",
       "glyph": "lig2_alpha_uni1F35",
       "parts": [
@@ -1079,16 +1048,6 @@
         "uni1F35"
       ],
       "advance": 830,
-      "rules": 1
-    },
-    {
-      "seq": "ὕτ",
-      "glyph": "lig2_uni1F55_tau",
-      "parts": [
-        "uni1F55",
-        "tau"
-      ],
-      "advance": 1065,
       "rules": 1
     },
     {
@@ -1112,33 +1071,13 @@
       "rules": 2
     },
     {
-      "seq": "ῃς",
-      "glyph": "lig2_uni1FC3_uni03C2",
+      "seq": "φῶ",
+      "glyph": "lig2_phi_uni1FF6",
       "parts": [
-        "uni1FC3",
-        "uni03C2"
+        "phi",
+        "uni1FF6"
       ],
-      "advance": 879,
-      "rules": 2
-    },
-    {
-      "seq": "ὺν",
-      "glyph": "lig2_uni1F7A_nu",
-      "parts": [
-        "uni1F7A",
-        "nu"
-      ],
-      "advance": 1008,
-      "rules": 1
-    },
-    {
-      "seq": "ἕν",
-      "glyph": "lig2_uni1F15_nu",
-      "parts": [
-        "uni1F15",
-        "nu"
-      ],
-      "advance": 911,
+      "advance": 1361,
       "rules": 1
     },
     {
@@ -1152,13 +1091,13 @@
       "rules": 1
     },
     {
-      "seq": "τά",
-      "glyph": "lig2_tau_alphatonos",
+      "seq": "πη",
+      "glyph": "lig2_pi_eta",
       "parts": [
-        "tau",
-        "alphatonos"
+        "pi",
+        "eta"
       ],
-      "advance": 1123,
+      "advance": 883,
       "rules": 1
     },
     {
@@ -1172,6 +1111,36 @@
       "rules": 1
     },
     {
+      "seq": "αἰ",
+      "glyph": "lig2_alpha_uni1F30",
+      "parts": [
+        "alpha",
+        "uni1F30"
+      ],
+      "advance": 825,
+      "rules": 1
+    },
+    {
+      "seq": "φί",
+      "glyph": "lig2_phi_iotatonos",
+      "parts": [
+        "phi",
+        "iotatonos"
+      ],
+      "advance": 1021,
+      "rules": 1
+    },
+    {
+      "seq": "ση",
+      "glyph": "lig2_sigma_eta",
+      "parts": [
+        "sigma",
+        "eta"
+      ],
+      "advance": 1017,
+      "rules": 2
+    },
+    {
       "seq": "φι",
       "glyph": "lig2_phi_iota",
       "parts": [
@@ -1182,24 +1151,34 @@
       "rules": 1
     },
     {
-      "seq": "κέ",
-      "glyph": "lig2_kappa_epsilontonos",
+      "seq": "υκ",
+      "glyph": "lig2_upsilon_kappa",
       "parts": [
-        "kappa",
-        "epsilontonos"
+        "upsilon",
+        "kappa"
       ],
-      "advance": 972,
+      "advance": 1002,
       "rules": 1
     },
     {
-      "seq": "σα",
-      "glyph": "lig2_sigma_alpha",
+      "seq": "μη",
+      "glyph": "lig2_uni03BC_eta",
       "parts": [
-        "sigma",
-        "alpha"
+        "uni03BC",
+        "eta"
       ],
-      "advance": 1146,
-      "rules": 2
+      "advance": 1099,
+      "rules": 1
+    },
+    {
+      "seq": "κλ",
+      "glyph": "lig2_kappa_lambda",
+      "parts": [
+        "kappa",
+        "lambda"
+      ],
+      "advance": 1153,
+      "rules": 1
     },
     {
       "seq": "ἔφη",
@@ -1231,16 +1210,6 @@
       ],
       "advance": 1030,
       "rules": 1
-    },
-    {
-      "seq": "ὥς",
-      "glyph": "lig2_uni1F65_uni03C2",
-      "parts": [
-        "uni1F65",
-        "uni03C2"
-      ],
-      "advance": 1053,
-      "rules": 2
     },
     {
       "seq": "ὃν",
@@ -1280,6 +1249,16 @@
         "uni1FF3"
       ],
       "advance": 1329,
+      "rules": 1
+    },
+    {
+      "seq": "θὺ",
+      "glyph": "lig2_theta_uni1F7A",
+      "parts": [
+        "theta",
+        "uni1F7A"
+      ],
+      "advance": 1331,
       "rules": 1
     },
     {
@@ -1323,16 +1302,6 @@
       "rules": 1
     },
     {
-      "seq": "ὺς",
-      "glyph": "lig2_uni1F7A_uni03C2",
-      "parts": [
-        "uni1F7A",
-        "uni03C2"
-      ],
-      "advance": 946,
-      "rules": 2
-    },
-    {
       "seq": "μῳ",
       "glyph": "lig2_uni03BC_uni1FF3",
       "parts": [
@@ -1353,6 +1322,26 @@
       "rules": 1
     },
     {
+      "seq": "ἕν",
+      "glyph": "lig2_uni1F15_nu",
+      "parts": [
+        "uni1F15",
+        "nu"
+      ],
+      "advance": 911,
+      "rules": 1
+    },
+    {
+      "seq": "σφ",
+      "glyph": "lig2_sigma_phi",
+      "parts": [
+        "sigma",
+        "phi"
+      ],
+      "advance": 1345,
+      "rules": 2
+    },
+    {
       "seq": "σέ",
       "glyph": "lig2_sigma_epsilontonos",
       "parts": [
@@ -1363,84 +1352,76 @@
       "rules": 2
     },
     {
-      "seq": "γν",
-      "glyph": "lig2_gamma_nu",
+      "seq": "ργ",
+      "glyph": "lig2_rho_gamma",
       "parts": [
-        "gamma",
-        "nu"
+        "rho",
+        "gamma"
       ],
-      "advance": 1124,
+      "advance": 1141,
       "rules": 1
     },
     {
-      "seq": "ήν",
-      "glyph": "lig2_etatonos_nu",
+      "seq": "τά",
+      "glyph": "lig2_tau_alphatonos",
       "parts": [
-        "etatonos",
-        "nu"
+        "tau",
+        "alphatonos"
       ],
-      "advance": 944,
+      "advance": 1123,
       "rules": 1
     },
     {
-      "seq": "αἰ",
-      "glyph": "lig2_alpha_uni1F30",
+      "seq": "τω",
+      "glyph": "lig2_tau_omega",
       "parts": [
-        "alpha",
-        "uni1F30"
+        "tau",
+        "omega"
       ],
-      "advance": 825,
+      "advance": 1178,
       "rules": 1
     },
     {
-      "seq": "υκ",
-      "glyph": "lig2_upsilon_kappa",
+      "seq": "θο",
+      "glyph": "lig2_theta_omicron",
       "parts": [
-        "upsilon",
-        "kappa"
+        "theta",
+        "omicron"
       ],
-      "advance": 1002,
+      "advance": 1260,
       "rules": 1
     },
     {
-      "seq": "ία",
-      "glyph": "lig2_iotatonos_alpha",
+      "seq": "δρ",
+      "glyph": "lig2_delta_rho",
       "parts": [
-        "iotatonos",
+        "delta",
+        "rho"
+      ],
+      "advance": 1143,
+      "rules": 1
+    },
+    {
+      "seq": "χα",
+      "glyph": "lig2_chi_alpha",
+      "parts": [
+        "chi",
         "alpha"
       ],
-      "advance": 847,
+      "advance": 1217,
       "rules": 1
     },
     {
-      "seq": "γα",
-      "glyph": "lig2_gamma_alpha",
+      "seq": "ὑμῖν",
+      "glyph": "lig2_uni1F51_uni03BC_uni1FD6_nu",
       "parts": [
-        "gamma",
-        "alpha"
+        "uni1F51",
+        "uni03BC",
+        "uni1FD6",
+        "nu"
       ],
-      "advance": 1176,
+      "advance": 1936,
       "rules": 1
-    },
-    {
-      "seq": "ις",
-      "glyph": "lig2_iota_uni03C2",
-      "parts": [
-        "iota",
-        "uni03C2"
-      ],
-      "advance": 726,
-      "rules": 2
-    },
-    {
-      "seq": "σθ",
-      "glyph": "lig2_sigma_theta",
-      "parts": [
-        "sigma",
-        "theta"
-      ],
-      "advance": 1434,
-      "rules": 2
     },
     {
       "seq": "νέᾳ",
@@ -1487,6 +1468,17 @@
       "rules": 1
     },
     {
+      "seq": "ὠκὺ",
+      "glyph": "lig2_uni1F60_kappa_uni1F7A",
+      "parts": [
+        "uni1F60",
+        "kappa",
+        "uni1F7A"
+      ],
+      "advance": 1601,
+      "rules": 1
+    },
+    {
       "seq": "ζωὴ",
       "glyph": "lig2_zeta_omega_uni1F74",
       "parts": [
@@ -1509,13 +1501,24 @@
       "rules": 1
     },
     {
+      "seq": "υχὰ",
+      "glyph": "lig2_upsilon_chi_uni1F70",
+      "parts": [
+        "upsilon",
+        "chi",
+        "uni1F70"
+      ],
+      "advance": 1705,
+      "rules": 1
+    },
+    {
       "seq": "όσ",
       "glyph": "omicronsigma.tonos",
       "parts": [
         "omicrontonos",
         "sigma"
       ],
-      "advance": 1023,
+      "advance": 572,
       "punchlist": true
     },
     {
@@ -1525,7 +1528,7 @@
         "uni1F7C",
         "sigma"
       ],
-      "advance": 1023,
+      "advance": 572,
       "punchlist": true
     },
     {

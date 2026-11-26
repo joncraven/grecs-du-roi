@@ -212,3 +212,99 @@ def alt_eta_nu_marks():
         ((355, 372), (395, 455), (448, 442), (492, 375)),
         ((492, 375), (540, 460), (592, 440), (638, 348)),
     ], radius=14.0, n=20)
+
+
+def _ell_pt(cx, cy, rx, ry, a):
+    return (cx + rx * math.cos(a), cy + ry * math.sin(a))
+
+
+def _ell_arc_cubics(cx, cy, rx, ry, a0, a1):
+    """Ellipse arc a0→a1 (radians). Positive sweep is CCW."""
+    da = a1 - a0
+    while da > math.pi * 2:
+        da -= math.pi * 2
+    while da <= 0:
+        da += math.pi * 2
+    n = max(1, int(math.ceil(da / (math.pi / 2) - 1e-9)))
+    segs = []
+    for i in range(n):
+        t0 = a0 + da * i / n
+        t1 = a0 + da * (i + 1) / n
+        d = t1 - t0
+        k = 4.0 / 3.0 * math.tan(d / 4.0)
+        p0 = _ell_pt(cx, cy, rx, ry, t0)
+        p3 = _ell_pt(cx, cy, rx, ry, t1)
+        p1 = (p0[0] + k * (-rx * math.sin(t0)), p0[1] + k * (ry * math.cos(t0)))
+        p2 = (p3[0] - k * (-rx * math.sin(t1)), p3[1] - k * (ry * math.cos(t1)))
+        segs.append((p0, p1, p2, p3))
+    return segs
+
+
+def _lip_cubic(a, b, east=14.0):
+    """Outer→inner lip: slight east bulge, not a ball cap (thicken clubs those)."""
+    mx, my = (a[0] + b[0]) / 2.0, (a[1] + b[1]) / 2.0
+    return (a,
+            (a[0] * 0.4 + mx * 0.6 + east, a[1] * 0.4 + my * 0.6),
+            (b[0] * 0.4 + mx * 0.6 + east, b[1] * 0.4 + my * 0.6),
+            b)
+
+
+def _lunate_bowl(cx=128.0, cy=198.0, rx=96.0, ry=168.0, inner=0.62,
+                 bite_c_deg=-8.0, bite_h_deg=52.0):
+    """Even-odd open-right c. Upright; caller slants.
+
+    Sized to the restored final-ς bowl (compact italic c, not a Latin C).
+    ~104° bite — closed enough to match ς, open enough to read as ϲ.
+    """
+    irx, iry = rx * inner, ry * inner
+    bite_c = math.radians(bite_c_deg)
+    bite_h = math.radians(bite_h_deg)
+    a_hi = bite_c + bite_h
+    a_lo = bite_c - bite_h + 2.0 * math.pi
+    segs = []
+    segs.extend(_ell_arc_cubics(cx, cy, rx, ry, a_hi, a_lo))
+    o_lo = segs[-1][3]
+    i_lo = _ell_pt(cx, cy, irx, iry, a_lo)
+    segs.append(_lip_cubic(o_lo, i_lo, east=12.0))
+    inner_arc = _ell_arc_cubics(cx, cy, irx, iry, a_hi, a_lo)
+    for p0, p1, p2, p3 in reversed(inner_arc):
+        segs.append((p3, p2, p1, p0))
+    i_hi = segs[-1][3]
+    o_hi = _ell_pt(cx, cy, rx, ry, a_hi)
+    segs.append(_lip_cubic(i_hi, o_hi, east=12.0))
+    ops = [("moveTo", segs[0][0])]
+    for s in segs:
+        ops.append(("curveTo", (s[1], s[2], s[3])))
+    ops.append(("closePath", ()))
+    return ops, o_lo, i_lo
+
+
+def alt_lunate_sigma():
+    """Word-initial / lunate σ (scan σκοτίᾳ): compact italic Greek c.
+
+    Drawn upright — cursive_masters.build_override slants 11° and runs
+    handwritten_body. Bowl matches restored ς proportions (compact italic
+    c, ~104° bite), not a Latin C. Feet skipped.
+    """
+    ops, _, _ = _lunate_bowl()
+    return ops, 250
+
+
+def alt_sigma_cursive():
+    """Word-final ς: same compact c as initial σ, short descending hook.
+
+    Isolated ς / calt word-final. λόγος itself uses nested omicronsigma.
+    """
+    ops, o_lo, i_lo = _lunate_bowl()
+    # Filled comma hanging off the lower lip (not a hairline that thicken clubs).
+    tx, ty = (o_lo[0] + i_lo[0]) / 2.0, (o_lo[1] + i_lo[1]) / 2.0
+    ops.extend([
+        ("moveTo", (tx + 8, ty + 6)),
+        ("curveTo", ((tx + 16, ty - 28), (tx + 4, ty - 70), (tx - 28, ty - 96))),
+        ("curveTo", ((tx - 44, ty - 108), (tx - 58, ty - 96), (tx - 48, ty - 78))),
+        ("curveTo", ((tx - 22, ty - 44), (tx - 4, ty - 8), (tx + 2, ty + 8))),
+        ("curveTo", ((tx + 4, ty + 12), (tx + 6, ty + 10), (tx + 8, ty + 6))),
+        ("closePath", ()),
+    ])
+    return ops, 290
+

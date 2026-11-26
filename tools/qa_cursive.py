@@ -98,6 +98,14 @@ def test_positional(font):
     # 2) medial vs final sigma forms
     seq = run("κσδ", SFEATS)           # sigma between κ and δ: no κσ/σδ fusion
     check("sigma.medial" in seq, "calt: medial sigma -> sigma.medial", str(seq))
+    # t_dce75f19 KO: ἐστὶν must not eat medial σ as the ἐς final-ς ligature
+    seq = run("ἐστὶν", SFEATS)
+    check("sigma.medial" in seq,
+          "calt: ἐστὶν medial sigma -> sigma.medial (not final ς ligature)",
+          str(seq))
+    check(not any(n.endswith("uni03C2") or n == "sigma.cursive" for n in seq),
+          "ἐστὶν does not use a final-ς ligature or sigma.cursive",
+          str(seq))
     seq = run("ο πασ", SFEATS)         # final sigma after letter
     # note: uppercase Pi is upright; use all-lower:
     seq = run("ο πασ", SFEATS)
@@ -113,11 +121,11 @@ def test_positional(font):
           "calt OFF: rho untouched")
 
     # 4) cursive epsilon/theta inside words
-    seq = run("αθοπ", SFEATS)          # θ medial; αθ/θο not fused sequences
+    seq = run("αθκ", SFEATS)          # θ medial; avoid θο fusion (lig2_theta_omicron)
     check("theta.cursive" in seq, "calt: medial theta -> theta.cursive", str(seq))
     seq = run("πεπτωκα", SFEATS)
     check("epsilon.cursive" in seq, "calt: medial epsilon -> epsilon.cursive", str(seq))
-    check("theta.cursive" not in run("αθοπ", OFF)
+    check("theta.cursive" not in run("αθκ", OFF)
           and "epsilon.cursive" not in run("πεπτωκα", OFF),
           "calt OFF: epsilon/theta untouched")
 

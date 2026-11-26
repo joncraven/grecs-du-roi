@@ -51,7 +51,24 @@ fc = importlib.util.module_from_spec(_fc_spec)
 _fc_spec.loader.exec_module(fc)
 
 SIGMA_GLYPHS = {"sigma", "uni03C2"}          # both input forms must fire ligatures
+SIGMA_CHARS = set("σςϲ")
 MARK_Y_MIN = cm.MARK_Y_MIN
+
+
+def _is_omicron_char(ch: str) -> bool:
+    return "OMICRON" in unicodedata.name(ch, "")
+
+
+def is_non_os_sigma_tail(seq: str) -> bool:
+    """True for letter+σ/ς sequences that are NOT the dedicated -ος nest.
+
+    The greedy cover picked ἐς/ας/ης/… as 2-letter ligatures and
+    sigma_expansions mapped medial σ onto those uni03C2 outlines, so
+    ἐστὶν shaped as ἐ + final ς. Keep only omicron+sigma (omicronsigma).
+    """
+    if not seq or seq[-1] not in SIGMA_CHARS:
+        return False
+    return not _is_omicron_char(seq[0])
 
 
 # ---------------------------------------------------------------------------
@@ -118,6 +135,8 @@ def select_sequences(words, covered, cap):
     occ = {}
     for w in todo:
         for s in word_candidates(w):
+            if is_non_os_sigma_tail(s):
+                continue
             occ.setdefault(s, set()).add(w)
 
     chosen, gains = [], []
@@ -184,8 +203,37 @@ def make_fea_v2(font, extra_rules):
     head, sep, tail = fea.partition("lookup LIGA {")
     body, sep2, rest = tail.partition("} LIGA;")
     assert sep and sep2, "LIGA lookup block not found in v1 fea"
+
+    cmap = font.getBestCmap()
+    omicron_names = {gn for cp, gn in cmap.items()
+                     if "OMICRON" in unicodedata.name(chr(cp), "")}
+    omicron_names.update(g for g in font.getGlyphOrder()
+                         if g.startswith("omicron"))
+
+    def keep_liga_line(line: str) -> bool:
+        parts = line.replace(";", "").split()
+        if len(parts) < 4 or parts[0] != "sub" or "by" not in parts:
+            return True
+        inputs = parts[1:parts.index("by")]
+        target = parts[parts.index("by") + 1]
+        # Dedicated -ος nests (incl. punch-list ὼς → omicronsigma.varia).
+        if target.startswith("omicronsigma"):
+            return True
+        # Gazis στ → stigma (U+03DA) reads as a tailed ς in the middle of
+        # ἐστὶν. Positional sigma.medial + tau is the scan form.
+        if target == "uni03DA":
+            return False
+        if (len(inputs) >= 2 and inputs[-1] == "tau"
+                and inputs[-2] in SIGMA_GLYPHS | {"lunateSigma", "sigma.medial"}):
+            return False
+        if not inputs or inputs[-1] not in SIGMA_GLYPHS:
+            return True
+        return inputs[0] in omicron_names
+
+    kept = [ln for ln in body.split("\n") if keep_liga_line(ln)]
+    extra_rules = [r for r in (extra_rules or []) if keep_liga_line(r)]
     extra = "\n    " + "\n    ".join(extra_rules) if extra_rules else ""
-    fea = head + sep + body + extra + sep2 + rest
+    fea = head + sep + "\n".join(kept) + extra + sep2 + rest
 
     # Drop the rlig registration for the cursive face. The upstream Gazis
     # derivative registers the liga lookup under liga/clig/rlig/dlig/hlig;
@@ -299,6 +347,8 @@ def main(argv=None):
         return combos
 
     for seq in seqs:
+        if is_non_os_sigma_tail(seq):
+            continue
         glyph_seq = part_glyphs(seq)
         cmds_by_part = [original[g] for g in glyph_seq]
         widths = [hmtx.get(g, (500, 0))[0] for g in glyph_seq]
@@ -336,11 +386,10 @@ def main(argv=None):
     accent_masters = {"omicrontonos": ("omicronsigma.tonos", "ό"),
                       "uni1F7C": ("omicronsigma.varia", "ὸ")}
     om_body = original["omicron"]
-    sig_body = original["sigma"]
+    sig_body = original.get("lunateSigma", original["sigma"])
     for acc, (name, accch) in accent_masters.items():
-        parts = [om_body, sig_body]
-        widths = [hmtx["omicron"][0], hmtx["sigma"][0]]
-        ops, w = fuse_outline(parts, widths, args.overlap)
+        ops, w = cm.compose_os_ligature(
+            om_body, hmtx["omicron"][0], sig_body)
         # lift the accent layer from the accented omicron master, riding slot 0
         for cont in cm._contours(original[acc]):
             ys = [p[1] for p in cm._contour_pts(cont)]

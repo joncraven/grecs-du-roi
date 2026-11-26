@@ -24,6 +24,7 @@
   "attached_terminals": true,
   "exit_hook": true,
   "overrides": [
-    "pi"
+    "pi",
+    "omicronsigma"
   ]
 }

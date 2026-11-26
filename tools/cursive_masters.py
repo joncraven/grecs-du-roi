@@ -195,6 +195,19 @@ def _nudge_ops(ops, dx, dy=0):
     return out
 
 
+def _affine_ops(ops, sx, sy, dx=0.0, dy=0.0):
+    out = []
+    for op, args in ops:
+        if op == "closePath":
+            out.append((op, ()))
+        elif op in ("moveTo", "lineTo"):
+            x, y = args
+            out.append((op, (x * sx + dx, y * sy + dy)))
+        elif op == "curveTo":
+            out.append((op, tuple((x * sx + dx, y * sy + dy) for (x, y) in args)))
+    return out
+
+
 def _vsub(a, b):
     return (a[0] - b[0], a[1] - b[1])
 
@@ -789,9 +802,9 @@ def _attached_terminals(cont, name):
     stem = name.split(".")[0]
     if stem.startswith("epsilon") or stem == "nu":
         return _short_tip_foot(cont, name)
-    if stem == "omicron":
-        # Round bowl: a grafted foot reads as a drip at 168px. Contrast
-        # already gives the written stress; just soften joins.
+    if stem == "omicron" or name in ("lunateSigma", "sigma.cursive"):
+        # Round bowls: a grafted foot reads as a Latin-C barb (scan σκοτίᾳ)
+        # or a G-eye on ς. Contrast already gives the written stress.
         return _soften_lines(cont)
     hit = _best_exit_sample(cont, name)
     if hit is None:
@@ -895,29 +908,15 @@ def build_master(cmds, width, name, upright=False):
 
 # ---- hand-drawn cursive alternate masters -----------------------------------
 def alt_lunate_sigma():
-    """ϲ: open-right lunate, matched outer/inner arcs, Gazis-ish ~46u stroke,
-    ductus lean baked into the curve handles."""
-    w = 355
-    ops = [
-        ("moveTo", (312, 398)),
-        ("curveTo", ((272, 442), (182, 458), (122, 432))),
-        ("curveTo", ((48, 400), (10, 322), (14, 240))),
-        ("curveTo", ((18, 156), (66, 84), (142, 60))),
-        ("curveTo", ((202, 40), (276, 50), (318, 88))),
-        ("curveTo", ((300, 106), (286, 118), (276, 126))),
-        ("curveTo", ((240, 92), (196, 84), (156, 96))),
-        ("curveTo", ((102, 114), (64, 168), (62, 242))),
-        ("curveTo", ((60, 318), (98, 380), (160, 404))),
-        ("curveTo", ((212, 424), (268, 412), (300, 380))),
-        ("curveTo", ((306, 386), (310, 392), (312, 398))),
-        ("closePath", ()),
-    ]
-    return ops, w
+    """Word-initial / lunate σ — compact Greek c, not a Latin C. See dl."""
+    return dl.alt_lunate_sigma()
 
 
 def alt_sigma_cursive():
-    """Drawn final sigma (σ.1): high cursive entry, open lower-right tail
-    hooking left below the baseline — distinct from lunate and ligature forms."""
+    """Drawn final ς: high cursive entry, open lower-right tail hooking
+    left below the baseline. Live John 1 ἐστὶν currently bakes this ς into
+    a letter+ς ligature (wrong position); the bowl+tail proportions match
+    the rest of the face, unlike the compact-c+comma redraw."""
     w = 415
     ops = [
         ("moveTo", (348, 450)),
@@ -1154,6 +1153,43 @@ def build_override(drawer, name):
         for x, _y in _contour_pts(cont):
             right = max(right, x)
     return ops, max(w, int(math.ceil(right)) + 8)
+
+
+def compose_os_ligature(om_ops, om_w, sig_ops, scale=0.64, overlap=0.76):
+    """Estienne -ος: compact lunate on the right of omicron, not o + full C.
+
+    Scan λόγος is a compact unit (Wikipedia nested οϲ), not Gazis side-by-side
+    x-height letters. `overlap` is the fraction of the *scaled* lunate that
+    extends past omicron advance (stick-out). 0.58/0.40 buried the c in the
+    bowl so hb-view of λόγος read as α; 0.64/0.76 keeps a distinct c opening
+    at text (~48) and display (~220) while the c stays smaller than x-height.
+    """
+    xs = []
+    for cont in _contours(sig_ops):
+        for x, _y in _contour_pts(cont):
+            xs.append(x)
+    if not xs:
+        return om_ops, om_w
+    sig_left, sig_right = min(xs), max(xs)
+    sig_w = max(1.0, sig_right - sig_left)
+    dx = om_w - (sig_w * scale) * (1.0 - overlap) - sig_left * scale
+    out = []
+    for cont in _contours(om_ops):
+        out.extend(cont)
+        out.append(("closePath", ()))
+    sig_flat = []
+    for cont in _contours(sig_ops):
+        sig_flat.extend(cont)
+        sig_flat.append(("closePath", ()))
+    shifted = _affine_ops(sig_flat, scale, scale, dx, 0.0)
+    for cont in _contours(shifted):
+        out.extend(cont)
+        out.append(("closePath", ()))
+    right = 0.0
+    for cont in _contours(out):
+        for x, _y in _contour_pts(cont):
+            right = max(right, x)
+    return out, max(om_w, int(math.ceil(right)) + 8)
 
 
 def master_rho_longtail(cmds, width):
@@ -1398,9 +1434,15 @@ def main(argv=None):
         report["slanted"] += 1
 
     # 2. hand-drawn alternate masters (same ductus so they share ink)
+    lunate_built = None
     for name, drawer in ALTERNATES.items():
-        ops, w = drawer()
-        if name in SKIP_HANDWRITTEN:
+        # t_dce75f19: the even-odd lunate has no baked lean — slant it.
+        # Restored final ς already has ductus lean in the path; a second
+        # _slant_ops would double-italic it.
+        if name == "lunateSigma":
+            ops, w = build_override(drawer, name)
+        elif name in SKIP_HANDWRITTEN:
+            ops, w = drawer()
             slanted = []
             for cont in _contours(ops):
                 slanted.extend(_slant_ops(cont))
@@ -1412,12 +1454,15 @@ def main(argv=None):
                     right = max(right, x)
             w = max(w, int(math.ceil(right)) + 8)
         else:
+            ops, w = drawer()
             ops = handwritten_body(ops, name)
         if name not in order:
             order.append(name)
         set_charstring(top, cff, name, charstring_from_ops(top, cff, ops, w))
         hmtx[name] = (w, 0)
         report["alternates"].append(name)
+        if name == "lunateSigma":
+            lunate_built = ops
 
     # 3. rho.longtail (from the freshly slanted rho outline)
     rho_cmds = _rec(font.getGlyphSet(), "rho")
@@ -1429,6 +1474,17 @@ def main(argv=None):
                    charstring_from_ops(top, cff, ops, w))
     hmtx["rho.longtail"] = (w, 0)
     report["alternates"].append("rho.longtail")
+
+    # t_dce75f19: compact -ος (scan λόγος). Gazis side-by-side o+C is two
+    # x-height letters; Estienne nests a small lunate on the omicron.
+    if lunate_built is not None and "omicron" in hmtx and "omicronsigma" in hmtx:
+        os_ops, os_w = compose_os_ligature(
+            _rec(font.getGlyphSet(), "omicron"), hmtx["omicron"][0],
+            lunate_built)
+        set_charstring(top, cff, "omicronsigma",
+                       charstring_from_ops(top, cff, os_ops, os_w))
+        hmtx["omicronsigma"] = (os_w, 0)
+        report.setdefault("overrides", []).append("omicronsigma")
 
     font.setGlyphOrder(order)
     font["hmtx"].metrics = hmtx
