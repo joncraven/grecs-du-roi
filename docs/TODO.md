@@ -16,11 +16,11 @@ Do not treat this file as permission to costume Gazis or to deploy.
 
 ## Phase 1 — sources + license kill-switch
 
-- [ ] Re-check GFS / Matthiopoulos for an OFL Grecs du roi file
-- [ ] If OFL file exists: lab-page overlay; SHIP-EXISTING or DRAW
-- [ ] If DRAW: Zenodo 7876098 + PD full-page scans on disk
-- [ ] `revival/sources/MANIFEST.json` with sha256 + license per file
-- [ ] Do not touch flagship HTML / do not deploy
+- [x] Re-check GFS / Matthiopoulos for an OFL Grecs du roi file (2026-12-04: none; 16th-c catalog is Complutum only)
+- [x] No OFL file → no lab overlay; `revival/license-spike.md` ends `VERDICT: DRAW` (t_bf1d5269)
+- [x] DRAW pack: Zenodo 7876098 (2045 line crops / 57 pages, CC-BY-4.0) + bibles-online 1550 folio PDF (512 pp, PD) + 24 page renders
+- [x] `revival/sources/MANIFEST.json` with sha256 + license per file (originals gitignored; no git-lfs)
+- [x] Do not touch flagship HTML / do not deploy
 
 ## Phase 2 — John 1 inventory + exemplars
 

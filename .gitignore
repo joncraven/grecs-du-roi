@@ -25,3 +25,7 @@ node_modules/
 
 # t_1259dd7a: human Polar allowfile — never commit
 deploy/PAYMENT_PUBLISH_APPROVED
+
+# t_bf1d5269: 1550 source originals (Zenodo zip ~386 MB, bibles-online PDF ~114 MB)
+# Track revival/sources/MANIFEST.json + revival/sources/samples/ only.
+revival/sources/originals/

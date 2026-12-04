@@ -1,0 +1,507 @@
+{
+  "generated_utc": "2026-12-04T09:32:15Z",
+  "task": "t_bf1d5269",
+  "overlay_target": {
+    "path": "src/estienne-scan.jpg",
+    "width": 812,
+    "height": 1276,
+    "license": "Public domain",
+    "confirmed": true
+  },
+  "counts": {
+    "zenodo_line_crops_on_disk": 2045,
+    "zenodo_distinct_pages": 57,
+    "zenodo_page_ids": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91
+    ],
+    "pd_full_page_renders": 24
+  },
+  "storage": {
+    "git_lfs": false,
+    "originals_gitignored": true,
+    "originals_dir": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/originals",
+    "scratch_copy": "/Volumes/RAID10/jon/scratch/grecs-du-roi-sources"
+  },
+  "files": [
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/originals/icdar2023_dataset.zip",
+      "repo_relpath": "revival/sources/originals/icdar2023_dataset.zip",
+      "url": "https://zenodo.org/api/records/7876098/files/icdar2023_dataset.zip/content",
+      "sha256": "da59c4fe709dea109d60e69db227409b99b278c14dd0ba76d6c9cdf47620c642",
+      "bytes": 385889757,
+      "license": "CC-BY-4.0 (dataset); 1550 typeface is public domain. Derived outlines must carry dataset attribution if traced from these crops.",
+      "pages": {
+        "kind": "line-crops",
+        "distinct_source_pages": 57,
+        "line_crops": 2045,
+        "page_ids": "New_Testament_1550_v1_{035..091}",
+        "splits": {
+          "train": 1431,
+          "val": 204,
+          "test": 410
+        }
+      },
+      "notes": "ICDAR 2023 Estienne 1550 line-crop set. gitignored original. md5:8b36d55c1024b52ec3ffd64bc77fc4f5"
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/originals/1550_Stephanus_Greek_NT.pdf",
+      "repo_relpath": "revival/sources/originals/1550_Stephanus_Greek_NT.pdf",
+      "url": "https://bibles-online.net/flippingbook/1550/files/assets/common/downloads/1550%20Stephanus%20Greek%20NT.pdf",
+      "sha256": "be7f56c8ab01943ebdb79daedf6f71471e7d57a0437776f4a2e1949101764fa9",
+      "bytes": 120180123,
+      "license": "1550 printed book: public domain. Digital scan hosted by bibles-online.net (ICDAR acquisition source). Site ToS: flipping-book viewer; PDF is a facsimile of the PD folio.",
+      "pages": {
+        "kind": "full-page-pdf",
+        "pdf_pages": 512,
+        "title": "1550 Stephanus Greek NT"
+      },
+      "notes": "gitignored original ~114 MB. Prefer this + Commons over BSB NoC-NC for tracing."
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/src/estienne-scan.jpg",
+      "repo_relpath": "src/estienne-scan.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Gospel_Estienne_1550.jpg",
+      "sha256": "8a9ff9871db5ade680fc20cc7a9b20804d55653fdc25b82f44122df104371070",
+      "bytes": 353944,
+      "license": "Public domain (faithful 2D reproduction of 1550 print; Bridwell/SMU digitization on Commons)",
+      "pages": {
+        "kind": "single-page",
+        "work": "Estienne 1550 NT, John 1",
+        "width": 812,
+        "height": 1276
+      },
+      "notes": "OVERLAY TARGET. Already in repo as src/estienne-scan.jpg."
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/originals/Gospel_Estienne_1550.jpg",
+      "repo_relpath": "revival/sources/originals/Gospel_Estienne_1550.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Gospel_Estienne_1550.jpg",
+      "sha256": "8a9ff9871db5ade680fc20cc7a9b20804d55653fdc25b82f44122df104371070",
+      "bytes": 353944,
+      "license": "Public domain",
+      "pages": {
+        "kind": "single-page",
+        "work": "Estienne 1550 NT, John 1",
+        "width": 812,
+        "height": 1276
+      },
+      "notes": "Commons original bytes; compare to overlay target."
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/originals/bibles-online-1550-pages/p001.jpg",
+      "repo_relpath": "revival/sources/originals/bibles-online-1550-pages/p001.jpg",
+      "url": "https://bibles-online.net/flippingbook/1550/files/assets/common/downloads/1550%20Stephanus%20Greek%20NT.pdf#page=1",
+      "sha256": "bbf6dee0005df99833ee338a3c1780cb6837bed88fcb3e05014d8423f8d0d930",
+      "bytes": 568456,
+      "license": "Public domain (rendered from bibles-online 1550 folio PDF)",
+      "pages": {
+        "kind": "full-page-render",
+        "pdf_page": 1,
+        "max_width_px": 2000
+      }
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/originals/bibles-online-1550-pages/p003.jpg",
+      "repo_relpath": "revival/sources/originals/bibles-online-1550-pages/p003.jpg",
+      "url": "https://bibles-online.net/flippingbook/1550/files/assets/common/downloads/1550%20Stephanus%20Greek%20NT.pdf#page=3",
+      "sha256": "d22fd731979994acdb8d1a679fefd4c26becb33e5ab1bb68c4ae9c648ce4c655",
+      "bytes": 611376,
+      "license": "Public domain (rendered from bibles-online 1550 folio PDF)",
+      "pages": {
+        "kind": "full-page-render",
+        "pdf_page": 3,
+        "max_width_px": 2000
+      }
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/originals/bibles-online-1550-pages/p005.jpg",
+      "repo_relpath": "revival/sources/originals/bibles-online-1550-pages/p005.jpg",
+      "url": "https://bibles-online.net/flippingbook/1550/files/assets/common/downloads/1550%20Stephanus%20Greek%20NT.pdf#page=5",
+      "sha256": "82b0acb7574d32fd94b1851db3ab04940b2a052d46702e17cf06fcb87aa698a0",
+      "bytes": 1045209,
+      "license": "Public domain (rendered from bibles-online 1550 folio PDF)",
+      "pages": {
+        "kind": "full-page-render",
+        "pdf_page": 5,
+        "max_width_px": 2000
+      }
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/originals/bibles-online-1550-pages/p008.jpg",
+      "repo_relpath": "revival/sources/originals/bibles-online-1550-pages/p008.jpg",
+      "url": "https://bibles-online.net/flippingbook/1550/files/assets/common/downloads/1550%20Stephanus%20Greek%20NT.pdf#page=8",
+      "sha256": "e4f3e2932b761e75bcceb9d86e60f584ed6a7eecdb0109cfd699e5cfacda4a91",
+      "bytes": 1078709,
+      "license": "Public domain (rendered from bibles-online 1550 folio PDF)",
+      "pages": {
+        "kind": "full-page-render",
+        "pdf_page": 8,
+        "max_width_px": 2000
+      }
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/originals/bibles-online-1550-pages/p016.jpg",
+      "repo_relpath": "revival/sources/originals/bibles-online-1550-pages/p016.jpg",
+      "url": "https://bibles-online.net/flippingbook/1550/files/assets/common/downloads/1550%20Stephanus%20Greek%20NT.pdf#page=16",
+      "sha256": "7563a3685f3fc335867339a517c7b62cd1c6841040becd27283cb9c88c6bed1c",
+      "bytes": 835224,
+      "license": "Public domain (rendered from bibles-online 1550 folio PDF)",
+      "pages": {
+        "kind": "full-page-render",
+        "pdf_page": 16,
+        "max_width_px": 2000
+      }
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/originals/bibles-online-1550-pages/p032.jpg",
+      "repo_relpath": "revival/sources/originals/bibles-online-1550-pages/p032.jpg",
+      "url": "https://bibles-online.net/flippingbook/1550/files/assets/common/downloads/1550%20Stephanus%20Greek%20NT.pdf#page=32",
+      "sha256": "ebd52f48543520136a68416c1bc3d5d11dac233ebc7292f45e2c955a62ce514a",
+      "bytes": 606982,
+      "license": "Public domain (rendered from bibles-online 1550 folio PDF)",
+      "pages": {
+        "kind": "full-page-render",
+        "pdf_page": 32,
+        "max_width_px": 2000
+      }
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/originals/bibles-online-1550-pages/p048.jpg",
+      "repo_relpath": "revival/sources/originals/bibles-online-1550-pages/p048.jpg",
+      "url": "https://bibles-online.net/flippingbook/1550/files/assets/common/downloads/1550%20Stephanus%20Greek%20NT.pdf#page=48",
+      "sha256": "61206f1e1ae910d74cc2cabdbfeec41eda9aedc649a5061b6b520ef142fad2ad",
+      "bytes": 969209,
+      "license": "Public domain (rendered from bibles-online 1550 folio PDF)",
+      "pages": {
+        "kind": "full-page-render",
+        "pdf_page": 48,
+        "max_width_px": 2000
+      }
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/originals/bibles-online-1550-pages/p064.jpg",
+      "repo_relpath": "revival/sources/originals/bibles-online-1550-pages/p064.jpg",
+      "url": "https://bibles-online.net/flippingbook/1550/files/assets/common/downloads/1550%20Stephanus%20Greek%20NT.pdf#page=64",
+      "sha256": "868eb922d4b77af439b16fe434ce7d544c90c781fefb5b7b52483606975f296a",
+      "bytes": 943174,
+      "license": "Public domain (rendered from bibles-online 1550 folio PDF)",
+      "pages": {
+        "kind": "full-page-render",
+        "pdf_page": 64,
+        "max_width_px": 2000
+      }
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/originals/bibles-online-1550-pages/p080.jpg",
+      "repo_relpath": "revival/sources/originals/bibles-online-1550-pages/p080.jpg",
+      "url": "https://bibles-online.net/flippingbook/1550/files/assets/common/downloads/1550%20Stephanus%20Greek%20NT.pdf#page=80",
+      "sha256": "e8c45960f62f70f27aa339f6dd23cc3fce1ffccbce04322e69a658bb21ba3b6c",
+      "bytes": 890628,
+      "license": "Public domain (rendered from bibles-online 1550 folio PDF)",
+      "pages": {
+        "kind": "full-page-render",
+        "pdf_page": 80,
+        "max_width_px": 2000
+      }
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/originals/bibles-online-1550-pages/p096.jpg",
+      "repo_relpath": "revival/sources/originals/bibles-online-1550-pages/p096.jpg",
+      "url": "https://bibles-online.net/flippingbook/1550/files/assets/common/downloads/1550%20Stephanus%20Greek%20NT.pdf#page=96",
+      "sha256": "979820b62b53803a065987ef89d2c64ee33f9187d71e05a1c86e33d580c4f7fe",
+      "bytes": 918514,
+      "license": "Public domain (rendered from bibles-online 1550 folio PDF)",
+      "pages": {
+        "kind": "full-page-render",
+        "pdf_page": 96,
+        "max_width_px": 2000
+      }
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/originals/bibles-online-1550-pages/p112.jpg",
+      "repo_relpath": "revival/sources/originals/bibles-online-1550-pages/p112.jpg",
+      "url": "https://bibles-online.net/flippingbook/1550/files/assets/common/downloads/1550%20Stephanus%20Greek%20NT.pdf#page=112",
+      "sha256": "d50f6c6b2206522ef49d25aee4a5b9cfa0b0548fe8f67aa12301a8f7142d5b44",
+      "bytes": 903003,
+      "license": "Public domain (rendered from bibles-online 1550 folio PDF)",
+      "pages": {
+        "kind": "full-page-render",
+        "pdf_page": 112,
+        "max_width_px": 2000
+      }
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/originals/bibles-online-1550-pages/p128.jpg",
+      "repo_relpath": "revival/sources/originals/bibles-online-1550-pages/p128.jpg",
+      "url": "https://bibles-online.net/flippingbook/1550/files/assets/common/downloads/1550%20Stephanus%20Greek%20NT.pdf#page=128",
+      "sha256": "08c312378d3627c79c5407a71e2ca50b12b04ffad8a4b08c3c50f9ccdcdb9b3b",
+      "bytes": 878443,
+      "license": "Public domain (rendered from bibles-online 1550 folio PDF)",
+      "pages": {
+        "kind": "full-page-render",
+        "pdf_page": 128,
+        "max_width_px": 2000
+      }
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/originals/bibles-online-1550-pages/p144.jpg",
+      "repo_relpath": "revival/sources/originals/bibles-online-1550-pages/p144.jpg",
+      "url": "https://bibles-online.net/flippingbook/1550/files/assets/common/downloads/1550%20Stephanus%20Greek%20NT.pdf#page=144",
+      "sha256": "5408529fa29e39093a6217b379383a29e9079503b775c6e19b1b3b35bcc76fdc",
+      "bytes": 892424,
+      "license": "Public domain (rendered from bibles-online 1550 folio PDF)",
+      "pages": {
+        "kind": "full-page-render",
+        "pdf_page": 144,
+        "max_width_px": 2000
+      }
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/originals/bibles-online-1550-pages/p160.jpg",
+      "repo_relpath": "revival/sources/originals/bibles-online-1550-pages/p160.jpg",
+      "url": "https://bibles-online.net/flippingbook/1550/files/assets/common/downloads/1550%20Stephanus%20Greek%20NT.pdf#page=160",
+      "sha256": "853435a9b229f5a41e5d128c5b5f28c1783ddd18627cb96e3cb0338f2247c84e",
+      "bytes": 887105,
+      "license": "Public domain (rendered from bibles-online 1550 folio PDF)",
+      "pages": {
+        "kind": "full-page-render",
+        "pdf_page": 160,
+        "max_width_px": 2000
+      }
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/originals/bibles-online-1550-pages/p176.jpg",
+      "repo_relpath": "revival/sources/originals/bibles-online-1550-pages/p176.jpg",
+      "url": "https://bibles-online.net/flippingbook/1550/files/assets/common/downloads/1550%20Stephanus%20Greek%20NT.pdf#page=176",
+      "sha256": "9424d5134f4d058a272771fc2156aa9f5184e45e1504017259e87fe5c11c5013",
+      "bytes": 871304,
+      "license": "Public domain (rendered from bibles-online 1550 folio PDF)",
+      "pages": {
+        "kind": "full-page-render",
+        "pdf_page": 176,
+        "max_width_px": 2000
+      }
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/originals/bibles-online-1550-pages/p192.jpg",
+      "repo_relpath": "revival/sources/originals/bibles-online-1550-pages/p192.jpg",
+      "url": "https://bibles-online.net/flippingbook/1550/files/assets/common/downloads/1550%20Stephanus%20Greek%20NT.pdf#page=192",
+      "sha256": "922d8f6d86ffb3280738192a9ca1cbc9fc621ae7ef67e7d5acf85fb74f5fc311",
+      "bytes": 847770,
+      "license": "Public domain (rendered from bibles-online 1550 folio PDF)",
+      "pages": {
+        "kind": "full-page-render",
+        "pdf_page": 192,
+        "max_width_px": 2000
+      }
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/originals/bibles-online-1550-pages/p208.jpg",
+      "repo_relpath": "revival/sources/originals/bibles-online-1550-pages/p208.jpg",
+      "url": "https://bibles-online.net/flippingbook/1550/files/assets/common/downloads/1550%20Stephanus%20Greek%20NT.pdf#page=208",
+      "sha256": "495f92dc5c46c5f663b19ea9bc58f0bf2555f135833f44bfd25d59f9f31b4669",
+      "bytes": 894571,
+      "license": "Public domain (rendered from bibles-online 1550 folio PDF)",
+      "pages": {
+        "kind": "full-page-render",
+        "pdf_page": 208,
+        "max_width_px": 2000
+      }
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/originals/bibles-online-1550-pages/p224.jpg",
+      "repo_relpath": "revival/sources/originals/bibles-online-1550-pages/p224.jpg",
+      "url": "https://bibles-online.net/flippingbook/1550/files/assets/common/downloads/1550%20Stephanus%20Greek%20NT.pdf#page=224",
+      "sha256": "a10b7ecbbc258850c6d0f33061fc0fe824f6c04c7bbeedb4a4fff250ddc521fd",
+      "bytes": 915354,
+      "license": "Public domain (rendered from bibles-online 1550 folio PDF)",
+      "pages": {
+        "kind": "full-page-render",
+        "pdf_page": 224,
+        "max_width_px": 2000
+      }
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/originals/bibles-online-1550-pages/p240.jpg",
+      "repo_relpath": "revival/sources/originals/bibles-online-1550-pages/p240.jpg",
+      "url": "https://bibles-online.net/flippingbook/1550/files/assets/common/downloads/1550%20Stephanus%20Greek%20NT.pdf#page=240",
+      "sha256": "deb35058111702ee78bcd24960bfdcd0312628bce119b88848bde982bf140f88",
+      "bytes": 1015995,
+      "license": "Public domain (rendered from bibles-online 1550 folio PDF)",
+      "pages": {
+        "kind": "full-page-render",
+        "pdf_page": 240,
+        "max_width_px": 2000
+      }
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/originals/bibles-online-1550-pages/p256.jpg",
+      "repo_relpath": "revival/sources/originals/bibles-online-1550-pages/p256.jpg",
+      "url": "https://bibles-online.net/flippingbook/1550/files/assets/common/downloads/1550%20Stephanus%20Greek%20NT.pdf#page=256",
+      "sha256": "30673ef5fb2b1b84d4c42e8ce387b5b4dc35be24d2a080affbcc5c7ccbdc5f20",
+      "bytes": 924992,
+      "license": "Public domain (rendered from bibles-online 1550 folio PDF)",
+      "pages": {
+        "kind": "full-page-render",
+        "pdf_page": 256,
+        "max_width_px": 2000
+      }
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/originals/bibles-online-1550-pages/p320.jpg",
+      "repo_relpath": "revival/sources/originals/bibles-online-1550-pages/p320.jpg",
+      "url": "https://bibles-online.net/flippingbook/1550/files/assets/common/downloads/1550%20Stephanus%20Greek%20NT.pdf#page=320",
+      "sha256": "fe21bbff4b0f68a796a66952feb0699b0028c93d974d1950b9d451844dab5db0",
+      "bytes": 847295,
+      "license": "Public domain (rendered from bibles-online 1550 folio PDF)",
+      "pages": {
+        "kind": "full-page-render",
+        "pdf_page": 320,
+        "max_width_px": 2000
+      }
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/originals/bibles-online-1550-pages/p400.jpg",
+      "repo_relpath": "revival/sources/originals/bibles-online-1550-pages/p400.jpg",
+      "url": "https://bibles-online.net/flippingbook/1550/files/assets/common/downloads/1550%20Stephanus%20Greek%20NT.pdf#page=400",
+      "sha256": "605aac783b03ac7e788d73088ce9112cbf83c43d49a39a984139a672c9afba28",
+      "bytes": 877504,
+      "license": "Public domain (rendered from bibles-online 1550 folio PDF)",
+      "pages": {
+        "kind": "full-page-render",
+        "pdf_page": 400,
+        "max_width_px": 2000
+      }
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/originals/bibles-online-1550-pages/p480.jpg",
+      "repo_relpath": "revival/sources/originals/bibles-online-1550-pages/p480.jpg",
+      "url": "https://bibles-online.net/flippingbook/1550/files/assets/common/downloads/1550%20Stephanus%20Greek%20NT.pdf#page=480",
+      "sha256": "2cab198e97b90a6c254c2965d9b8dc54eef588641ec160bba3f3f87e8b19f0c7",
+      "bytes": 888198,
+      "license": "Public domain (rendered from bibles-online 1550 folio PDF)",
+      "pages": {
+        "kind": "full-page-render",
+        "pdf_page": 480,
+        "max_width_px": 2000
+      }
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/originals/bibles-online-1550-pages/p512.jpg",
+      "repo_relpath": "revival/sources/originals/bibles-online-1550-pages/p512.jpg",
+      "url": "https://bibles-online.net/flippingbook/1550/files/assets/common/downloads/1550%20Stephanus%20Greek%20NT.pdf#page=512",
+      "sha256": "ac5ed2905be5609a4053d413b3c0bdd97b7a305ebebbcae32bece757f67c3d5e",
+      "bytes": 808793,
+      "license": "Public domain (rendered from bibles-online 1550 folio PDF)",
+      "pages": {
+        "kind": "full-page-render",
+        "pdf_page": 512,
+        "max_width_px": 2000
+      }
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/samples/New_Testament_1550_v1_035_15.png",
+      "repo_relpath": "revival/sources/samples/New_Testament_1550_v1_035_15.png",
+      "url": "derived: zenodo 7876098 or bibles-online PDF render",
+      "sha256": "e3a75229a6bd089b83f13169f1aff5fde8a7a4cd7386d91232a2433b5ef93a1b",
+      "bytes": 210535,
+      "license": "see parent source",
+      "pages": {
+        "kind": "sample"
+      },
+      "notes": "Tracked small sample; do not treat as the full pack."
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/samples/New_Testament_1550_v1_063_20.png",
+      "repo_relpath": "revival/sources/samples/New_Testament_1550_v1_063_20.png",
+      "url": "derived: zenodo 7876098 or bibles-online PDF render",
+      "sha256": "21e4bccd82beb2f339e0900e34e6f7a3adc8a12c4736896550dd6b822cec9112",
+      "bytes": 195929,
+      "license": "see parent source",
+      "pages": {
+        "kind": "sample"
+      },
+      "notes": "Tracked small sample; do not treat as the full pack."
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/samples/New_Testament_1550_v1_091_0.png",
+      "repo_relpath": "revival/sources/samples/New_Testament_1550_v1_091_0.png",
+      "url": "derived: zenodo 7876098 or bibles-online PDF render",
+      "sha256": "9f66ce25295f339ed47c71a65804a56d0136683ffe219ff0d7ac2e99216f943d",
+      "bytes": 63578,
+      "license": "see parent source",
+      "pages": {
+        "kind": "sample"
+      },
+      "notes": "Tracked small sample; do not treat as the full pack."
+    },
+    {
+      "path": "/Volumes/RAID10/Projects/grecs-du-roi/revival/sources/samples/p176.jpg",
+      "repo_relpath": "revival/sources/samples/p176.jpg",
+      "url": "derived: zenodo 7876098 or bibles-online PDF render",
+      "sha256": "9424d5134f4d058a272771fc2156aa9f5184e45e1504017259e87fe5c11c5013",
+      "bytes": 871304,
+      "license": "see parent source",
+      "pages": {
+        "kind": "sample"
+      },
+      "notes": "Tracked small sample; do not treat as the full pack."
+    }
+  ]
+}
