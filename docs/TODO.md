@@ -24,9 +24,9 @@ Do not treat this file as permission to costume Gazis or to deploy.
 
 ## Phase 2 — John 1 inventory + exemplars
 
-- [ ] `revival/inventory/john1.json` (schema in the plan)
-- [ ] ≥5 exemplar crops per base letter
-- [ ] Every ink shape on `src/estienne-scan.jpg` has a slot
+- [x] `revival/inventory/john1.json` (schema in the plan)
+- [x] ≥5 exemplar crops per base letter
+- [x] Every ink shape on `src/estienne-scan.jpg` has a slot
 
 ## Phase 3 — frozen masters
 

@@ -1,0 +1,1706 @@
+{
+  "page": "estienne-1550-john1",
+  "folio": "161",
+  "pdf_page": 195,
+  "overlay_target": "src/estienne-scan.jpg",
+  "source_highdpi": {
+    "icdar_line_crops": "revival/sources/originals/icdar2023_dataset/images",
+    "folio_pdf_page": 195,
+    "folio_pdf": "revival/sources/originals/1550_Stephanus_Greek_NT.pdf"
+  },
+  "slots": [
+    {
+      "gname": "alpha",
+      "unicode": [
+        "α"
+      ],
+      "role": "letter",
+      "count_on_page": 123,
+      "exemplars": [
+        "revival/exemplars/alpha/001.png",
+        "revival/exemplars/alpha/002.png",
+        "revival/exemplars/alpha/003.png",
+        "revival/exemplars/alpha/004.png",
+        "revival/exemplars/alpha/005.png",
+        "revival/exemplars/alpha/006.png",
+        "revival/exemplars/alpha/007.png",
+        "revival/exemplars/alpha/008.png"
+      ]
+    },
+    {
+      "gname": "beta",
+      "unicode": [
+        "β"
+      ],
+      "role": "letter",
+      "count_on_page": 9,
+      "exemplars": [
+        "revival/exemplars/beta/001.png",
+        "revival/exemplars/beta/002.png",
+        "revival/exemplars/beta/003.png",
+        "revival/exemplars/beta/004.png",
+        "revival/exemplars/beta/005.png",
+        "revival/exemplars/beta/006.png",
+        "revival/exemplars/beta/007.png",
+        "revival/exemplars/beta/008.png"
+      ]
+    },
+    {
+      "gname": "gamma",
+      "unicode": [
+        "γ"
+      ],
+      "role": "letter",
+      "count_on_page": 26,
+      "exemplars": [
+        "revival/exemplars/gamma/001.png",
+        "revival/exemplars/gamma/002.png",
+        "revival/exemplars/gamma/003.png",
+        "revival/exemplars/gamma/004.png",
+        "revival/exemplars/gamma/005.png",
+        "revival/exemplars/gamma/006.png",
+        "revival/exemplars/gamma/007.png",
+        "revival/exemplars/gamma/008.png"
+      ]
+    },
+    {
+      "gname": "delta",
+      "unicode": [
+        "δ"
+      ],
+      "role": "letter",
+      "count_on_page": 17,
+      "exemplars": [
+        "revival/exemplars/delta/001.png",
+        "revival/exemplars/delta/002.png",
+        "revival/exemplars/delta/003.png",
+        "revival/exemplars/delta/004.png",
+        "revival/exemplars/delta/005.png",
+        "revival/exemplars/delta/006.png",
+        "revival/exemplars/delta/007.png",
+        "revival/exemplars/delta/008.png"
+      ]
+    },
+    {
+      "gname": "epsilon",
+      "unicode": [
+        "ε"
+      ],
+      "role": "letter",
+      "count_on_page": 113,
+      "exemplars": [
+        "revival/exemplars/epsilon/001.png",
+        "revival/exemplars/epsilon/002.png",
+        "revival/exemplars/epsilon/003.png",
+        "revival/exemplars/epsilon/004.png",
+        "revival/exemplars/epsilon/005.png",
+        "revival/exemplars/epsilon/006.png",
+        "revival/exemplars/epsilon/007.png",
+        "revival/exemplars/epsilon/008.png"
+      ]
+    },
+    {
+      "gname": "zeta",
+      "unicode": [
+        "ζ"
+      ],
+      "role": "letter",
+      "count_on_page": 6,
+      "exemplars": [
+        "revival/exemplars/zeta/001.png",
+        "revival/exemplars/zeta/002.png",
+        "revival/exemplars/zeta/003.png",
+        "revival/exemplars/zeta/004.png",
+        "revival/exemplars/zeta/005.png",
+        "revival/exemplars/zeta/006.png",
+        "revival/exemplars/zeta/007.png",
+        "revival/exemplars/zeta/008.png"
+      ]
+    },
+    {
+      "gname": "eta",
+      "unicode": [
+        "η"
+      ],
+      "role": "letter",
+      "count_on_page": 49,
+      "exemplars": [
+        "revival/exemplars/eta/001.png",
+        "revival/exemplars/eta/002.png",
+        "revival/exemplars/eta/003.png",
+        "revival/exemplars/eta/004.png",
+        "revival/exemplars/eta/005.png",
+        "revival/exemplars/eta/006.png",
+        "revival/exemplars/eta/007.png",
+        "revival/exemplars/eta/008.png"
+      ]
+    },
+    {
+      "gname": "theta",
+      "unicode": [
+        "θ"
+      ],
+      "role": "letter",
+      "count_on_page": 20,
+      "exemplars": [
+        "revival/exemplars/theta/001.png",
+        "revival/exemplars/theta/002.png",
+        "revival/exemplars/theta/003.png",
+        "revival/exemplars/theta/004.png",
+        "revival/exemplars/theta/005.png",
+        "revival/exemplars/theta/006.png",
+        "revival/exemplars/theta/007.png",
+        "revival/exemplars/theta/008.png"
+      ]
+    },
+    {
+      "gname": "iota",
+      "unicode": [
+        "ι"
+      ],
+      "role": "letter",
+      "count_on_page": 86,
+      "exemplars": [
+        "revival/exemplars/iota/001.png",
+        "revival/exemplars/iota/002.png",
+        "revival/exemplars/iota/003.png",
+        "revival/exemplars/iota/004.png",
+        "revival/exemplars/iota/005.png",
+        "revival/exemplars/iota/006.png",
+        "revival/exemplars/iota/007.png",
+        "revival/exemplars/iota/008.png"
+      ]
+    },
+    {
+      "gname": "kappa",
+      "unicode": [
+        "κ"
+      ],
+      "role": "letter",
+      "count_on_page": 42,
+      "exemplars": [
+        "revival/exemplars/kappa/001.png",
+        "revival/exemplars/kappa/002.png",
+        "revival/exemplars/kappa/003.png",
+        "revival/exemplars/kappa/004.png",
+        "revival/exemplars/kappa/005.png",
+        "revival/exemplars/kappa/006.png",
+        "revival/exemplars/kappa/007.png",
+        "revival/exemplars/kappa/008.png"
+      ]
+    },
+    {
+      "gname": "lambda",
+      "unicode": [
+        "λ"
+      ],
+      "role": "letter",
+      "count_on_page": 26,
+      "exemplars": [
+        "revival/exemplars/lambda/001.png",
+        "revival/exemplars/lambda/002.png",
+        "revival/exemplars/lambda/003.png",
+        "revival/exemplars/lambda/004.png",
+        "revival/exemplars/lambda/005.png",
+        "revival/exemplars/lambda/006.png",
+        "revival/exemplars/lambda/007.png",
+        "revival/exemplars/lambda/008.png"
+      ]
+    },
+    {
+      "gname": "mu",
+      "unicode": [
+        "μ"
+      ],
+      "role": "letter",
+      "count_on_page": 30,
+      "exemplars": [
+        "revival/exemplars/mu/001.png",
+        "revival/exemplars/mu/002.png",
+        "revival/exemplars/mu/003.png",
+        "revival/exemplars/mu/004.png",
+        "revival/exemplars/mu/005.png",
+        "revival/exemplars/mu/006.png",
+        "revival/exemplars/mu/007.png",
+        "revival/exemplars/mu/008.png"
+      ]
+    },
+    {
+      "gname": "nu",
+      "unicode": [
+        "ν"
+      ],
+      "role": "letter",
+      "count_on_page": 107,
+      "exemplars": [
+        "revival/exemplars/nu/001.png",
+        "revival/exemplars/nu/002.png",
+        "revival/exemplars/nu/003.png",
+        "revival/exemplars/nu/004.png",
+        "revival/exemplars/nu/005.png",
+        "revival/exemplars/nu/006.png",
+        "revival/exemplars/nu/007.png",
+        "revival/exemplars/nu/008.png"
+      ]
+    },
+    {
+      "gname": "xi",
+      "unicode": [
+        "ξ"
+      ],
+      "role": "letter",
+      "count_on_page": 5,
+      "exemplars": [
+        "revival/exemplars/xi/001.png",
+        "revival/exemplars/xi/002.png",
+        "revival/exemplars/xi/003.png",
+        "revival/exemplars/xi/004.png",
+        "revival/exemplars/xi/005.png"
+      ]
+    },
+    {
+      "gname": "omicron",
+      "unicode": [
+        "ο"
+      ],
+      "role": "letter",
+      "count_on_page": 151,
+      "exemplars": [
+        "revival/exemplars/omicron/001.png",
+        "revival/exemplars/omicron/002.png",
+        "revival/exemplars/omicron/003.png",
+        "revival/exemplars/omicron/004.png",
+        "revival/exemplars/omicron/005.png",
+        "revival/exemplars/omicron/006.png",
+        "revival/exemplars/omicron/007.png",
+        "revival/exemplars/omicron/008.png"
+      ]
+    },
+    {
+      "gname": "pi",
+      "unicode": [
+        "π"
+      ],
+      "role": "letter",
+      "count_on_page": 29,
+      "exemplars": [
+        "revival/exemplars/pi/001.png",
+        "revival/exemplars/pi/002.png",
+        "revival/exemplars/pi/003.png",
+        "revival/exemplars/pi/004.png",
+        "revival/exemplars/pi/005.png",
+        "revival/exemplars/pi/006.png",
+        "revival/exemplars/pi/007.png",
+        "revival/exemplars/pi/008.png"
+      ]
+    },
+    {
+      "gname": "rho",
+      "unicode": [
+        "ρ"
+      ],
+      "role": "letter",
+      "count_on_page": 43,
+      "exemplars": [
+        "revival/exemplars/rho/001.png",
+        "revival/exemplars/rho/002.png",
+        "revival/exemplars/rho/003.png",
+        "revival/exemplars/rho/004.png",
+        "revival/exemplars/rho/005.png",
+        "revival/exemplars/rho/006.png",
+        "revival/exemplars/rho/007.png",
+        "revival/exemplars/rho/008.png"
+      ]
+    },
+    {
+      "gname": "sigma",
+      "unicode": [
+        "σ"
+      ],
+      "role": "letter",
+      "count_on_page": 33,
+      "exemplars": [
+        "revival/exemplars/sigma/001.png",
+        "revival/exemplars/sigma/002.png",
+        "revival/exemplars/sigma/003.png",
+        "revival/exemplars/sigma/004.png",
+        "revival/exemplars/sigma/005.png",
+        "revival/exemplars/sigma/006.png",
+        "revival/exemplars/sigma/007.png",
+        "revival/exemplars/sigma/008.png"
+      ]
+    },
+    {
+      "gname": "sigma.final",
+      "unicode": [
+        "ς"
+      ],
+      "role": "letter",
+      "count_on_page": 57,
+      "exemplars": [
+        "revival/exemplars/sigma.final/001.png",
+        "revival/exemplars/sigma.final/002.png",
+        "revival/exemplars/sigma.final/003.png",
+        "revival/exemplars/sigma.final/004.png",
+        "revival/exemplars/sigma.final/005.png",
+        "revival/exemplars/sigma.final/006.png",
+        "revival/exemplars/sigma.final/007.png",
+        "revival/exemplars/sigma.final/008.png"
+      ]
+    },
+    {
+      "gname": "tau",
+      "unicode": [
+        "τ"
+      ],
+      "role": "letter",
+      "count_on_page": 86,
+      "exemplars": [
+        "revival/exemplars/tau/001.png",
+        "revival/exemplars/tau/002.png",
+        "revival/exemplars/tau/003.png",
+        "revival/exemplars/tau/004.png",
+        "revival/exemplars/tau/005.png",
+        "revival/exemplars/tau/006.png",
+        "revival/exemplars/tau/007.png",
+        "revival/exemplars/tau/008.png"
+      ]
+    },
+    {
+      "gname": "upsilon",
+      "unicode": [
+        "υ"
+      ],
+      "role": "letter",
+      "count_on_page": 60,
+      "exemplars": [
+        "revival/exemplars/upsilon/001.png",
+        "revival/exemplars/upsilon/002.png",
+        "revival/exemplars/upsilon/003.png",
+        "revival/exemplars/upsilon/004.png",
+        "revival/exemplars/upsilon/005.png",
+        "revival/exemplars/upsilon/006.png",
+        "revival/exemplars/upsilon/007.png",
+        "revival/exemplars/upsilon/008.png"
+      ]
+    },
+    {
+      "gname": "phi",
+      "unicode": [
+        "φ"
+      ],
+      "role": "letter",
+      "count_on_page": 9,
+      "exemplars": [
+        "revival/exemplars/phi/001.png",
+        "revival/exemplars/phi/002.png",
+        "revival/exemplars/phi/003.png",
+        "revival/exemplars/phi/004.png",
+        "revival/exemplars/phi/005.png",
+        "revival/exemplars/phi/006.png",
+        "revival/exemplars/phi/007.png",
+        "revival/exemplars/phi/008.png"
+      ]
+    },
+    {
+      "gname": "chi",
+      "unicode": [
+        "χ"
+      ],
+      "role": "letter",
+      "count_on_page": 9,
+      "exemplars": [
+        "revival/exemplars/chi/001.png",
+        "revival/exemplars/chi/002.png",
+        "revival/exemplars/chi/003.png",
+        "revival/exemplars/chi/004.png",
+        "revival/exemplars/chi/005.png",
+        "revival/exemplars/chi/006.png",
+        "revival/exemplars/chi/007.png",
+        "revival/exemplars/chi/008.png"
+      ]
+    },
+    {
+      "gname": "omega",
+      "unicode": [
+        "ω"
+      ],
+      "role": "letter",
+      "count_on_page": 37,
+      "exemplars": [
+        "revival/exemplars/omega/001.png",
+        "revival/exemplars/omega/002.png",
+        "revival/exemplars/omega/003.png",
+        "revival/exemplars/omega/004.png",
+        "revival/exemplars/omega/005.png",
+        "revival/exemplars/omega/006.png",
+        "revival/exemplars/omega/007.png",
+        "revival/exemplars/omega/008.png"
+      ]
+    },
+    {
+      "gname": "Alpha",
+      "unicode": [
+        "Α"
+      ],
+      "role": "letter",
+      "count_on_page": 8,
+      "exemplars": [
+        "revival/exemplars/cap-Alpha/001.png",
+        "revival/exemplars/cap-Alpha/002.png",
+        "revival/exemplars/cap-Alpha/003.png",
+        "revival/exemplars/cap-Alpha/004.png",
+        "revival/exemplars/cap-Alpha/005.png",
+        "revival/exemplars/cap-Alpha/006.png",
+        "revival/exemplars/cap-Alpha/007.png",
+        "revival/exemplars/cap-Alpha/008.png",
+        "revival/exemplars/cap-Alpha/001.png",
+        "revival/exemplars/cap-Alpha/002.png",
+        "revival/exemplars/cap-Alpha/003.png",
+        "revival/exemplars/cap-Alpha/004.png",
+        "revival/exemplars/cap-Alpha/005.png",
+        "revival/exemplars/cap-Alpha/006.png",
+        "revival/exemplars/cap-Alpha/007.png",
+        "revival/exemplars/cap-Alpha/008.png"
+      ]
+    },
+    {
+      "gname": "Beta",
+      "unicode": [
+        "Β"
+      ],
+      "role": "letter",
+      "count_on_page": 1,
+      "exemplars": [
+        "revival/exemplars/cap-Beta/001.png",
+        "revival/exemplars/cap-Beta/002.png",
+        "revival/exemplars/cap-Beta/003.png",
+        "revival/exemplars/cap-Beta/004.png",
+        "revival/exemplars/cap-Beta/005.png",
+        "revival/exemplars/cap-Beta/001.png",
+        "revival/exemplars/cap-Beta/002.png",
+        "revival/exemplars/cap-Beta/003.png",
+        "revival/exemplars/cap-Beta/004.png",
+        "revival/exemplars/cap-Beta/005.png"
+      ]
+    },
+    {
+      "gname": "Gamma",
+      "unicode": [
+        "Γ"
+      ],
+      "role": "letter",
+      "count_on_page": 8,
+      "exemplars": [
+        "revival/exemplars/cap-Gamma/001.png",
+        "revival/exemplars/cap-Gamma/002.png",
+        "revival/exemplars/cap-Gamma/003.png",
+        "revival/exemplars/cap-Gamma/004.png",
+        "revival/exemplars/cap-Gamma/005.png",
+        "revival/exemplars/cap-Gamma/006.png",
+        "revival/exemplars/cap-Gamma/007.png",
+        "revival/exemplars/cap-Gamma/008.png",
+        "revival/exemplars/cap-Gamma/001.png",
+        "revival/exemplars/cap-Gamma/002.png",
+        "revival/exemplars/cap-Gamma/003.png",
+        "revival/exemplars/cap-Gamma/004.png",
+        "revival/exemplars/cap-Gamma/005.png",
+        "revival/exemplars/cap-Gamma/006.png",
+        "revival/exemplars/cap-Gamma/007.png",
+        "revival/exemplars/cap-Gamma/008.png"
+      ]
+    },
+    {
+      "gname": "Epsilon",
+      "unicode": [
+        "Ε"
+      ],
+      "role": "letter",
+      "count_on_page": 10,
+      "exemplars": [
+        "revival/exemplars/cap-Epsilon/001.png",
+        "revival/exemplars/cap-Epsilon/002.png",
+        "revival/exemplars/cap-Epsilon/003.png",
+        "revival/exemplars/cap-Epsilon/004.png",
+        "revival/exemplars/cap-Epsilon/005.png",
+        "revival/exemplars/cap-Epsilon/006.png",
+        "revival/exemplars/cap-Epsilon/007.png",
+        "revival/exemplars/cap-Epsilon/008.png",
+        "revival/exemplars/cap-Epsilon/001.png",
+        "revival/exemplars/cap-Epsilon/002.png",
+        "revival/exemplars/cap-Epsilon/003.png",
+        "revival/exemplars/cap-Epsilon/004.png",
+        "revival/exemplars/cap-Epsilon/005.png",
+        "revival/exemplars/cap-Epsilon/006.png",
+        "revival/exemplars/cap-Epsilon/007.png",
+        "revival/exemplars/cap-Epsilon/008.png"
+      ]
+    },
+    {
+      "gname": "Eta",
+      "unicode": [
+        "Η"
+      ],
+      "role": "letter",
+      "count_on_page": 3,
+      "exemplars": [
+        "revival/exemplars/cap-Eta/001.png",
+        "revival/exemplars/cap-Eta/002.png",
+        "revival/exemplars/cap-Eta/003.png",
+        "revival/exemplars/cap-Eta/004.png",
+        "revival/exemplars/cap-Eta/005.png",
+        "revival/exemplars/cap-Eta/006.png",
+        "revival/exemplars/cap-Eta/007.png",
+        "revival/exemplars/cap-Eta/008.png",
+        "revival/exemplars/cap-Eta/001.png",
+        "revival/exemplars/cap-Eta/002.png",
+        "revival/exemplars/cap-Eta/003.png",
+        "revival/exemplars/cap-Eta/004.png",
+        "revival/exemplars/cap-Eta/005.png",
+        "revival/exemplars/cap-Eta/006.png",
+        "revival/exemplars/cap-Eta/007.png",
+        "revival/exemplars/cap-Eta/008.png"
+      ]
+    },
+    {
+      "gname": "Theta",
+      "unicode": [
+        "Θ"
+      ],
+      "role": "letter",
+      "count_on_page": 7,
+      "exemplars": [
+        "revival/exemplars/cap-Theta/001.png",
+        "revival/exemplars/cap-Theta/002.png",
+        "revival/exemplars/cap-Theta/003.png",
+        "revival/exemplars/cap-Theta/004.png",
+        "revival/exemplars/cap-Theta/005.png",
+        "revival/exemplars/cap-Theta/001.png",
+        "revival/exemplars/cap-Theta/002.png",
+        "revival/exemplars/cap-Theta/003.png",
+        "revival/exemplars/cap-Theta/004.png",
+        "revival/exemplars/cap-Theta/005.png"
+      ]
+    },
+    {
+      "gname": "Iota",
+      "unicode": [
+        "Ἰ"
+      ],
+      "role": "letter",
+      "count_on_page": 7,
+      "exemplars": [
+        "revival/exemplars/cap-Iota/001.png",
+        "revival/exemplars/cap-Iota/002.png",
+        "revival/exemplars/cap-Iota/003.png",
+        "revival/exemplars/cap-Iota/004.png",
+        "revival/exemplars/cap-Iota/005.png",
+        "revival/exemplars/cap-Iota/006.png",
+        "revival/exemplars/cap-Iota/007.png",
+        "revival/exemplars/cap-Iota/008.png",
+        "revival/exemplars/cap-Iota/001.png",
+        "revival/exemplars/cap-Iota/002.png",
+        "revival/exemplars/cap-Iota/003.png",
+        "revival/exemplars/cap-Iota/004.png",
+        "revival/exemplars/cap-Iota/005.png",
+        "revival/exemplars/cap-Iota/006.png",
+        "revival/exemplars/cap-Iota/007.png",
+        "revival/exemplars/cap-Iota/008.png"
+      ]
+    },
+    {
+      "gname": "Kappa",
+      "unicode": [
+        "Κ"
+      ],
+      "role": "letter",
+      "count_on_page": 7,
+      "exemplars": [
+        "revival/exemplars/cap-Kappa/001.png",
+        "revival/exemplars/cap-Kappa/002.png",
+        "revival/exemplars/cap-Kappa/003.png",
+        "revival/exemplars/cap-Kappa/004.png",
+        "revival/exemplars/cap-Kappa/005.png",
+        "revival/exemplars/cap-Kappa/006.png",
+        "revival/exemplars/cap-Kappa/007.png",
+        "revival/exemplars/cap-Kappa/008.png",
+        "revival/exemplars/cap-Kappa/001.png",
+        "revival/exemplars/cap-Kappa/002.png",
+        "revival/exemplars/cap-Kappa/003.png",
+        "revival/exemplars/cap-Kappa/004.png",
+        "revival/exemplars/cap-Kappa/005.png",
+        "revival/exemplars/cap-Kappa/006.png",
+        "revival/exemplars/cap-Kappa/007.png",
+        "revival/exemplars/cap-Kappa/008.png"
+      ]
+    },
+    {
+      "gname": "Lambda",
+      "unicode": [
+        "Λ"
+      ],
+      "role": "letter",
+      "count_on_page": 6,
+      "exemplars": [
+        "revival/exemplars/cap-Lambda/001.png",
+        "revival/exemplars/cap-Lambda/002.png",
+        "revival/exemplars/cap-Lambda/003.png",
+        "revival/exemplars/cap-Lambda/004.png",
+        "revival/exemplars/cap-Lambda/005.png",
+        "revival/exemplars/cap-Lambda/006.png",
+        "revival/exemplars/cap-Lambda/007.png",
+        "revival/exemplars/cap-Lambda/008.png",
+        "revival/exemplars/cap-Lambda/001.png",
+        "revival/exemplars/cap-Lambda/002.png",
+        "revival/exemplars/cap-Lambda/003.png",
+        "revival/exemplars/cap-Lambda/004.png",
+        "revival/exemplars/cap-Lambda/005.png",
+        "revival/exemplars/cap-Lambda/006.png",
+        "revival/exemplars/cap-Lambda/007.png",
+        "revival/exemplars/cap-Lambda/008.png"
+      ]
+    },
+    {
+      "gname": "Mu",
+      "unicode": [
+        "Μ"
+      ],
+      "role": "letter",
+      "count_on_page": 5,
+      "exemplars": [
+        "revival/exemplars/cap-Mu/001.png",
+        "revival/exemplars/cap-Mu/002.png",
+        "revival/exemplars/cap-Mu/003.png",
+        "revival/exemplars/cap-Mu/004.png",
+        "revival/exemplars/cap-Mu/005.png",
+        "revival/exemplars/cap-Mu/006.png",
+        "revival/exemplars/cap-Mu/007.png",
+        "revival/exemplars/cap-Mu/008.png",
+        "revival/exemplars/cap-Mu/001.png",
+        "revival/exemplars/cap-Mu/002.png",
+        "revival/exemplars/cap-Mu/003.png",
+        "revival/exemplars/cap-Mu/004.png",
+        "revival/exemplars/cap-Mu/005.png",
+        "revival/exemplars/cap-Mu/006.png",
+        "revival/exemplars/cap-Mu/007.png",
+        "revival/exemplars/cap-Mu/008.png"
+      ]
+    },
+    {
+      "gname": "Nu",
+      "unicode": [
+        "Ν"
+      ],
+      "role": "letter",
+      "count_on_page": 5,
+      "exemplars": [
+        "revival/exemplars/cap-Nu/001.png",
+        "revival/exemplars/cap-Nu/002.png",
+        "revival/exemplars/cap-Nu/003.png",
+        "revival/exemplars/cap-Nu/004.png",
+        "revival/exemplars/cap-Nu/005.png",
+        "revival/exemplars/cap-Nu/006.png",
+        "revival/exemplars/cap-Nu/001.png",
+        "revival/exemplars/cap-Nu/002.png",
+        "revival/exemplars/cap-Nu/003.png",
+        "revival/exemplars/cap-Nu/004.png",
+        "revival/exemplars/cap-Nu/005.png",
+        "revival/exemplars/cap-Nu/006.png"
+      ]
+    },
+    {
+      "gname": "Omicron",
+      "unicode": [
+        "Ο"
+      ],
+      "role": "letter",
+      "count_on_page": 10,
+      "exemplars": [
+        "revival/exemplars/cap-Omicron/001.png",
+        "revival/exemplars/cap-Omicron/002.png",
+        "revival/exemplars/cap-Omicron/003.png",
+        "revival/exemplars/cap-Omicron/004.png",
+        "revival/exemplars/cap-Omicron/005.png",
+        "revival/exemplars/cap-Omicron/006.png",
+        "revival/exemplars/cap-Omicron/007.png",
+        "revival/exemplars/cap-Omicron/008.png",
+        "revival/exemplars/cap-Omicron/001.png",
+        "revival/exemplars/cap-Omicron/002.png",
+        "revival/exemplars/cap-Omicron/003.png",
+        "revival/exemplars/cap-Omicron/004.png",
+        "revival/exemplars/cap-Omicron/005.png",
+        "revival/exemplars/cap-Omicron/006.png",
+        "revival/exemplars/cap-Omicron/007.png",
+        "revival/exemplars/cap-Omicron/008.png"
+      ]
+    },
+    {
+      "gname": "Pi",
+      "unicode": [
+        "Π"
+      ],
+      "role": "letter",
+      "count_on_page": 1,
+      "exemplars": [
+        "revival/exemplars/cap-Pi/001.png",
+        "revival/exemplars/cap-Pi/002.png",
+        "revival/exemplars/cap-Pi/003.png",
+        "revival/exemplars/cap-Pi/004.png",
+        "revival/exemplars/cap-Pi/005.png",
+        "revival/exemplars/cap-Pi/006.png",
+        "revival/exemplars/cap-Pi/007.png",
+        "revival/exemplars/cap-Pi/008.png",
+        "revival/exemplars/cap-Pi/001.png",
+        "revival/exemplars/cap-Pi/002.png",
+        "revival/exemplars/cap-Pi/003.png",
+        "revival/exemplars/cap-Pi/004.png",
+        "revival/exemplars/cap-Pi/005.png",
+        "revival/exemplars/cap-Pi/006.png",
+        "revival/exemplars/cap-Pi/007.png",
+        "revival/exemplars/cap-Pi/008.png"
+      ]
+    },
+    {
+      "gname": "Tau",
+      "unicode": [
+        "Τ"
+      ],
+      "role": "letter",
+      "count_on_page": 2,
+      "exemplars": [
+        "revival/exemplars/cap-Tau/001.png",
+        "revival/exemplars/cap-Tau/002.png",
+        "revival/exemplars/cap-Tau/003.png",
+        "revival/exemplars/cap-Tau/004.png",
+        "revival/exemplars/cap-Tau/005.png",
+        "revival/exemplars/cap-Tau/006.png",
+        "revival/exemplars/cap-Tau/007.png",
+        "revival/exemplars/cap-Tau/008.png",
+        "revival/exemplars/cap-Tau/001.png",
+        "revival/exemplars/cap-Tau/002.png",
+        "revival/exemplars/cap-Tau/003.png",
+        "revival/exemplars/cap-Tau/004.png",
+        "revival/exemplars/cap-Tau/005.png",
+        "revival/exemplars/cap-Tau/006.png",
+        "revival/exemplars/cap-Tau/007.png",
+        "revival/exemplars/cap-Tau/008.png"
+      ]
+    },
+    {
+      "gname": "Upsilon",
+      "unicode": [
+        "Υ"
+      ],
+      "role": "letter",
+      "count_on_page": 1,
+      "exemplars": [
+        "revival/exemplars/cap-Upsilon/001.png",
+        "revival/exemplars/cap-Upsilon/002.png",
+        "revival/exemplars/cap-Upsilon/003.png",
+        "revival/exemplars/cap-Upsilon/004.png",
+        "revival/exemplars/cap-Upsilon/005.png",
+        "revival/exemplars/cap-Upsilon/001.png",
+        "revival/exemplars/cap-Upsilon/002.png",
+        "revival/exemplars/cap-Upsilon/003.png",
+        "revival/exemplars/cap-Upsilon/004.png",
+        "revival/exemplars/cap-Upsilon/005.png"
+      ]
+    },
+    {
+      "gname": "Chi",
+      "unicode": [
+        "Χ"
+      ],
+      "role": "letter",
+      "count_on_page": 1,
+      "exemplars": [
+        "revival/exemplars/cap-Chi/001.png",
+        "revival/exemplars/cap-Chi/002.png",
+        "revival/exemplars/cap-Chi/003.png",
+        "revival/exemplars/cap-Chi/004.png",
+        "revival/exemplars/cap-Chi/005.png",
+        "revival/exemplars/cap-Chi/006.png",
+        "revival/exemplars/cap-Chi/001.png",
+        "revival/exemplars/cap-Chi/002.png",
+        "revival/exemplars/cap-Chi/003.png",
+        "revival/exemplars/cap-Chi/004.png",
+        "revival/exemplars/cap-Chi/005.png",
+        "revival/exemplars/cap-Chi/006.png"
+      ]
+    },
+    {
+      "gname": "Omega",
+      "unicode": [
+        "Ω"
+      ],
+      "role": "letter",
+      "count_on_page": 1,
+      "exemplars": [
+        "revival/exemplars/cap-Omega/001.png",
+        "revival/exemplars/cap-Omega/002.png",
+        "revival/exemplars/cap-Omega/003.png",
+        "revival/exemplars/cap-Omega/004.png",
+        "revival/exemplars/cap-Omega/005.png",
+        "revival/exemplars/cap-Omega/001.png",
+        "revival/exemplars/cap-Omega/002.png",
+        "revival/exemplars/cap-Omega/003.png",
+        "revival/exemplars/cap-Omega/004.png",
+        "revival/exemplars/cap-Omega/005.png"
+      ]
+    },
+    {
+      "gname": "Alpha.titling",
+      "unicode": [
+        "Α"
+      ],
+      "role": "letter",
+      "count_on_page": 1,
+      "exemplars": [
+        "revival/exemplars/Alpha.titling/001.png",
+        "revival/exemplars/Alpha.titling/002.png",
+        "revival/exemplars/Alpha.titling/003.png",
+        "revival/exemplars/Alpha.titling/004.png",
+        "revival/exemplars/Alpha.titling/005.png",
+        "revival/exemplars/Alpha.titling/006.png",
+        "revival/exemplars/Alpha.titling/007.png",
+        "revival/exemplars/Alpha.titling/008.png"
+      ],
+      "note": "Roman/upright title cut on fol. 161, not the cursive gros-parangon capital."
+    },
+    {
+      "gname": "Gamma.titling",
+      "unicode": [
+        "Γ"
+      ],
+      "role": "letter",
+      "count_on_page": 1,
+      "exemplars": [
+        "revival/exemplars/Gamma.titling/001.png",
+        "revival/exemplars/Gamma.titling/002.png",
+        "revival/exemplars/Gamma.titling/003.png",
+        "revival/exemplars/Gamma.titling/004.png",
+        "revival/exemplars/Gamma.titling/005.png",
+        "revival/exemplars/Gamma.titling/006.png",
+        "revival/exemplars/Gamma.titling/007.png",
+        "revival/exemplars/Gamma.titling/008.png"
+      ],
+      "note": "Roman/upright title cut on fol. 161, not the cursive gros-parangon capital."
+    },
+    {
+      "gname": "Epsilon.titling",
+      "unicode": [
+        "Ε"
+      ],
+      "role": "letter",
+      "count_on_page": 1,
+      "exemplars": [
+        "revival/exemplars/Epsilon.titling/001.png",
+        "revival/exemplars/Epsilon.titling/002.png",
+        "revival/exemplars/Epsilon.titling/003.png",
+        "revival/exemplars/Epsilon.titling/004.png",
+        "revival/exemplars/Epsilon.titling/005.png",
+        "revival/exemplars/Epsilon.titling/006.png",
+        "revival/exemplars/Epsilon.titling/007.png",
+        "revival/exemplars/Epsilon.titling/008.png"
+      ],
+      "note": "Roman/upright title cut on fol. 161, not the cursive gros-parangon capital."
+    },
+    {
+      "gname": "Eta.titling",
+      "unicode": [
+        "Η"
+      ],
+      "role": "letter",
+      "count_on_page": 1,
+      "exemplars": [
+        "revival/exemplars/Eta.titling/001.png",
+        "revival/exemplars/Eta.titling/002.png",
+        "revival/exemplars/Eta.titling/003.png",
+        "revival/exemplars/Eta.titling/004.png",
+        "revival/exemplars/Eta.titling/005.png"
+      ],
+      "note": "Roman/upright title cut on fol. 161, not the cursive gros-parangon capital."
+    },
+    {
+      "gname": "Iota.titling",
+      "unicode": [
+        "Ι"
+      ],
+      "role": "letter",
+      "count_on_page": 1,
+      "exemplars": [
+        "revival/exemplars/Iota.titling/001.png",
+        "revival/exemplars/Iota.titling/002.png",
+        "revival/exemplars/Iota.titling/003.png",
+        "revival/exemplars/Iota.titling/004.png",
+        "revival/exemplars/Iota.titling/005.png",
+        "revival/exemplars/Iota.titling/006.png",
+        "revival/exemplars/Iota.titling/007.png",
+        "revival/exemplars/Iota.titling/008.png"
+      ],
+      "note": "Roman/upright title cut on fol. 161, not the cursive gros-parangon capital."
+    },
+    {
+      "gname": "Kappa.titling",
+      "unicode": [
+        "Κ"
+      ],
+      "role": "letter",
+      "count_on_page": 1,
+      "exemplars": [
+        "revival/exemplars/Kappa.titling/001.png",
+        "revival/exemplars/Kappa.titling/002.png",
+        "revival/exemplars/Kappa.titling/003.png",
+        "revival/exemplars/Kappa.titling/004.png",
+        "revival/exemplars/Kappa.titling/005.png",
+        "revival/exemplars/Kappa.titling/006.png",
+        "revival/exemplars/Kappa.titling/007.png",
+        "revival/exemplars/Kappa.titling/008.png"
+      ],
+      "note": "Roman/upright title cut on fol. 161, not the cursive gros-parangon capital."
+    },
+    {
+      "gname": "Lambda.titling",
+      "unicode": [
+        "Λ"
+      ],
+      "role": "letter",
+      "count_on_page": 1,
+      "exemplars": [
+        "revival/exemplars/Lambda.titling/001.png",
+        "revival/exemplars/Lambda.titling/002.png",
+        "revival/exemplars/Lambda.titling/003.png",
+        "revival/exemplars/Lambda.titling/004.png",
+        "revival/exemplars/Lambda.titling/005.png",
+        "revival/exemplars/Lambda.titling/006.png",
+        "revival/exemplars/Lambda.titling/007.png",
+        "revival/exemplars/Lambda.titling/008.png"
+      ],
+      "note": "Roman/upright title cut on fol. 161, not the cursive gros-parangon capital."
+    },
+    {
+      "gname": "Nu.titling",
+      "unicode": [
+        "Ν"
+      ],
+      "role": "letter",
+      "count_on_page": 1,
+      "exemplars": [
+        "revival/exemplars/Nu.titling/001.png",
+        "revival/exemplars/Nu.titling/002.png",
+        "revival/exemplars/Nu.titling/003.png",
+        "revival/exemplars/Nu.titling/004.png",
+        "revival/exemplars/Nu.titling/005.png",
+        "revival/exemplars/Nu.titling/006.png",
+        "revival/exemplars/Nu.titling/007.png",
+        "revival/exemplars/Nu.titling/008.png"
+      ],
+      "note": "Roman/upright title cut on fol. 161, not the cursive gros-parangon capital."
+    },
+    {
+      "gname": "Omicron.titling",
+      "unicode": [
+        "Ο"
+      ],
+      "role": "letter",
+      "count_on_page": 1,
+      "exemplars": [
+        "revival/exemplars/Omicron.titling/001.png",
+        "revival/exemplars/Omicron.titling/002.png",
+        "revival/exemplars/Omicron.titling/003.png",
+        "revival/exemplars/Omicron.titling/004.png",
+        "revival/exemplars/Omicron.titling/005.png",
+        "revival/exemplars/Omicron.titling/006.png",
+        "revival/exemplars/Omicron.titling/007.png",
+        "revival/exemplars/Omicron.titling/008.png"
+      ],
+      "note": "Roman/upright title cut on fol. 161, not the cursive gros-parangon capital."
+    },
+    {
+      "gname": "Tau.titling",
+      "unicode": [
+        "Τ"
+      ],
+      "role": "letter",
+      "count_on_page": 1,
+      "exemplars": [
+        "revival/exemplars/Tau.titling/001.png",
+        "revival/exemplars/Tau.titling/002.png",
+        "revival/exemplars/Tau.titling/003.png",
+        "revival/exemplars/Tau.titling/004.png",
+        "revival/exemplars/Tau.titling/005.png",
+        "revival/exemplars/Tau.titling/006.png",
+        "revival/exemplars/Tau.titling/007.png",
+        "revival/exemplars/Tau.titling/008.png"
+      ],
+      "note": "Roman/upright title cut on fol. 161, not the cursive gros-parangon capital."
+    },
+    {
+      "gname": "Upsilon.titling",
+      "unicode": [
+        "Υ"
+      ],
+      "role": "letter",
+      "count_on_page": 1,
+      "exemplars": [
+        "revival/exemplars/Upsilon.titling/001.png",
+        "revival/exemplars/Upsilon.titling/002.png",
+        "revival/exemplars/Upsilon.titling/003.png",
+        "revival/exemplars/Upsilon.titling/004.png",
+        "revival/exemplars/Upsilon.titling/005.png",
+        "revival/exemplars/Upsilon.titling/006.png",
+        "revival/exemplars/Upsilon.titling/007.png",
+        "revival/exemplars/Upsilon.titling/008.png"
+      ],
+      "note": "Roman/upright title cut on fol. 161, not the cursive gros-parangon capital."
+    },
+    {
+      "gname": "Omega.titling",
+      "unicode": [
+        "Ω"
+      ],
+      "role": "letter",
+      "count_on_page": 1,
+      "exemplars": [
+        "revival/exemplars/Omega.titling/001.png",
+        "revival/exemplars/Omega.titling/002.png",
+        "revival/exemplars/Omega.titling/003.png",
+        "revival/exemplars/Omega.titling/004.png",
+        "revival/exemplars/Omega.titling/005.png",
+        "revival/exemplars/Omega.titling/006.png",
+        "revival/exemplars/Omega.titling/007.png",
+        "revival/exemplars/Omega.titling/008.png"
+      ],
+      "note": "Roman/upright title cut on fol. 161, not the cursive gros-parangon capital."
+    },
+    {
+      "gname": "oxia",
+      "unicode": [
+        "́"
+      ],
+      "role": "mark",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "acute"
+    },
+    {
+      "gname": "varia",
+      "unicode": [
+        "̀"
+      ],
+      "role": "mark",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "grave"
+    },
+    {
+      "gname": "perispomeni",
+      "unicode": [
+        "͂"
+      ],
+      "role": "mark",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "circumflex"
+    },
+    {
+      "gname": "psili",
+      "unicode": [
+        "̓"
+      ],
+      "role": "mark",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "smooth breathing"
+    },
+    {
+      "gname": "dasia",
+      "unicode": [
+        "̔"
+      ],
+      "role": "mark",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "rough breathing"
+    },
+    {
+      "gname": "iota.sub",
+      "unicode": [
+        "ͅ"
+      ],
+      "role": "mark",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "iota subscript"
+    },
+    {
+      "gname": "dialytika",
+      "unicode": [
+        "̈"
+      ],
+      "role": "mark",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "diaeresis"
+    },
+    {
+      "gname": "macron.overline",
+      "unicode": [
+        "̄"
+      ],
+      "role": "mark",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "nomen sacrum overline"
+    },
+    {
+      "gname": "kai",
+      "unicode": [
+        "κ",
+        "α",
+        "ὶ"
+      ],
+      "role": "ligature",
+      "count_on_page": 1,
+      "exemplars": [
+        "revival/exemplars/kai/001.png",
+        "revival/exemplars/kai/002.png",
+        "revival/exemplars/kai/003.png",
+        "revival/exemplars/kai/004.png",
+        "revival/exemplars/kai/005.png",
+        "revival/exemplars/kai/006.png",
+        "revival/exemplars/kai/001.png",
+        "revival/exemplars/kai/002.png",
+        "revival/exemplars/kai/003.png",
+        "revival/exemplars/kai/004.png",
+        "revival/exemplars/kai/005.png",
+        "revival/exemplars/kai/006.png"
+      ],
+      "note": "και / καὶ fused sort (ϗ-like)"
+    },
+    {
+      "gname": "ou",
+      "unicode": [
+        "ο",
+        "υ"
+      ],
+      "role": "ligature",
+      "count_on_page": 1,
+      "exemplars": [
+        "revival/exemplars/ou/001.png",
+        "revival/exemplars/ou/002.png",
+        "revival/exemplars/ou/003.png",
+        "revival/exemplars/ou/004.png",
+        "revival/exemplars/ou/005.png",
+        "revival/exemplars/ou/006.png",
+        "revival/exemplars/ou/001.png",
+        "revival/exemplars/ou/002.png",
+        "revival/exemplars/ou/003.png",
+        "revival/exemplars/ou/004.png",
+        "revival/exemplars/ou/005.png",
+        "revival/exemplars/ou/006.png"
+      ],
+      "note": "ου monograph, very frequent"
+    },
+    {
+      "gname": "os",
+      "unicode": [
+        "ο",
+        "ς"
+      ],
+      "role": "ligature",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "ος / ὸς fused"
+    },
+    {
+      "gname": "on",
+      "unicode": [
+        "ο",
+        "ν"
+      ],
+      "role": "ligature",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "ον fused"
+    },
+    {
+      "gname": "st",
+      "unicode": [
+        "σ",
+        "τ"
+      ],
+      "role": "ligature",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "στ (stigma-shaped sort in μαρτυρία, ἐστὶν, Χριστοῦ…)"
+    },
+    {
+      "gname": "pr",
+      "unicode": [
+        "π",
+        "ρ"
+      ],
+      "role": "ligature",
+      "count_on_page": 1,
+      "exemplars": [
+        "revival/exemplars/pr/001.png",
+        "revival/exemplars/pr/002.png",
+        "revival/exemplars/pr/003.png",
+        "revival/exemplars/pr/004.png",
+        "revival/exemplars/pr/005.png",
+        "revival/exemplars/pr/006.png",
+        "revival/exemplars/pr/001.png",
+        "revival/exemplars/pr/002.png",
+        "revival/exemplars/pr/003.png",
+        "revival/exemplars/pr/004.png",
+        "revival/exemplars/pr/005.png",
+        "revival/exemplars/pr/006.png"
+      ],
+      "note": "πρ (πρὸς, πρῶτος)"
+    },
+    {
+      "gname": "ge",
+      "unicode": [
+        "γ",
+        "ε"
+      ],
+      "role": "ligature",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "γε in ἐγένετο / γέγονεν"
+    },
+    {
+      "gname": "eis",
+      "unicode": [
+        "ε",
+        "ι",
+        "ς"
+      ],
+      "role": "ligature",
+      "count_on_page": 1,
+      "exemplars": [
+        "revival/exemplars/eis/001.png",
+        "revival/exemplars/eis/002.png",
+        "revival/exemplars/eis/003.png",
+        "revival/exemplars/eis/004.png",
+        "revival/exemplars/eis/005.png",
+        "revival/exemplars/eis/006.png",
+        "revival/exemplars/eis/001.png",
+        "revival/exemplars/eis/002.png",
+        "revival/exemplars/eis/003.png",
+        "revival/exemplars/eis/004.png",
+        "revival/exemplars/eis/005.png",
+        "revival/exemplars/eis/006.png"
+      ],
+      "note": "εἰς fused"
+    },
+    {
+      "gname": "ton",
+      "unicode": [
+        "τ",
+        "ο",
+        "ν"
+      ],
+      "role": "ligature",
+      "count_on_page": 1,
+      "exemplars": [
+        "revival/exemplars/ton/001.png",
+        "revival/exemplars/ton/002.png",
+        "revival/exemplars/ton/003.png",
+        "revival/exemplars/ton/004.png",
+        "revival/exemplars/ton/005.png",
+        "revival/exemplars/ton/006.png",
+        "revival/exemplars/ton/001.png",
+        "revival/exemplars/ton/002.png",
+        "revival/exemplars/ton/003.png",
+        "revival/exemplars/ton/004.png",
+        "revival/exemplars/ton/005.png",
+        "revival/exemplars/ton/006.png"
+      ],
+      "note": "τὸν fused"
+    },
+    {
+      "gname": "tes",
+      "unicode": [
+        "τ",
+        "η",
+        "ς"
+      ],
+      "role": "ligature",
+      "count_on_page": 1,
+      "exemplars": [
+        "revival/exemplars/tes/001.png",
+        "revival/exemplars/tes/002.png",
+        "revival/exemplars/tes/003.png",
+        "revival/exemplars/tes/004.png",
+        "revival/exemplars/tes/005.png",
+        "revival/exemplars/tes/006.png",
+        "revival/exemplars/tes/001.png",
+        "revival/exemplars/tes/002.png",
+        "revival/exemplars/tes/003.png",
+        "revival/exemplars/tes/004.png",
+        "revival/exemplars/tes/005.png",
+        "revival/exemplars/tes/006.png"
+      ],
+      "note": "τῆς fused"
+    },
+    {
+      "gname": "twn",
+      "unicode": [
+        "τ",
+        "ω",
+        "ν"
+      ],
+      "role": "ligature",
+      "count_on_page": 1,
+      "exemplars": [
+        "revival/exemplars/twn/001.png",
+        "revival/exemplars/twn/002.png",
+        "revival/exemplars/twn/003.png",
+        "revival/exemplars/twn/004.png",
+        "revival/exemplars/twn/005.png",
+        "revival/exemplars/twn/006.png",
+        "revival/exemplars/twn/001.png",
+        "revival/exemplars/twn/002.png",
+        "revival/exemplars/twn/003.png",
+        "revival/exemplars/twn/004.png",
+        "revival/exemplars/twn/005.png",
+        "revival/exemplars/twn/006.png"
+      ],
+      "note": "τῶν fused"
+    },
+    {
+      "gname": "au",
+      "unicode": [
+        "α",
+        "υ"
+      ],
+      "role": "ligature",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "αὐ / αυ"
+    },
+    {
+      "gname": "eu",
+      "unicode": [
+        "ε",
+        "υ"
+      ],
+      "role": "ligature",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "εὐ / ευ"
+    },
+    {
+      "gname": "ei",
+      "unicode": [
+        "ε",
+        "ι"
+      ],
+      "role": "ligature",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "ει / εἰ"
+    },
+    {
+      "gname": "th",
+      "unicode": [
+        "τ",
+        "η"
+      ],
+      "role": "ligature",
+      "count_on_page": 1,
+      "exemplars": [
+        "revival/exemplars/th/001.png",
+        "revival/exemplars/th/002.png",
+        "revival/exemplars/th/003.png",
+        "revival/exemplars/th/004.png",
+        "revival/exemplars/th/005.png",
+        "revival/exemplars/th/006.png",
+        "revival/exemplars/th/001.png",
+        "revival/exemplars/th/002.png",
+        "revival/exemplars/th/003.png",
+        "revival/exemplars/th/004.png",
+        "revival/exemplars/th/005.png",
+        "revival/exemplars/th/006.png"
+      ],
+      "note": "τη / τὴν"
+    },
+    {
+      "gname": "hn",
+      "unicode": [
+        "η",
+        "ν"
+      ],
+      "role": "ligature",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "ην / ἦν"
+    },
+    {
+      "gname": "men",
+      "unicode": [
+        "μ",
+        "ε",
+        "ν"
+      ],
+      "role": "ligature",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "μεν"
+    },
+    {
+      "gname": "de",
+      "unicode": [
+        "δ",
+        "ε"
+      ],
+      "role": "ligature",
+      "count_on_page": 1,
+      "exemplars": [
+        "revival/exemplars/de/001.png",
+        "revival/exemplars/de/002.png",
+        "revival/exemplars/de/003.png",
+        "revival/exemplars/de/004.png",
+        "revival/exemplars/de/005.png",
+        "revival/exemplars/de/006.png",
+        "revival/exemplars/de/001.png",
+        "revival/exemplars/de/002.png",
+        "revival/exemplars/de/003.png",
+        "revival/exemplars/de/004.png",
+        "revival/exemplars/de/005.png",
+        "revival/exemplars/de/006.png"
+      ],
+      "note": "δὲ"
+    },
+    {
+      "gname": "ous",
+      "unicode": [
+        "ο",
+        "υ",
+        "ς"
+      ],
+      "role": "ligature",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "ους"
+    },
+    {
+      "gname": "peri",
+      "unicode": [
+        "π",
+        "ε",
+        "ρ",
+        "ι"
+      ],
+      "role": "ligature",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "περὶ"
+    },
+    {
+      "gname": "nomen.ThetaUpsilon",
+      "unicode": [
+        "Θ",
+        "Υ",
+        "̄"
+      ],
+      "role": "nomen",
+      "count_on_page": 4,
+      "exemplars": [],
+      "note": "Overlined ΘΥ at Θεοῦ/Θεόν sites (1:6, 1:12, 1:13, and contested 1:1)."
+    },
+    {
+      "gname": "nomen.IotaUpsilon",
+      "unicode": [
+        "Ι",
+        "Υ",
+        "̄"
+      ],
+      "role": "nomen",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "Overlined ΙΥ = Ἰησοῦ (1:17)."
+    },
+    {
+      "gname": "nomen.ChiUpsilon",
+      "unicode": [
+        "Χ",
+        "Υ",
+        "̄"
+      ],
+      "role": "nomen",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "Overlined ΧΥ = Χριστοῦ (1:17)."
+    },
+    {
+      "gname": "circ.article",
+      "unicode": [
+        "ὁ"
+      ],
+      "role": "ligature",
+      "count_on_page": 4,
+      "exemplars": [],
+      "note": "Circled ὁ/τὸ/τοῦ abbreviation sorts (e.g. near ἐκεῖνος, εἰς τὸν κόλπον)."
+    },
+    {
+      "gname": "period",
+      "unicode": [
+        "."
+      ],
+      "role": "punct",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "full stop"
+    },
+    {
+      "gname": "comma",
+      "unicode": [
+        ","
+      ],
+      "role": "punct",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "comma"
+    },
+    {
+      "gname": "colon",
+      "unicode": [
+        ":"
+      ],
+      "role": "punct",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "raised/upper colon before v5"
+    },
+    {
+      "gname": "semicolon",
+      "unicode": [
+        "·"
+      ],
+      "role": "punct",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "ano teleia / high stop"
+    },
+    {
+      "gname": "apostrophe",
+      "unicode": [
+        "’"
+      ],
+      "role": "punct",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "elision (δι᾽, ἀλλ᾽)"
+    },
+    {
+      "gname": "paren.left",
+      "unicode": [
+        "("
+      ],
+      "role": "punct",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "1:14 parenthesis"
+    },
+    {
+      "gname": "paren.right",
+      "unicode": [
+        ")"
+      ],
+      "role": "punct",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "1:14 parenthesis"
+    },
+    {
+      "gname": "hyphen.lineend",
+      "unicode": [
+        "-"
+      ],
+      "role": "punct",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "line-end continuation hyphen"
+    },
+    {
+      "gname": "keraia",
+      "unicode": [
+        "´"
+      ],
+      "role": "punct",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "numeral keraia in margin (α´)"
+    },
+    {
+      "gname": "stigma.numeral",
+      "unicode": [
+        "ϛ"
+      ],
+      "role": "punct",
+      "count_on_page": 1,
+      "exemplars": [],
+      "note": "verse-6 numeral if present; stigma/στ sort"
+    },
+    {
+      "gname": "endmark.li",
+      "unicode": [
+        "l",
+        ".",
+        "i"
+      ],
+      "role": "punct",
+      "count_on_page": 1,
+      "exemplars": [
+        "revival/exemplars/endmark.li/001.png"
+      ],
+      "note": "l.i. catchword/endmark, lower right of type area."
+    },
+    {
+      "gname": "folio.digits",
+      "unicode": [
+        "1",
+        "6"
+      ],
+      "role": "punct",
+      "count_on_page": 1,
+      "exemplars": [
+        "revival/exemplars/folio.digits/001.png"
+      ],
+      "note": "Printed folio number 161, latin digits, upper outer corner."
+    },
+    {
+      "gname": "headpiece",
+      "unicode": [],
+      "role": "ornament",
+      "count_on_page": 1,
+      "exemplars": [
+        "revival/exemplars/headpiece/001.png"
+      ],
+      "note": "Woodcut headpiece (putti / foliage), not a type punch."
+    },
+    {
+      "gname": "initial.E",
+      "unicode": [
+        "Ε"
+      ],
+      "role": "ornament",
+      "count_on_page": 1,
+      "exemplars": [
+        "revival/exemplars/initial.E/001.png"
+      ],
+      "note": "Floriate woodcut drop-cap Ε (Ἐν ἀρχῇ). Distinct from titling Epsilon."
+    },
+    {
+      "gname": "siglum.unclear",
+      "unicode": [],
+      "role": "ornament",
+      "count_on_page": 2,
+      "exemplars": [],
+      "note": "Unclear marginal book-siglum (μδρ/ρδρ) at vv. 7 and 19."
+    }
+  ]
+}
