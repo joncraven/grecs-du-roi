@@ -49,7 +49,7 @@ The builder's NFC normalization collapsed `Υ+U+0304` into `U+1FE9` (nomina pain
 4. **Revert beats iterate.** If a change regresses the likeness gate or the worst-letter metric, revert first (model: `d7d01e4`), then decide. "One more round" on crops is how nib round-2 went blotchy and shipped.
 5. **Compare against ground truth, never against yesterday.** Visual review crops are compared to the 1550 scan, not to the previous render. Approving a diff from your own drift is approving the drift.
 6. **The flagship stays a folio.** Reader-facing only on `/estienne-john1.html`; total transfer budget ≤ 200 KB (HTML gz + fonts subset + CSS/JS). Lab/collation UI ships as a separate page or build flag.
-7. **Be honest about what you ship.** If the strategy is still a stylized Gazis composite (Option C), the page and docs say so; do not describe it as grecs du roi. Closing the likeness gap requires Option A (commission) or Option B (scan-traced revival) — that is a funded decision, not a 26th ligature pass.
+7. **Be honest about what you ship.** Option C (stylized Gazis composite) is **closed**. Do not describe Gazis costumes as grecs du roi. **Thesis (2026-12-04, t_9b49d908):** Jon commissioned the *agents*; method is an exemplar-averaged revival from 1550 metal impressions (Option B), new OFL family `GrecsDuRoi`. A paid human designer (classic Option A) is the escalation if tag `masters-v0` still fails the overlay gate. Binding plan: `docs/implementation-plan.md`. Resume: `docs/TODO.md`.
 8. **Verify the delivered bytes.** Deploys assert authenticated 200 (basic auth for private-mode), correct host `greek.craven.fr`, and the expected sha256 of HTML + font. Text integrity (polytonic copy-paste, no fake-bold, sigma rules) is covered by automated tests, not by eyeballing.
 
 ---
@@ -71,3 +71,7 @@ Run against the authenticated live URL (or the staging host) after each single-f
 ## Waivers
 
 _No open waivers._ A gate waiver is recorded here as: `- <gate>: <reason> — owner <name>, expires <date>`.
+
+## Decision log
+
+- **2026-12-04 (t_9b49d908):** Human: agents are the commission; method may be scan-trace or otherwise if the web result is Grecs du roi polytonic. Orchestrator chose exemplar-averaged revival (Option B), family `GrecsDuRoi`. Overlay FAIL still blocks any live font swap. See `docs/implementation-plan.md`.

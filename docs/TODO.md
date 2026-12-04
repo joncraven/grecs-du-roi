@@ -1,0 +1,67 @@
+# Grecs du Roi — resume checklist
+
+Source of truth for the *method*: `docs/implementation-plan.md` (2026-12-04, t_9b49d908).
+Charter (gates): `docs/rebuild-charter.md`.
+Do not treat this file as permission to costume Gazis or to deploy.
+
+## Settled
+
+- [x] Root causes of the failed iterations (audit `docs/estienne-john1-revision-audit.md`)
+- [x] Live site rolled back to v1-published (tag `ROLLBACK-to-v1`; HTML 15185 B `f28fc2ad5967c910`; cursive woff2 38172 B `4369ee291de96580`)
+- [x] Rebuild charter (likeness can fail the build; freeze masters; one letter/commit; flagship is a folio)
+- [x] Builder on main no longer emits lab chrome by default (`9821a74`; `--lab` exits 1)
+- [x] **Thesis:** agent-commissioned **exemplar-averaged revival** (Option B). Option C forbidden. Human type-designer RFQ only if `masters-v0` + overlay still FAIL.
+- [x] New family name `GrecsDuRoi` — not a Gazis fork
+- [x] Live flagship frozen until overlay PASS
+
+## Phase 1 — sources + license kill-switch
+
+- [ ] Re-check GFS / Matthiopoulos for an OFL Grecs du roi file
+- [ ] If OFL file exists: lab-page overlay; SHIP-EXISTING or DRAW
+- [ ] If DRAW: Zenodo 7876098 + PD full-page scans on disk
+- [ ] `revival/sources/MANIFEST.json` with sha256 + license per file
+- [ ] Do not touch flagship HTML / do not deploy
+
+## Phase 2 — John 1 inventory + exemplars
+
+- [ ] `revival/inventory/john1.json` (schema in the plan)
+- [ ] ≥5 exemplar crops per base letter
+- [ ] Every ink shape on `src/estienne-scan.jpg` has a slot
+
+## Phase 3 — frozen masters
+
+- [ ] Empty UFO `revival/ufo/GrecsDuRoi.ufo` (new family)
+- [ ] One letter per commit on a feature branch
+- [ ] Crop vs 1550 scan after each frequent letter; revert on regression
+- [ ] Tag `masters-v0`
+- [ ] Flagship HTML blob still `170db827`
+
+## Phase 4 — marks / polytonic
+
+- [ ] GPOS anchors (`top`, `bottom`, `iota_sub`)
+- [ ] Nomina = letters + U+0304 (no PUA)
+- [ ] Builder NFC nomina test still green
+
+## Phase 5 — John 1 ligatures
+
+- [ ] Fused forms from exemplars, not overlap-glue of Gazis
+- [ ] `liga`/`clig`/`dlig` only (no `rlig`)
+- [ ] HarfBuzz on/off; copy-paste still plain Greek
+- [ ] Coverage % recorded, **not** a ship gate
+
+## Phase 6 — overlay PASS then live swap
+
+- [ ] CSS measure so render_lines ≈ scan_lines (21, not 34)
+- [ ] `python3 tools/halfline_check.py` → PASS (`worst_px` ≤ half-line)
+- [ ] Five letter crops vs scan in `qa-evidence/revival/`
+- [ ] Flagship `@font-face` → `grecs-du-roi.woff2` + cache-bust
+- [ ] Charter checklist all green
+- [ ] Authenticated 200 on `greek.craven.fr` with matching sha256
+- [ ] Commit names the revert command
+
+## Never
+
+- [ ] Merge overlay-FAIL HTML
+- [ ] Run `deploy/deploy.sh` from a font-WIP HEAD
+- [ ] Stage unrelated `qa-evidence/overlay-halfline.json` / `sigma-t_dce75f19/`
+- [ ] Resume `cursive_masters.py` / `ligature_engine.py` costumes
