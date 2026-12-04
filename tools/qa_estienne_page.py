@@ -2,9 +2,10 @@
 """Render src/estienne-john1.html in Chromium+Firefox, screenshot it, and
 run the same-Unicode copy invariant check (Phase 2.4 QA)."""
 import sys
+from pathlib import Path
 from playwright.sync_api import sync_playwright
 
-base = "/Volumes/RAID10/jon/Projects/grecs-du-roi"
+base = str(Path(__file__).resolve().parent.parent)
 url = "file://" + base + "/src/estienne-john1.html"
 ev = base + "/qa-evidence"
 

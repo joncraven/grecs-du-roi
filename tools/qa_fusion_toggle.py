@@ -21,8 +21,9 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 
-BASE = "/Volumes/RAID10/jon/Projects/grecs-du-roi"
+BASE = str(Path(__file__).resolve().parent.parent)
 CACHE = os.path.expanduser("~/Library/Caches/ms-playwright")
 
 PROBES = ["γερ", "μω", "οὖν", "φησὶ",          # gate four

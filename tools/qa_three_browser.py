@@ -30,8 +30,9 @@ import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from check_page_text import check_copy  # shared collation invariant
+from pathlib import Path
 
-BASE = "/Volumes/RAID10/jon/Projects/grecs-du-roi"
+BASE = str(Path(__file__).resolve().parent.parent)
 URL = "file://" + BASE + "/src/estienne-john1.html"
 EV = BASE + "/qa-evidence"
 CACHE = os.path.expanduser("~/Library/Caches/ms-playwright")

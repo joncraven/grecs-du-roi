@@ -26,8 +26,9 @@ Tiers (unchanged from the Phase 2.0 gate):
 """
 import json
 import unicodedata
+from pathlib import Path
 
-BASE = "/Volumes/RAID10/jon/Projects/grecs-du-roi"
+BASE = str(Path(__file__).resolve().parent.parent)
 
 
 def load_expected():

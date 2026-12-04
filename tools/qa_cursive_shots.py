@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Screenshot src/cursive-compare.html (Phase 2.1 side-by-side evidence)."""
 import glob, os, sys
+from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 cache = os.path.expanduser("~/Library/Caches/ms-playwright")
 cr = sorted(glob.glob(cache + "/chromium-*/chrome-mac-arm64/*.app/Contents/MacOS/Google Chrome for Testing"))
 ff = sorted(glob.glob(cache + "/firefox-*/firefox/*.app/Contents/MacOS/firefox"))
-base = "/Volumes/RAID10/jon/Projects/grecs-du-roi"
+base = str(Path(__file__).resolve().parent.parent)
 url = "file://" + base + "/src/cursive-compare.html"
 
 with sync_playwright() as p:

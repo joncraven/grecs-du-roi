@@ -2,9 +2,10 @@
 """Render src/estienne-john1.html to src/estienne-render.png (folio element
 only, 2x) for the estienne-compare.html overlay harness."""
 import glob, os
+from pathlib import Path
 from playwright.sync_api import sync_playwright
 
-base = "/Volumes/RAID10/jon/Projects/grecs-du-roi"
+base = str(Path(__file__).resolve().parent.parent)
 cache = os.path.expanduser("~/Library/Caches/ms-playwright")
 chromium = sorted(glob.glob(cache + "/chromium-*/chrome-mac-arm64/*.app/Contents/MacOS/Google Chrome for Testing")) \
     or sorted(glob.glob("/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"))

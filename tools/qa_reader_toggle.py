@@ -21,8 +21,9 @@ Exit 0 = all engines green. Engine discovery mirrors qa_fusion_toggle.py.
 import glob
 import os
 import sys
+from pathlib import Path
 
-BASE = "/Volumes/RAID10/jon/Projects/grecs-du-roi"
+BASE = str(Path(__file__).resolve().parent.parent)
 CACHE = os.path.expanduser("~/Library/Caches/ms-playwright")
 
 

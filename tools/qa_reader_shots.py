@@ -2,11 +2,12 @@
 """Capture Phase 2.5 reader-toggle evidence + Firefox Didot bbox probe."""
 import glob
 import os
+from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 
 CACHE = os.path.expanduser("~/Library/Caches/ms-playwright")
-BASE = "/Volumes/RAID10/jon/Projects/grecs-du-roi"
+BASE = str(Path(__file__).resolve().parent.parent)
 
 chrom = sorted(glob.glob(
     CACHE + "/chromium-*/chrome-mac-arm64/*.app/Contents/MacOS/Google Chrome for Testing"))[-1]
