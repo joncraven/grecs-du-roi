@@ -568,12 +568,14 @@ def build_inventory(letter_files: dict[str, list[Path]], extra: dict[str, list[P
     slots = []
 
     def add(gname, unicode, role, count, paths, note=None):
+        seen = set()
+        uniq = [rel(p) for p in paths if not (str(p) in seen or seen.add(str(p)))]
         rec = {
             "gname": gname,
             "unicode": unicode,
             "role": role,
             "count_on_page": int(count),
-            "exemplars": [rel(p) for p in paths],
+            "exemplars": uniq,
         }
         if note:
             rec["note"] = note
@@ -633,6 +635,7 @@ def build_inventory(letter_files: dict[str, list[Path]], extra: dict[str, list[P
         "Alpha",
         "Beta",
         "Gamma",
+        "Delta",
         "Epsilon",
         "Eta",
         "Theta",

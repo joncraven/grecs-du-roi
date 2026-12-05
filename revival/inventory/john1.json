@@ -453,14 +453,6 @@
         "revival/exemplars/cap-Alpha/005.png",
         "revival/exemplars/cap-Alpha/006.png",
         "revival/exemplars/cap-Alpha/007.png",
-        "revival/exemplars/cap-Alpha/008.png",
-        "revival/exemplars/cap-Alpha/001.png",
-        "revival/exemplars/cap-Alpha/002.png",
-        "revival/exemplars/cap-Alpha/003.png",
-        "revival/exemplars/cap-Alpha/004.png",
-        "revival/exemplars/cap-Alpha/005.png",
-        "revival/exemplars/cap-Alpha/006.png",
-        "revival/exemplars/cap-Alpha/007.png",
         "revival/exemplars/cap-Alpha/008.png"
       ]
     },
@@ -472,11 +464,6 @@
       "role": "letter",
       "count_on_page": 1,
       "exemplars": [
-        "revival/exemplars/cap-Beta/001.png",
-        "revival/exemplars/cap-Beta/002.png",
-        "revival/exemplars/cap-Beta/003.png",
-        "revival/exemplars/cap-Beta/004.png",
-        "revival/exemplars/cap-Beta/005.png",
         "revival/exemplars/cap-Beta/001.png",
         "revival/exemplars/cap-Beta/002.png",
         "revival/exemplars/cap-Beta/003.png",
@@ -499,16 +486,27 @@
         "revival/exemplars/cap-Gamma/005.png",
         "revival/exemplars/cap-Gamma/006.png",
         "revival/exemplars/cap-Gamma/007.png",
-        "revival/exemplars/cap-Gamma/008.png",
-        "revival/exemplars/cap-Gamma/001.png",
-        "revival/exemplars/cap-Gamma/002.png",
-        "revival/exemplars/cap-Gamma/003.png",
-        "revival/exemplars/cap-Gamma/004.png",
-        "revival/exemplars/cap-Gamma/005.png",
-        "revival/exemplars/cap-Gamma/006.png",
-        "revival/exemplars/cap-Gamma/007.png",
         "revival/exemplars/cap-Gamma/008.png"
       ]
+    },
+    {
+      "gname": "Delta",
+      "unicode": [
+        "Δ"
+      ],
+      "role": "letter",
+      "count_on_page": 4,
+      "exemplars": [
+        "revival/exemplars/cap-Delta/001.png",
+        "revival/exemplars/cap-Delta/002.png",
+        "revival/exemplars/cap-Delta/003.png",
+        "revival/exemplars/cap-Delta/004.png",
+        "revival/exemplars/cap-Delta/005.png",
+        "revival/exemplars/cap-Delta/006.png",
+        "revival/exemplars/cap-Delta/007.png",
+        "revival/exemplars/cap-Delta/008.png"
+      ],
+      "note": "Triangular capital Delta as marginal chapter numeral (Λκ. β´. Δ´ etc.); distinct from minuscule delta. Not in the head-title."
     },
     {
       "gname": "Epsilon",
@@ -518,14 +516,6 @@
       "role": "letter",
       "count_on_page": 10,
       "exemplars": [
-        "revival/exemplars/cap-Epsilon/001.png",
-        "revival/exemplars/cap-Epsilon/002.png",
-        "revival/exemplars/cap-Epsilon/003.png",
-        "revival/exemplars/cap-Epsilon/004.png",
-        "revival/exemplars/cap-Epsilon/005.png",
-        "revival/exemplars/cap-Epsilon/006.png",
-        "revival/exemplars/cap-Epsilon/007.png",
-        "revival/exemplars/cap-Epsilon/008.png",
         "revival/exemplars/cap-Epsilon/001.png",
         "revival/exemplars/cap-Epsilon/002.png",
         "revival/exemplars/cap-Epsilon/003.png",
@@ -551,14 +541,6 @@
         "revival/exemplars/cap-Eta/005.png",
         "revival/exemplars/cap-Eta/006.png",
         "revival/exemplars/cap-Eta/007.png",
-        "revival/exemplars/cap-Eta/008.png",
-        "revival/exemplars/cap-Eta/001.png",
-        "revival/exemplars/cap-Eta/002.png",
-        "revival/exemplars/cap-Eta/003.png",
-        "revival/exemplars/cap-Eta/004.png",
-        "revival/exemplars/cap-Eta/005.png",
-        "revival/exemplars/cap-Eta/006.png",
-        "revival/exemplars/cap-Eta/007.png",
         "revival/exemplars/cap-Eta/008.png"
       ]
     },
@@ -574,11 +556,6 @@
         "revival/exemplars/cap-Theta/002.png",
         "revival/exemplars/cap-Theta/003.png",
         "revival/exemplars/cap-Theta/004.png",
-        "revival/exemplars/cap-Theta/005.png",
-        "revival/exemplars/cap-Theta/001.png",
-        "revival/exemplars/cap-Theta/002.png",
-        "revival/exemplars/cap-Theta/003.png",
-        "revival/exemplars/cap-Theta/004.png",
         "revival/exemplars/cap-Theta/005.png"
       ]
     },
@@ -590,14 +567,6 @@
       "role": "letter",
       "count_on_page": 7,
       "exemplars": [
-        "revival/exemplars/cap-Iota/001.png",
-        "revival/exemplars/cap-Iota/002.png",
-        "revival/exemplars/cap-Iota/003.png",
-        "revival/exemplars/cap-Iota/004.png",
-        "revival/exemplars/cap-Iota/005.png",
-        "revival/exemplars/cap-Iota/006.png",
-        "revival/exemplars/cap-Iota/007.png",
-        "revival/exemplars/cap-Iota/008.png",
         "revival/exemplars/cap-Iota/001.png",
         "revival/exemplars/cap-Iota/002.png",
         "revival/exemplars/cap-Iota/003.png",
@@ -623,14 +592,6 @@
         "revival/exemplars/cap-Kappa/005.png",
         "revival/exemplars/cap-Kappa/006.png",
         "revival/exemplars/cap-Kappa/007.png",
-        "revival/exemplars/cap-Kappa/008.png",
-        "revival/exemplars/cap-Kappa/001.png",
-        "revival/exemplars/cap-Kappa/002.png",
-        "revival/exemplars/cap-Kappa/003.png",
-        "revival/exemplars/cap-Kappa/004.png",
-        "revival/exemplars/cap-Kappa/005.png",
-        "revival/exemplars/cap-Kappa/006.png",
-        "revival/exemplars/cap-Kappa/007.png",
         "revival/exemplars/cap-Kappa/008.png"
       ]
     },
@@ -642,14 +603,6 @@
       "role": "letter",
       "count_on_page": 6,
       "exemplars": [
-        "revival/exemplars/cap-Lambda/001.png",
-        "revival/exemplars/cap-Lambda/002.png",
-        "revival/exemplars/cap-Lambda/003.png",
-        "revival/exemplars/cap-Lambda/004.png",
-        "revival/exemplars/cap-Lambda/005.png",
-        "revival/exemplars/cap-Lambda/006.png",
-        "revival/exemplars/cap-Lambda/007.png",
-        "revival/exemplars/cap-Lambda/008.png",
         "revival/exemplars/cap-Lambda/001.png",
         "revival/exemplars/cap-Lambda/002.png",
         "revival/exemplars/cap-Lambda/003.png",
@@ -675,14 +628,6 @@
         "revival/exemplars/cap-Mu/005.png",
         "revival/exemplars/cap-Mu/006.png",
         "revival/exemplars/cap-Mu/007.png",
-        "revival/exemplars/cap-Mu/008.png",
-        "revival/exemplars/cap-Mu/001.png",
-        "revival/exemplars/cap-Mu/002.png",
-        "revival/exemplars/cap-Mu/003.png",
-        "revival/exemplars/cap-Mu/004.png",
-        "revival/exemplars/cap-Mu/005.png",
-        "revival/exemplars/cap-Mu/006.png",
-        "revival/exemplars/cap-Mu/007.png",
         "revival/exemplars/cap-Mu/008.png"
       ]
     },
@@ -699,12 +644,6 @@
         "revival/exemplars/cap-Nu/003.png",
         "revival/exemplars/cap-Nu/004.png",
         "revival/exemplars/cap-Nu/005.png",
-        "revival/exemplars/cap-Nu/006.png",
-        "revival/exemplars/cap-Nu/001.png",
-        "revival/exemplars/cap-Nu/002.png",
-        "revival/exemplars/cap-Nu/003.png",
-        "revival/exemplars/cap-Nu/004.png",
-        "revival/exemplars/cap-Nu/005.png",
         "revival/exemplars/cap-Nu/006.png"
       ]
     },
@@ -716,14 +655,6 @@
       "role": "letter",
       "count_on_page": 10,
       "exemplars": [
-        "revival/exemplars/cap-Omicron/001.png",
-        "revival/exemplars/cap-Omicron/002.png",
-        "revival/exemplars/cap-Omicron/003.png",
-        "revival/exemplars/cap-Omicron/004.png",
-        "revival/exemplars/cap-Omicron/005.png",
-        "revival/exemplars/cap-Omicron/006.png",
-        "revival/exemplars/cap-Omicron/007.png",
-        "revival/exemplars/cap-Omicron/008.png",
         "revival/exemplars/cap-Omicron/001.png",
         "revival/exemplars/cap-Omicron/002.png",
         "revival/exemplars/cap-Omicron/003.png",
@@ -749,14 +680,6 @@
         "revival/exemplars/cap-Pi/005.png",
         "revival/exemplars/cap-Pi/006.png",
         "revival/exemplars/cap-Pi/007.png",
-        "revival/exemplars/cap-Pi/008.png",
-        "revival/exemplars/cap-Pi/001.png",
-        "revival/exemplars/cap-Pi/002.png",
-        "revival/exemplars/cap-Pi/003.png",
-        "revival/exemplars/cap-Pi/004.png",
-        "revival/exemplars/cap-Pi/005.png",
-        "revival/exemplars/cap-Pi/006.png",
-        "revival/exemplars/cap-Pi/007.png",
         "revival/exemplars/cap-Pi/008.png"
       ]
     },
@@ -768,14 +691,6 @@
       "role": "letter",
       "count_on_page": 2,
       "exemplars": [
-        "revival/exemplars/cap-Tau/001.png",
-        "revival/exemplars/cap-Tau/002.png",
-        "revival/exemplars/cap-Tau/003.png",
-        "revival/exemplars/cap-Tau/004.png",
-        "revival/exemplars/cap-Tau/005.png",
-        "revival/exemplars/cap-Tau/006.png",
-        "revival/exemplars/cap-Tau/007.png",
-        "revival/exemplars/cap-Tau/008.png",
         "revival/exemplars/cap-Tau/001.png",
         "revival/exemplars/cap-Tau/002.png",
         "revival/exemplars/cap-Tau/003.png",
@@ -798,11 +713,6 @@
         "revival/exemplars/cap-Upsilon/002.png",
         "revival/exemplars/cap-Upsilon/003.png",
         "revival/exemplars/cap-Upsilon/004.png",
-        "revival/exemplars/cap-Upsilon/005.png",
-        "revival/exemplars/cap-Upsilon/001.png",
-        "revival/exemplars/cap-Upsilon/002.png",
-        "revival/exemplars/cap-Upsilon/003.png",
-        "revival/exemplars/cap-Upsilon/004.png",
         "revival/exemplars/cap-Upsilon/005.png"
       ]
     },
@@ -819,12 +729,6 @@
         "revival/exemplars/cap-Chi/003.png",
         "revival/exemplars/cap-Chi/004.png",
         "revival/exemplars/cap-Chi/005.png",
-        "revival/exemplars/cap-Chi/006.png",
-        "revival/exemplars/cap-Chi/001.png",
-        "revival/exemplars/cap-Chi/002.png",
-        "revival/exemplars/cap-Chi/003.png",
-        "revival/exemplars/cap-Chi/004.png",
-        "revival/exemplars/cap-Chi/005.png",
         "revival/exemplars/cap-Chi/006.png"
       ]
     },
@@ -836,11 +740,6 @@
       "role": "letter",
       "count_on_page": 1,
       "exemplars": [
-        "revival/exemplars/cap-Omega/001.png",
-        "revival/exemplars/cap-Omega/002.png",
-        "revival/exemplars/cap-Omega/003.png",
-        "revival/exemplars/cap-Omega/004.png",
-        "revival/exemplars/cap-Omega/005.png",
         "revival/exemplars/cap-Omega/001.png",
         "revival/exemplars/cap-Omega/002.png",
         "revival/exemplars/cap-Omega/003.png",
@@ -1079,7 +978,7 @@
         "́"
       ],
       "role": "mark",
-      "count_on_page": 1,
+      "count_on_page": 101,
       "exemplars": [],
       "note": "acute"
     },
@@ -1089,7 +988,7 @@
         "̀"
       ],
       "role": "mark",
-      "count_on_page": 1,
+      "count_on_page": 61,
       "exemplars": [],
       "note": "grave"
     },
@@ -1099,19 +998,20 @@
         "͂"
       ],
       "role": "mark",
-      "count_on_page": 1,
+      "count_on_page": 50,
       "exemplars": [],
       "note": "circumflex"
     },
     {
       "gname": "psili",
       "unicode": [
-        "̓"
+        "̓",
+        "᾽"
       ],
       "role": "mark",
-      "count_on_page": 1,
+      "count_on_page": 102,
       "exemplars": [],
-      "note": "smooth breathing"
+      "note": "smooth breathing; same punch also serves as the koronis/elision mark U+1FBD (5 sites: δι᾽, ἀλλ᾽)"
     },
     {
       "gname": "dasia",
@@ -1119,7 +1019,7 @@
         "̔"
       ],
       "role": "mark",
-      "count_on_page": 1,
+      "count_on_page": 38,
       "exemplars": [],
       "note": "rough breathing"
     },
@@ -1129,7 +1029,7 @@
         "ͅ"
       ],
       "role": "mark",
-      "count_on_page": 1,
+      "count_on_page": 10,
       "exemplars": [],
       "note": "iota subscript"
     },
@@ -1139,7 +1039,7 @@
         "̈"
       ],
       "role": "mark",
-      "count_on_page": 1,
+      "count_on_page": 0,
       "exemplars": [],
       "note": "diaeresis"
     },
@@ -1149,7 +1049,7 @@
         "̄"
       ],
       "role": "mark",
-      "count_on_page": 1,
+      "count_on_page": 12,
       "exemplars": [],
       "note": "nomen sacrum overline"
     },
@@ -1168,12 +1068,6 @@
         "revival/exemplars/kai/003.png",
         "revival/exemplars/kai/004.png",
         "revival/exemplars/kai/005.png",
-        "revival/exemplars/kai/006.png",
-        "revival/exemplars/kai/001.png",
-        "revival/exemplars/kai/002.png",
-        "revival/exemplars/kai/003.png",
-        "revival/exemplars/kai/004.png",
-        "revival/exemplars/kai/005.png",
         "revival/exemplars/kai/006.png"
       ],
       "note": "και / καὶ fused sort (ϗ-like)"
@@ -1187,12 +1081,6 @@
       "role": "ligature",
       "count_on_page": 1,
       "exemplars": [
-        "revival/exemplars/ou/001.png",
-        "revival/exemplars/ou/002.png",
-        "revival/exemplars/ou/003.png",
-        "revival/exemplars/ou/004.png",
-        "revival/exemplars/ou/005.png",
-        "revival/exemplars/ou/006.png",
         "revival/exemplars/ou/001.png",
         "revival/exemplars/ou/002.png",
         "revival/exemplars/ou/003.png",
@@ -1249,12 +1137,6 @@
         "revival/exemplars/pr/003.png",
         "revival/exemplars/pr/004.png",
         "revival/exemplars/pr/005.png",
-        "revival/exemplars/pr/006.png",
-        "revival/exemplars/pr/001.png",
-        "revival/exemplars/pr/002.png",
-        "revival/exemplars/pr/003.png",
-        "revival/exemplars/pr/004.png",
-        "revival/exemplars/pr/005.png",
         "revival/exemplars/pr/006.png"
       ],
       "note": "πρ (πρὸς, πρῶτος)"
@@ -1285,12 +1167,6 @@
         "revival/exemplars/eis/003.png",
         "revival/exemplars/eis/004.png",
         "revival/exemplars/eis/005.png",
-        "revival/exemplars/eis/006.png",
-        "revival/exemplars/eis/001.png",
-        "revival/exemplars/eis/002.png",
-        "revival/exemplars/eis/003.png",
-        "revival/exemplars/eis/004.png",
-        "revival/exemplars/eis/005.png",
         "revival/exemplars/eis/006.png"
       ],
       "note": "εἰς fused"
@@ -1305,12 +1181,6 @@
       "role": "ligature",
       "count_on_page": 1,
       "exemplars": [
-        "revival/exemplars/ton/001.png",
-        "revival/exemplars/ton/002.png",
-        "revival/exemplars/ton/003.png",
-        "revival/exemplars/ton/004.png",
-        "revival/exemplars/ton/005.png",
-        "revival/exemplars/ton/006.png",
         "revival/exemplars/ton/001.png",
         "revival/exemplars/ton/002.png",
         "revival/exemplars/ton/003.png",
@@ -1335,12 +1205,6 @@
         "revival/exemplars/tes/003.png",
         "revival/exemplars/tes/004.png",
         "revival/exemplars/tes/005.png",
-        "revival/exemplars/tes/006.png",
-        "revival/exemplars/tes/001.png",
-        "revival/exemplars/tes/002.png",
-        "revival/exemplars/tes/003.png",
-        "revival/exemplars/tes/004.png",
-        "revival/exemplars/tes/005.png",
         "revival/exemplars/tes/006.png"
       ],
       "note": "τῆς fused"
@@ -1355,12 +1219,6 @@
       "role": "ligature",
       "count_on_page": 1,
       "exemplars": [
-        "revival/exemplars/twn/001.png",
-        "revival/exemplars/twn/002.png",
-        "revival/exemplars/twn/003.png",
-        "revival/exemplars/twn/004.png",
-        "revival/exemplars/twn/005.png",
-        "revival/exemplars/twn/006.png",
         "revival/exemplars/twn/001.png",
         "revival/exemplars/twn/002.png",
         "revival/exemplars/twn/003.png",
@@ -1417,12 +1275,6 @@
         "revival/exemplars/th/003.png",
         "revival/exemplars/th/004.png",
         "revival/exemplars/th/005.png",
-        "revival/exemplars/th/006.png",
-        "revival/exemplars/th/001.png",
-        "revival/exemplars/th/002.png",
-        "revival/exemplars/th/003.png",
-        "revival/exemplars/th/004.png",
-        "revival/exemplars/th/005.png",
         "revival/exemplars/th/006.png"
       ],
       "note": "τη / τὴν"
@@ -1459,12 +1311,6 @@
       "role": "ligature",
       "count_on_page": 1,
       "exemplars": [
-        "revival/exemplars/de/001.png",
-        "revival/exemplars/de/002.png",
-        "revival/exemplars/de/003.png",
-        "revival/exemplars/de/004.png",
-        "revival/exemplars/de/005.png",
-        "revival/exemplars/de/006.png",
         "revival/exemplars/de/001.png",
         "revival/exemplars/de/002.png",
         "revival/exemplars/de/003.png",
@@ -1551,7 +1397,7 @@
         "."
       ],
       "role": "punct",
-      "count_on_page": 1,
+      "count_on_page": 161,
       "exemplars": [],
       "note": "full stop"
     },
@@ -1561,7 +1407,7 @@
         ","
       ],
       "role": "punct",
-      "count_on_page": 1,
+      "count_on_page": 77,
       "exemplars": [],
       "note": "comma"
     },
@@ -1571,7 +1417,7 @@
         ":"
       ],
       "role": "punct",
-      "count_on_page": 1,
+      "count_on_page": 113,
       "exemplars": [],
       "note": "raised/upper colon before v5"
     },
@@ -1581,7 +1427,7 @@
         "·"
       ],
       "role": "punct",
-      "count_on_page": 1,
+      "count_on_page": 3,
       "exemplars": [],
       "note": "ano teleia / high stop"
     },
@@ -1591,9 +1437,9 @@
         "’"
       ],
       "role": "punct",
-      "count_on_page": 1,
+      "count_on_page": 0,
       "exemplars": [],
-      "note": "elision (δι᾽, ἀλλ᾽)"
+      "note": "elision mark; on this folio the elision ink is the koronis U+1FBD (see psili slot unicode). U+2019 not used in the type."
     },
     {
       "gname": "paren.left",
@@ -1601,7 +1447,7 @@
         "("
       ],
       "role": "punct",
-      "count_on_page": 1,
+      "count_on_page": 51,
       "exemplars": [],
       "note": "1:14 parenthesis"
     },
@@ -1611,7 +1457,7 @@
         ")"
       ],
       "role": "punct",
-      "count_on_page": 1,
+      "count_on_page": 51,
       "exemplars": [],
       "note": "1:14 parenthesis"
     },
@@ -1621,7 +1467,7 @@
         "-"
       ],
       "role": "punct",
-      "count_on_page": 1,
+      "count_on_page": 134,
       "exemplars": [],
       "note": "line-end continuation hyphen"
     },
@@ -1631,7 +1477,7 @@
         "´"
       ],
       "role": "punct",
-      "count_on_page": 1,
+      "count_on_page": 66,
       "exemplars": [],
       "note": "numeral keraia in margin (α´)"
     },
@@ -1641,9 +1487,9 @@
         "ϛ"
       ],
       "role": "punct",
-      "count_on_page": 1,
+      "count_on_page": 2,
       "exemplars": [],
-      "note": "verse-6 numeral if present; stigma/στ sort"
+      "note": "stigma numeral ϛ´ at verse 6 (ϛ´) and 16 (ιϛ´) in the marginal numerals."
     },
     {
       "gname": "endmark.li",
