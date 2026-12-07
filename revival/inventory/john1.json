@@ -58,8 +58,10 @@
         "revival/exemplars/gamma/005.png",
         "revival/exemplars/gamma/006.png",
         "revival/exemplars/gamma/007.png",
-        "revival/exemplars/gamma/008.png"
-      ]
+        "revival/exemplars/gamma/008.png",
+        "revival/exemplars/gamma/009.png"
+      ],
+      "provenance": "rework t_58b9e9d5 (review r2): per-crop vision-QC'd isolated punches; clusters/ligatures/subscripts culled"
     },
     {
       "gname": "delta",
@@ -76,8 +78,10 @@
         "revival/exemplars/delta/005.png",
         "revival/exemplars/delta/006.png",
         "revival/exemplars/delta/007.png",
-        "revival/exemplars/delta/008.png"
-      ]
+        "revival/exemplars/delta/008.png",
+        "revival/exemplars/delta/009.png"
+      ],
+      "provenance": "rework t_58b9e9d5 (review r2): per-crop vision-QC'd isolated punches; clusters/ligatures/subscripts culled"
     },
     {
       "gname": "epsilon",
@@ -93,9 +97,9 @@
         "revival/exemplars/epsilon/004.png",
         "revival/exemplars/epsilon/005.png",
         "revival/exemplars/epsilon/006.png",
-        "revival/exemplars/epsilon/007.png",
-        "revival/exemplars/epsilon/008.png"
-      ]
+        "revival/exemplars/epsilon/007.png"
+      ],
+      "provenance": "rework t_58b9e9d5 (review r2): per-crop vision-QC'd isolated punches; clusters/ligatures/subscripts culled"
     },
     {
       "gname": "zeta",
@@ -112,8 +116,13 @@
         "revival/exemplars/zeta/005.png",
         "revival/exemplars/zeta/006.png",
         "revival/exemplars/zeta/007.png",
-        "revival/exemplars/zeta/008.png"
-      ]
+        "revival/exemplars/zeta/008.png",
+        "revival/exemplars/zeta/009.png",
+        "revival/exemplars/zeta/010.png",
+        "revival/exemplars/zeta/011.png",
+        "revival/exemplars/zeta/012.png"
+      ],
+      "provenance": "rework t_58b9e9d5 (review r2): per-crop vision-QC'd isolated punches; clusters/ligatures/subscripts culled"
     },
     {
       "gname": "eta",
@@ -127,11 +136,9 @@
         "revival/exemplars/eta/002.png",
         "revival/exemplars/eta/003.png",
         "revival/exemplars/eta/004.png",
-        "revival/exemplars/eta/005.png",
-        "revival/exemplars/eta/006.png",
-        "revival/exemplars/eta/007.png",
-        "revival/exemplars/eta/008.png"
-      ]
+        "revival/exemplars/eta/005.png"
+      ],
+      "provenance": "rework t_58b9e9d5 (review r2): per-crop vision-QC'd isolated punches; clusters/ligatures/subscripts culled"
     },
     {
       "gname": "theta",
@@ -148,8 +155,13 @@
         "revival/exemplars/theta/005.png",
         "revival/exemplars/theta/006.png",
         "revival/exemplars/theta/007.png",
-        "revival/exemplars/theta/008.png"
-      ]
+        "revival/exemplars/theta/008.png",
+        "revival/exemplars/theta/009.png",
+        "revival/exemplars/theta/010.png",
+        "revival/exemplars/theta/011.png",
+        "revival/exemplars/theta/012.png"
+      ],
+      "provenance": "rework t_58b9e9d5 (review r2): per-crop vision-QC'd isolated punches; clusters/ligatures/subscripts culled"
     },
     {
       "gname": "iota",
@@ -163,11 +175,9 @@
         "revival/exemplars/iota/002.png",
         "revival/exemplars/iota/003.png",
         "revival/exemplars/iota/004.png",
-        "revival/exemplars/iota/005.png",
-        "revival/exemplars/iota/006.png",
-        "revival/exemplars/iota/007.png",
-        "revival/exemplars/iota/008.png"
-      ]
+        "revival/exemplars/iota/005.png"
+      ],
+      "provenance": "rework t_58b9e9d5 (review r2): per-crop vision-QC'd isolated punches; clusters/ligatures/subscripts culled"
     },
     {
       "gname": "kappa",
@@ -182,10 +192,9 @@
         "revival/exemplars/kappa/003.png",
         "revival/exemplars/kappa/004.png",
         "revival/exemplars/kappa/005.png",
-        "revival/exemplars/kappa/006.png",
-        "revival/exemplars/kappa/007.png",
-        "revival/exemplars/kappa/008.png"
-      ]
+        "revival/exemplars/kappa/006.png"
+      ],
+      "provenance": "rework t_58b9e9d5 (review r2): per-crop vision-QC'd isolated punches; clusters/ligatures/subscripts culled"
     },
     {
       "gname": "lambda",
@@ -202,8 +211,13 @@
         "revival/exemplars/lambda/005.png",
         "revival/exemplars/lambda/006.png",
         "revival/exemplars/lambda/007.png",
-        "revival/exemplars/lambda/008.png"
-      ]
+        "revival/exemplars/lambda/008.png",
+        "revival/exemplars/lambda/009.png",
+        "revival/exemplars/lambda/010.png",
+        "revival/exemplars/lambda/011.png",
+        "revival/exemplars/lambda/012.png"
+      ],
+      "provenance": "rework t_58b9e9d5 (review r2): per-crop vision-QC'd isolated punches; clusters/ligatures/subscripts culled"
     },
     {
       "gname": "mu",
@@ -220,8 +234,18 @@
         "revival/exemplars/mu/005.png",
         "revival/exemplars/mu/006.png",
         "revival/exemplars/mu/007.png",
-        "revival/exemplars/mu/008.png"
-      ]
+        "revival/exemplars/mu/008.png",
+        "revival/exemplars/mu/009.png",
+        "revival/exemplars/mu/010.png",
+        "revival/exemplars/mu/011.png",
+        "revival/exemplars/mu/012.png",
+        "revival/exemplars/mu/013.png",
+        "revival/exemplars/mu/014.png",
+        "revival/exemplars/mu/015.png",
+        "revival/exemplars/mu/016.png",
+        "revival/exemplars/mu/017.png"
+      ],
+      "provenance": "rework t_58b9e9d5 (review r2): per-crop vision-QC'd isolated punches; clusters/ligatures/subscripts culled"
     },
     {
       "gname": "nu",
@@ -237,9 +261,9 @@
         "revival/exemplars/nu/004.png",
         "revival/exemplars/nu/005.png",
         "revival/exemplars/nu/006.png",
-        "revival/exemplars/nu/007.png",
-        "revival/exemplars/nu/008.png"
-      ]
+        "revival/exemplars/nu/007.png"
+      ],
+      "provenance": "rework t_58b9e9d5 (review r2): per-crop vision-QC'd isolated punches; clusters/ligatures/subscripts culled"
     },
     {
       "gname": "xi",
@@ -254,7 +278,8 @@
         "revival/exemplars/xi/003.png",
         "revival/exemplars/xi/004.png",
         "revival/exemplars/xi/005.png"
-      ]
+      ],
+      "provenance": "rework t_58b9e9d5 (review r2): per-crop vision-QC'd isolated punches; clusters/ligatures/subscripts culled"
     },
     {
       "gname": "omicron",
@@ -270,9 +295,9 @@
         "revival/exemplars/omicron/004.png",
         "revival/exemplars/omicron/005.png",
         "revival/exemplars/omicron/006.png",
-        "revival/exemplars/omicron/007.png",
-        "revival/exemplars/omicron/008.png"
-      ]
+        "revival/exemplars/omicron/007.png"
+      ],
+      "provenance": "rework t_58b9e9d5 (review r2): per-crop vision-QC'd isolated punches; clusters/ligatures/subscripts culled"
     },
     {
       "gname": "pi",
@@ -288,9 +313,9 @@
         "revival/exemplars/pi/004.png",
         "revival/exemplars/pi/005.png",
         "revival/exemplars/pi/006.png",
-        "revival/exemplars/pi/007.png",
-        "revival/exemplars/pi/008.png"
-      ]
+        "revival/exemplars/pi/007.png"
+      ],
+      "provenance": "rework t_58b9e9d5 (review r2): per-crop vision-QC'd isolated punches; clusters/ligatures/subscripts culled"
     },
     {
       "gname": "rho",
@@ -306,9 +331,9 @@
         "revival/exemplars/rho/004.png",
         "revival/exemplars/rho/005.png",
         "revival/exemplars/rho/006.png",
-        "revival/exemplars/rho/007.png",
-        "revival/exemplars/rho/008.png"
-      ]
+        "revival/exemplars/rho/007.png"
+      ],
+      "provenance": "rework t_58b9e9d5 (review r2): per-crop vision-QC'd isolated punches; clusters/ligatures/subscripts culled"
     },
     {
       "gname": "sigma",
@@ -325,8 +350,10 @@
         "revival/exemplars/sigma/005.png",
         "revival/exemplars/sigma/006.png",
         "revival/exemplars/sigma/007.png",
-        "revival/exemplars/sigma/008.png"
-      ]
+        "revival/exemplars/sigma/008.png",
+        "revival/exemplars/sigma/009.png"
+      ],
+      "provenance": "rework t_58b9e9d5 (review r2): per-crop vision-QC'd isolated punches; clusters/ligatures/subscripts culled"
     },
     {
       "gname": "sigma.final",
@@ -343,8 +370,10 @@
         "revival/exemplars/sigma.final/005.png",
         "revival/exemplars/sigma.final/006.png",
         "revival/exemplars/sigma.final/007.png",
-        "revival/exemplars/sigma.final/008.png"
-      ]
+        "revival/exemplars/sigma.final/008.png",
+        "revival/exemplars/sigma.final/009.png"
+      ],
+      "provenance": "rework t_58b9e9d5 (review r2): per-crop vision-QC'd isolated punches; clusters/ligatures/subscripts culled"
     },
     {
       "gname": "tau",
@@ -361,8 +390,12 @@
         "revival/exemplars/tau/005.png",
         "revival/exemplars/tau/006.png",
         "revival/exemplars/tau/007.png",
-        "revival/exemplars/tau/008.png"
-      ]
+        "revival/exemplars/tau/008.png",
+        "revival/exemplars/tau/009.png",
+        "revival/exemplars/tau/010.png",
+        "revival/exemplars/tau/011.png"
+      ],
+      "provenance": "rework t_58b9e9d5 (review r2): per-crop vision-QC'd isolated punches; clusters/ligatures/subscripts culled"
     },
     {
       "gname": "upsilon",
@@ -396,9 +429,9 @@
         "revival/exemplars/phi/004.png",
         "revival/exemplars/phi/005.png",
         "revival/exemplars/phi/006.png",
-        "revival/exemplars/phi/007.png",
-        "revival/exemplars/phi/008.png"
-      ]
+        "revival/exemplars/phi/007.png"
+      ],
+      "provenance": "rework t_58b9e9d5 (review r2): per-crop vision-QC'd isolated punches; clusters/ligatures/subscripts culled"
     },
     {
       "gname": "chi",
@@ -416,7 +449,8 @@
         "revival/exemplars/chi/006.png",
         "revival/exemplars/chi/007.png",
         "revival/exemplars/chi/008.png"
-      ]
+      ],
+      "provenance": "rework t_58b9e9d5 (review r2): per-crop vision-QC'd isolated punches; clusters/ligatures/subscripts culled"
     },
     {
       "gname": "omega",
@@ -433,8 +467,12 @@
         "revival/exemplars/omega/005.png",
         "revival/exemplars/omega/006.png",
         "revival/exemplars/omega/007.png",
-        "revival/exemplars/omega/008.png"
-      ]
+        "revival/exemplars/omega/008.png",
+        "revival/exemplars/omega/009.png",
+        "revival/exemplars/omega/010.png",
+        "revival/exemplars/omega/011.png"
+      ],
+      "provenance": "rework t_58b9e9d5 (review r2): per-crop vision-QC'd isolated punches; clusters/ligatures/subscripts culled"
     },
     {
       "gname": "Alpha",
