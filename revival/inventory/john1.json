@@ -746,6 +746,25 @@
       ]
     },
     {
+      "gname": "Phi",
+      "unicode": [
+        "Φ"
+      ],
+      "role": "letter",
+      "count_on_page": 0,
+      "exemplars": [
+        "revival/exemplars/cap-Phi/001.png",
+        "revival/exemplars/cap-Phi/002.png",
+        "revival/exemplars/cap-Phi/003.png",
+        "revival/exemplars/cap-Phi/004.png",
+        "revival/exemplars/cap-Phi/005.png",
+        "revival/exemplars/cap-Phi/006.png",
+        "revival/exemplars/cap-Phi/007.png",
+        "revival/exemplars/cap-Phi/008.png"
+      ],
+      "note": "Capital Phi is NOT on folio 161: the collated text and the 1550 scan both set φῶς (1:5, 1:7-9) in minuscule φ, and no Φ occurs anywhere in the folio DOM. Slot kept per review round 1 request, with crops harvested from other 1550 Grecs-du-roi pages, to give the family its upright capital Phi for Phase 3."
+    },
+    {
       "gname": "Alpha.titling",
       "unicode": [
         "Α"

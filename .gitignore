@@ -29,3 +29,14 @@ deploy/PAYMENT_PUBLISH_APPROVED
 # t_bf1d5269: 1550 source originals (Zenodo zip ~386 MB, bibles-online PDF ~114 MB)
 # Track revival/sources/MANIFEST.json + revival/sources/samples/ only.
 revival/sources/originals/
+
+# t_9ad61666: Phase 2 scratch scripts, debug montage, cull ledgers (review r1 asked
+# the checkout to match the commit; crop_engine.py + build_john1.py stay tracked).
+revival/inventory/_*.py
+revival/inventory/_*.json
+revival/inventory/_montage/
+revival/inventory/_headers/
+
+# t_9ad61666: superseded harvest pipeline intermediates (47 MB; crop_engine.py is the
+# tracked engine that produced revival/exemplars).
+revival/pipeline/
