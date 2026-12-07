@@ -2,6 +2,8 @@
 """High-confidence glyph crops from ICDAR line images + PDF running titles."""
 from __future__ import annotations
 
+import hashlib
+import io
 import unicodedata
 from collections import defaultdict
 from pathlib import Path
@@ -175,6 +177,11 @@ def exemplar_dir(gname: str) -> Path:
     return EXEMPLARS / gname
 
 
+# crop-bytes registry, global across gnames: one physical crop may only ever
+# be saved once, so no two slots can share a byte-identical exemplar.
+_all_saved_digests: set[str] = set()
+
+
 def save_crop(im: Image.Image, gname: str, saved: dict[str, list[Path]], per: int) -> bool:
     if im is None:
         return False
@@ -187,11 +194,19 @@ def save_crop(im: Image.Image, gname: str, saved: dict[str, list[Path]], per: in
         return False
     if im.width < 5 or im.height < 10:
         return False
+    # byte-level dedupe, global across gnames: one physical crop may never be
+    # saved twice (neither within a slot nor under two different gnames)
+    buf = io.BytesIO()
+    im.save(buf, format="PNG", optimize=True)
+    digest = hashlib.sha256(buf.getvalue()).hexdigest()
+    if digest in _all_saved_digests:
+        return False
+    _all_saved_digests.add(digest)
     dest_dir = exemplar_dir(gname)
     dest_dir.mkdir(parents=True, exist_ok=True)
     n = len(saved[gname]) + 1
     dest = dest_dir / f"{n:03d}.png"
-    im.save(dest, optimize=True)
+    dest.write_bytes(buf.getvalue())
     saved[gname].append(dest)
     return True
 
@@ -258,6 +273,7 @@ def collect_letter_crops(per_letter: int = 8) -> dict[str, list[Path]]:
             pairs = align_equal_or_dtw(words, boxes)
             if not pairs:
                 continue
+            full_align = len(pairs) == len(words)
             for word, (xa, xb) in pairs:
                 letters = greek_letters(word)
                 if not letters:
@@ -270,14 +286,30 @@ def collect_letter_crops(per_letter: int = 8) -> dict[str, list[Path]]:
                             crop = tight_crop(im, word_im_box)
                             if crop is not None and crop.width <= h * 1.35:
                                 save_crop(crop, g, saved, per_letter)
+                    # ligature sorts: only trust a crop from a line whose
+                    # words and ink boxes align 1:1; otherwise the box may
+                    # hold a different word entirely. Width band: a fused
+                    # 2-3 letter sort sits between a single letter and ~2
+                    # letters wide — rejects whole-word and multi-word boxes.
                     wclean = word.strip(".,;:·’'`()[]¬")
-                    if wclean in LIG_WORDS and len(saved[LIG_WORDS[wclean]]) < 6:
-                        crop = tight_crop(im, word_im_box)
-                        if crop is not None:
-                            save_crop(crop, LIG_WORDS[wclean], saved, 6)
+                    if (wclean in LIG_WORDS
+                            and len(saved[LIG_WORDS[wclean]]) < 6):
+                        # only trust a line whose ENTIRE text is the ligature
+                        # sort: the whole-line crop is then unambiguously the
+                        # fused glyph. Multi-word lines mis-align constantly.
+                        if len(words) == 1:
+                            crop = tight_crop(im, (int(im.width * 0.1), 0,
+                                                   int(im.width * 0.9), h))
+                            if crop is not None and h * 0.5 <= crop.width <= h * 2.4:
+                                save_crop(crop, LIG_WORDS[wclean], saved, 6)
                     continue
 
                 # Pass 2: first ink-run of an exactly-aligned word = first letter.
+                # A ligature sort (και, δὲ …) is ONE fused glyph: its first run
+                # is the ligature, not the plain letter — label it only in pass 1.
+                wclean2 = word.strip(".,;:·’'`()[]¬")
+                if wclean2 in LIG_WORDS:
+                    continue
                 # Final sigma: last run, but only if it sits in the right 40% of the word.
                 sub = im.crop((max(0, xa - 2), 0, min(im.width, xb + 2), h))
                 sub_runs = merge_close_runs(runs_from_profile(ink_profile(sub), sub.height), gap=2)
@@ -298,12 +330,116 @@ def collect_letter_crops(per_letter: int = 8) -> dict[str, list[Path]]:
     return saved
 
 
+def harvest_aligned_word_interiors(need: dict[str, int],
+                                   saved: dict[str, list[Path]]) -> None:
+    """Pass 3: words whose ink segments 1:1 onto their GT letters give a
+    confident crop for EVERY letter position (not just first/last).
+
+    `need` maps gname -> target count; appends to `saved` in place.
+    """
+    for png_path, gt in iter_icdar():
+        if all(len(saved[g]) >= n for g, n in need.items()):
+            break
+        text = clean_gt(gt)
+        words = text.split()
+        if not words:
+            continue
+        try:
+            im = Image.open(png_path).convert("RGB")
+        except OSError:
+            continue
+        h = im.height
+        boxes = word_boxes(ink_profile(im), h)
+        pairs = align_equal_or_dtw(words, boxes)
+        if not pairs or len(pairs) != len(words):
+            continue  # only fully aligned lines
+        for word, (xa, xb) in pairs:
+            if word.strip(".,;:·’'`()[]¬") in LIG_WORDS:
+                continue
+            letters = greek_letters(word)
+            if not letters:
+                continue
+            if not any(g in need and len(saved[g]) < need[g] for g in letters):
+                continue
+            sub = im.crop((max(0, xa - 2), 0, min(im.width, xb + 2), h))
+            sub_runs = merge_close_runs(runs_from_profile(ink_profile(sub), sub.height), gap=2)
+            if len(sub_runs) != len(letters):
+                continue
+            ws = [b - a for a, b in sub_runs]
+            wmed = sorted(ws)[len(ws) // 2]
+            if any(w < wmed * 0.22 or w > wmed * 2.2 for w in ws):
+                continue
+            for g, (ra, rb) in zip(letters, sub_runs):
+                if g not in need or len(saved[g]) >= need[g]:
+                    continue
+                # caps (Ω, Ξ …) are wider than the minuscule gate allows
+                cap = h * (1.35 if g[:1].isupper() else 1.05)
+                if not _run_ok(ra, rb, h) and (rb - ra) > cap:
+                    continue
+                crop = tight_crop(sub, (ra, 0, rb, sub.height), pad=2)
+                if crop is not None and crop.width <= cap:
+                    save_crop(crop, g, saved, need[g])
+
+
+def harvest_glyphpos(need: dict[str, tuple[str, int]],
+                     saved: dict[str, list[Path]]) -> None:
+    """Targeted top-up: for GT words containing `need[g]` whose ink splits
+    into exactly len(letters) runs, take the run at the letter's index.
+
+    `need` maps gname -> (word, occurrence). Used for capital Ω which only
+    occurs fused inside ΤΩΝ in this corpus.
+    """
+    want = {w for w, _ in need.values()}
+    for png_path, gt in iter_icdar():
+        if all(len(saved[g]) >= 5 for g in need):
+            break
+        text = clean_gt(gt)
+        words = text.split()
+        if not any(w.strip(".,;:·’'`()[]¬") in want for w in words):
+            continue
+        try:
+            im = Image.open(png_path).convert("RGB")
+        except OSError:
+            continue
+        h = im.height
+        boxes = word_boxes(ink_profile(im), h)
+        if len(boxes) != len(words):
+            continue
+        for word, (xa, xb) in zip(words, boxes):
+            wclean = word.strip(".,;:·’'`()[]¬")
+            for g, (target, idx) in need.items():
+                if wclean != target or len(saved[g]) >= 5:
+                    continue
+                letters = greek_letters(word)
+                if len(letters) < 2 or idx >= len(letters):
+                    continue
+                sub = im.crop((max(0, xa - 2), 0, min(im.width, xb + 2), h))
+                sub_runs = merge_close_runs(runs_from_profile(ink_profile(sub), sub.height), gap=2)
+                if len(sub_runs) != len(letters):
+                    continue
+                ra, rb = sub_runs[idx]
+                crop = tight_crop(sub, (ra, 0, rb, sub.height), pad=2)
+                if crop is not None and crop.width <= h * 1.4:
+                    save_crop(crop, g, saved, 8)
+
+
 def collect_from_known_string(im: Image.Image, expected: str, y0: int, y1: int,
                               saved: dict[str, list[Path]], suffix: str, per: int) -> None:
     """Segment a horizontal band whose ink is `expected` (spaces included)."""
     band = im.crop((0, y0, im.width, y1))
+    matches = segment_known_band(band, expected)
+    if not matches:
+        return
+    for g, (a, b) in matches:
+        crop = tight_crop(band, (a, 0, b, band.height), pad=2)
+        if crop is None:
+            continue
+        save_crop(crop, g + suffix, saved, per)
+
+
+def _band_runs(band: Image.Image, min_frac: float, gap: int) -> list[tuple[int, int]]:
     ink = ink_profile(band)
-    runs = merge_close_runs(runs_from_profile(ink, band.height, min_frac=0.05, min_w=3), gap=1)
+    runs = merge_close_runs(runs_from_profile(ink, band.height, min_frac=min_frac, min_w=3), gap=gap)
     # Merge thin diacritic runs into the following letter.
     if runs:
         widths = sorted(b - a for a, b in runs)
@@ -320,29 +456,239 @@ def collect_from_known_string(im: Image.Image, expected: str, y0: int, y1: int,
                 merged.append((a, b))
                 i += 1
         runs = merged
+    return [r for r in runs if (r[1] - r[0]) < band.height * 2.2]
+
+
+# segmentation variants: print sizes/diacritic density differ page to page,
+# so try a small grid and take the first that aligns
+_SEG_VARIANTS = [(0.05, 1), (0.08, 1), (0.05, 3), (0.08, 3), (0.12, 2)]
+
+
+def segment_known_band(band: Image.Image, expected: str):
+    """Return [(gname_without_suffix, (x0, x1))] if the band's ink segments
+    1:1 onto `expected` under any segmentation variant, else None.
+
+    Strict: never relabel by width rank; a window is accepted only when it is
+    width-uniform, not fused with neighbouring ink, and its word gaps match
+    the expected spacing exactly.
+    """
     letters = []
+    word_bounds = []  # letter indices that end a word
     for ch in expected:
-        if ch.isspace() or ch in ".,;:":
+        if ch.isspace():
+            if letters:
+                word_bounds.append(len(letters) - 1)
+            continue
+        if ch in ".,;:·":
             continue
         g = base_gname(ch)
         if g:
-            letters.append(g + suffix)
-    runs = [r for r in runs if (r[1] - r[0]) < band.height * 2.2]
-    if len(runs) == len(letters):
-        best = runs
-    elif not letters:
-        return
-    elif len(runs) > len(letters):
-        # Titling diacritics/period: keep the N widest runs in x-order.
-        keep = sorted(runs, key=lambda r: r[1] - r[0], reverse=True)[: len(letters)]
-        best = sorted(keep, key=lambda r: r[0])
-    else:
-        return
-    for g, (a, b) in zip(letters, best):
-        crop = tight_crop(band, (a, 0, b, band.height), pad=2)
-        if crop is None:
-            continue
-        save_crop(crop, g, saved, per)
+            letters.append(g)
+    if not letters:
+        return None
+    n = len(letters)
+    for min_frac, gap in _SEG_VARIANTS:
+        out = _align_band(band, letters, word_bounds, min_frac, gap)
+        if out:
+            return out
+    return None
+
+
+def _align_band(band, letters, word_bounds, min_frac, gap):
+    runs = _band_runs(band, min_frac, gap)
+    n = len(letters)
+    if len(runs) < n:
+        return None
+
+    def window_ok(win, before, after):
+        ws = [b - a for a, b in win]
+        wmed = sorted(ws)[n // 2]
+        # edge clip: a glyph touching the band edge is cut by the page or the
+        # crop and will produce a half-glyph exemplar
+        if win[0][0] < 3 or win[-1][1] > band.width - 3:
+            return False
+        # every accepted run must be ONE letter: reject windows holding fused
+        # 2-glyph segments or diacritic-only specks (a lone Ι in ΕΥΑΓΓ. bands
+        # passed at 0.22*wmed and came out as multi-glyph tiles)
+        if any(w < wmed * 0.45 or w > wmed * 2.2 for w in ws):
+            return False
+        # neighbour ink must not FUSE into the window. Inter-word space in
+        # this type is ~0.5*letter width, so only a near-touching, letter-
+        # sized neighbour (a broken window edge) disqualifies.
+        for nb, edge, side in ((before, win[0][0], "L"), (after, win[-1][1], "R")):
+            if nb is None:
+                continue
+            gap = (edge - nb[1]) if side == "L" else (nb[0] - edge)
+            if gap < 0:
+                continue  # overlapping (already merged)
+            if gap < 0.25 * wmed and (nb[1] - nb[0]) > 0.6 * wmed:
+                return False  # letter-sized ink fused to the window edge
+        gaps = [win[i + 1][0] - win[i][1] for i in range(n - 1)]
+        if gaps:
+            gmed = sorted(gaps)[len(gaps) // 2]
+            big = [i for i, g in enumerate(gaps) if g > 1.5 * gmed]
+            # A large gap is only allowed at an expected word break. When the
+            # band visibly wordspaces, word breaks must ALSO all be large —
+            # but continuous-script (scriptio continua) majuscule bands carry
+            # no word gaps at all, so that direction applies only if the band
+            # shows at least one big gap.
+            for i in big:
+                if i not in word_bounds:
+                    return False
+            if big:
+                for i in word_bounds:
+                    if i < len(gaps) and gaps[i] <= 1.5 * gmed:
+                        return False
+        return True
+
+    # Slide: the band may carry margin folio digits (leading) and/or a
+    # period + chapter numeral (trailing). Try every consecutive n-run
+    # window; accept only isolated, width-uniform, gap-structured matches.
+    best = None
+    for i in range(len(runs) - n + 1):
+        win = runs[i:i + n]
+        before = runs[i - 1] if i > 0 else None
+        after = runs[i + n] if i + n < len(runs) else None
+        if window_ok(win, before, after):
+            # anti-shift guard: if the window slides past an unmerged
+            # leading mark (diacritic/punctuation), the neighbour touching
+            # the window is letter-sized ink that was skipped — reject,
+            # because labels would be shifted by one glyph
+            for nb, edge, side in ((before, win[0][0], "L"), (after, win[-1][1], "R")):
+                if nb is None:
+                    continue
+                ws_ = [b - a for a, b in win]
+                wmed = sorted(ws_)[n // 2]
+                gap = (edge - nb[1]) if side == "L" else (nb[0] - edge)
+                if 0 <= gap < 0.3 * wmed and (nb[1] - nb[0]) > 0.55 * wmed:
+                    win = None
+                    break
+        if win:
+            best = win
+            break
+    if best is None:
+        return None
+    return [(letters[i], best[i]) for i in range(n)]
+
+
+# Ground-truth running titles (transcribed from labelled header montages,
+# 2026-12-06; see revival/inventory/_headers/). This PDF has no text layer,
+# so band content is fixed by eye, never guessed from segmentation order:
+VERIFIED_TITLES = [
+    # (pdf_page_1based, y-fraction window, expected string)
+    (195, (0.18, 0.24), "ΤΟ ΚΑΤΑ ΙΩΑΝΝΗΝ ΑΓΙΟΝ"),
+    (195, (0.18, 0.24), "ΚΑΤΑ ΙΩΑΝΝΗΝ ΑΓΙΟΝ"),
+    (195, (0.18, 0.24), "ΤΟ ΚΑΤΑ ΙΩΑΝΝΗΝ ΑΓΙΟ"),
+    (195, (0.18, 0.24), "ΚΑΤΑ ΙΩΑΝΝΗΝ ΑΓΙΟ"),
+    (195, (0.18, 0.24), "ΕΥΑΓΓΕΛΙΟΝ"),
+    (3, (0.08, 0.115), "ΤΗΣ ΚΑΙΝΗΣ ΔΙΑΘΗΚΗΣ ΑΠΑΝΤΑ"),
+    (8, (0.06, 0.11), "ΥΠΟΜΝΗΜΑ"),
+    (10, (0.06, 0.11), "ΥΠΟΜΝΗΜΑ"),
+    (12, (0.06, 0.11), "ΥΠΟΜΝΗΜΑ"),
+    (9, (0.06, 0.11), "ΠΕΡΙ ΕΥΑΓΓΕΛΙΟΥ"),
+    (11, (0.06, 0.11), "ΠΕΡΙ ΕΥΑΓΓΕΛΙΟΥ"),
+    (13, (0.06, 0.11), "ΠΕΡΙ ΕΥΑΓΓΕΛΙΟΥ"),
+    (7, (0.06, 0.11), "ΤΟΥ ΕΝ ΑΓΙΟΙΣ ΠΑΤΡΟΣ ΗΜΩΝ ΙΩΑΝ"),
+    (21, (0.06, 0.11), "ΠΙΝΑΞ ΜΑΡΤΥΡΙΩΝ ΕΚ ΤΗΣ ΠΑΛΑΙΑΣ"),
+] + [(n, (0.06, 0.11), "ΚΑΤΑ ΙΩΑΝ.") for n in range(197, 222, 2)] \
+  + [(n, (0.06, 0.11), "ΕΥΑΓΓ.") for n in list(range(196, 221, 2)) + list(range(140, 171, 2))] \
+  + [(n, (0.06, 0.11), "ΚΑΤΑ ΛΟΥΚ.") for n in range(141, 190, 2)]
+
+# The 12 titling letter slots present in john1.json.
+TITLING_SLOTS = [
+    "Alpha", "Gamma", "Epsilon", "Eta", "Iota", "Kappa",
+    "Lambda", "Nu", "Omicron", "Tau", "Upsilon", "Omega",
+]
+
+
+def _line_bands(im: Image.Image, y0: int = 0, y1: int | None = None) -> list[tuple[int, int]]:
+    """Row-projection text-line bands inside [y0, y1)."""
+    y1 = y1 or im.height
+    g = np.array(ImageOps.grayscale(im.crop((0, y0, im.width, y1))))
+    ink_rows = (g < 160).sum(axis=1)
+    thr = max(3, int(im.width * 0.004))
+    bands, in_b, b0 = [], False, 0
+    for y, v in enumerate(ink_rows):
+        if v > thr and not in_b:
+            in_b, b0 = True, y
+        elif v <= thr and in_b:
+            in_b = False
+            if y - b0 > 12:
+                bands.append((y0 + int(b0), y0 + int(y)))
+    if in_b and len(ink_rows) - b0 > 12:
+        bands.append((y0 + int(b0), y0 + len(ink_rows)))
+    return bands
+
+
+def harvest_verified_titling(per: int = 8,
+                             seen_hashes: set[str] | None = None) -> dict[str, list[Path]]:
+    """Titling caps from PDF bands whose text is ground-truth verified.
+
+    Every accepted crop must pass strict 1:1 segmentation and must not be a
+    byte duplicate of any crop already in EXEMPLARS (for any gname).
+    """
+    saved: dict[str, list[Path]] = defaultdict(list)
+    # resume-safe: existing tiles on disk keep their numbering and count
+    # towards `per`; new crops continue from the next free index
+    for gslot in TITLING_SLOTS:
+        dslot = EXEMPLARS / (gslot + ".titling")
+        if dslot.is_dir():
+            saved[gslot + ".titling"] = sorted(dslot.glob("*.png"))
+    # prime the registry with every existing exemplar crop so titling never
+    # duplicates a minuscule/letter crop or a previous band
+    hashes = seen_hashes if seen_hashes is not None else set()
+    for p in EXEMPLARS.rglob("*.png"):
+        try:
+            hashes.add(hashlib.sha256(p.read_bytes()).hexdigest())
+        except OSError:
+            pass
+    doc = fitz.open(PDF)
+    rendered: dict[int, Image.Image] = {}
+    for n, (f0, f1), expected in VERIFIED_TITLES:
+        if n not in rendered:
+            page = doc.load_page(n - 1)
+            r = page.rect
+            zoom = 2400 / r.width
+            pix = page.get_pixmap(matrix=fitz.Matrix(zoom, zoom), alpha=False)
+            rendered[n] = Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
+        im = rendered[n]
+        h = im.height
+        if all(len(saved[g + ".titling"]) >= per for g in TITLING_SLOTS):
+            break
+        # only bands fully inside the window: a window clipped mid-line lets
+        # body lines align onto the expected string and inject minuscule ink
+        lo, hi = int(h * f0), int(h * f1)
+        for (a, b) in _line_bands(im):
+            if a < lo or b > hi:
+                continue
+            band = im.crop((0, a, im.width, b))
+            if band.height < 20:
+                continue
+            matches = segment_known_band(band, expected)
+            if not matches:
+                continue
+            for gname, box in matches:
+                g = gname + ".titling"
+                if len(saved[g]) >= per:
+                    continue
+                crop = tight_crop(band, (box[0], 0, box[1], band.height), pad=2)
+                if crop is None:
+                    continue
+                # dedupe by crop bytes
+                buf = io.BytesIO()
+                crop.save(buf, format="PNG", optimize=True)
+                digest = hashlib.sha256(buf.getvalue()).hexdigest()
+                if digest in hashes:
+                    continue
+                hashes.add(digest)
+                dest_dir = exemplar_dir(g)
+                dest_dir.mkdir(parents=True, exist_ok=True)
+                n_img = len(saved[g]) + 1
+                dest = dest_dir / f"{n_img:03d}.png"
+                dest.write_bytes(buf.getvalue())
+                saved[g].append(dest)
+    doc.close()
+    return saved
 
 
 def extra_titling_from_pdf(john: Image.Image) -> dict[str, list[Path]]:
@@ -377,34 +723,11 @@ def extra_titling_from_pdf(john: Image.Image) -> dict[str, list[Path]]:
                 crop.save(dest, optimize=True)
             saved[g].append(dest)
 
-    # Running titles on neighbouring gospel pages
-    doc = fitz.open(PDF)
-    page = doc.load_page(2)
-    r = page.rect
-    zoom = 2000 / r.width
-    pix = page.get_pixmap(matrix=fitz.Matrix(zoom, zoom), alpha=False)
-    p3 = Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
-    h3 = p3.height
-    collect_from_known_string(p3, "ΤΗΣ ΚΑΙΝΗΣ ΔΙΑΘΗΚΗΣ ΑΠΑΝΤΑ", int(h3 * 0.10), int(h3 * 0.17), saved, ".titling", 8)
-    collect_from_known_string(p3, "ΕΥΑΓΓΕΛΙΟΝ", int(h3 * 0.17), int(h3 * 0.24), saved, ".titling", 8)
-    collect_from_known_string(p3, "ΠΡΑΞΕΙΣ ΤΩΝ ΑΠΟΣΤΟΛΩΝ", int(h3 * 0.30), int(h3 * 0.38), saved, ".titling", 8)
-    for n in list(range(196, 222)) + list(range(170, 190)):
-        page = doc.load_page(n - 1)
-        r = page.rect
-        clip = fitz.Rect(r.x0, r.y0 + r.height * 0.03, r.x1, r.y0 + r.height * 0.12)
-        zoom = 1800 / r.width
-        pix = page.get_pixmap(matrix=fitz.Matrix(zoom, zoom), clip=clip, alpha=False)
-        im = Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
-        # try both running titles
-        collect_from_known_string(im, "ΚΑΤΑ ΙΩΑΝ", 0, im.height, saved, ".titling", 8)
-        collect_from_known_string(im, "ΕΥΑΓΓ", 0, im.height, saved, ".titling", 8)
-        collect_from_known_string(im, "ΚΑΤΑ ΛΟΥΚ", 0, im.height, saved, ".titling", 8)
-        if all(len(saved[g]) >= 5 for g in (
-            "Alpha.titling", "Gamma.titling", "Epsilon.titling", "Eta.titling",
-            "Iota.titling", "Kappa.titling", "Lambda.titling", "Nu.titling",
-            "Omicron.titling", "Tau.titling", "Upsilon.titling", "Omega.titling",
-        )):
-            break
-    doc.close()
+    # Running titles: ground-truth verified bands (see VERIFIED_TITLES).
+    # The old heuristic loop mislabelled bands whose ink continued past the
+    # expected word (chapter numerals), saving one crop under several gnames.
+    titling = harvest_verified_titling(per=8, seen_hashes=set())
+    for g, paths in titling.items():
+        saved[g].extend(paths)
     print("titling/furniture", {k: len(v) for k, v in sorted(saved.items())})
     return saved
