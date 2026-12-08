@@ -1,62 +1,72 @@
 {
  "revival/exemplars/delta/001.png": {
-  "word": "δεξιάν",
-  "line": "New_Testament_1550_v1_042_19.png",
-  "src": "/Volumes/RAID10/jon/scratch/grecs-exemplar-preview/r47/delta/005.png",
-  "method": "word-GT+geometry+8x-vision"
+  "src": "/Volumes/RAID10/jon/scratch/grecs-exemplar-preview/r51/delta/008.png",
+  "line": "New_Testament_1550_v1_086_11.png",
+  "method": "SEED: GT word δώδεκα slot 0 (word-region alignment, region stored in r51_ledger.json); identity confirmed by 10x context-strip read r103 on the same line: bowl LEFT + ascender RIGHT per r4 contract"
  },
  "revival/exemplars/delta/002.png": {
-  "word": "δύο",
-  "line": "New_Testament_1550_v1_050_26.png",
-  "src": "/Volumes/RAID10/jon/scratch/grecs-exemplar-preview/r47/delta/014.png",
-  "method": "word-GT+geometry+8x-vision"
+  "src": "/Volumes/RAID10/jon/scratch/grecs-exemplar-preview/r112/delta/005.png",
+  "line": "New_Testament_1550_v1_037_20.png",
+  "method": "single-CC Latin-d gate + seedNCC 0.914 + 10x vision PASS vs SEEDd / DIFF vs rho (r117_d0)"
  },
  "revival/exemplars/delta/003.png": {
-  "word": "δύο",
-  "line": "New_Testament_1550_v1_080_29.png",
-  "src": "/Volumes/RAID10/jon/scratch/grecs-exemplar-preview/r47/delta/040.png",
-  "method": "word-GT+geometry+8x-vision"
+  "src": "/Volumes/RAID10/jon/scratch/grecs-exemplar-preview/r112/delta/021.png",
+  "line": "New_Testament_1550_v1_047_8.png",
+  "method": "seedNCC 0.904, vision PASS (r117_d1)"
  },
  "revival/exemplars/delta/004.png": {
-  "word": "(john1-z25 page hit)",
-  "line": "john1-z25.png",
-  "src": "/Volumes/RAID10/jon/scratch/grecs-exemplar-preview/r62/cand_011.png",
-  "method": "page-template-hit"
+  "src": "/Volumes/RAID10/jon/scratch/grecs-exemplar-preview/r112/delta/028.png",
+  "line": "New_Testament_1550_v1_051_15.png",
+  "method": "seedNCC 0.902, vision PASS (r117_d2)"
  },
  "revival/exemplars/delta/005.png": {
-  "word": "(john1-z25 page hit)",
-  "line": "john1-z25.png",
-  "src": "/Volumes/RAID10/jon/scratch/grecs-exemplar-preview/r62/cand_013.png",
-  "method": "page-template-hit"
+  "src": "/Volumes/RAID10/jon/scratch/grecs-exemplar-preview/r112/delta/024.png",
+  "line": "New_Testament_1550_v1_048_28.png",
+  "method": "seedNCC 0.817, vision PASS (r117_d2)"
+ },
+ "revival/exemplars/delta/006.png": {
+  "src": "/Volumes/RAID10/jon/scratch/grecs-exemplar-preview/r112/delta/006.png",
+  "line": "New_Testament_1550_v1_037_3.png",
+  "method": "seedNCC 0.805, vision PASS (r117_d0)"
+ },
+ "revival/exemplars/delta/007.png": {
+  "src": "/Volumes/RAID10/jon/scratch/grecs-exemplar-preview/r112/delta/008.png",
+  "line": "New_Testament_1550_v1_038_3.png",
+  "method": "seedNCC 0.800, vision PASS (r117_d0)"
+ },
+ "revival/exemplars/delta/008.png": {
+  "src": "/Volumes/RAID10/jon/scratch/grecs-exemplar-preview/r112/delta/029.png",
+  "line": "New_Testament_1550_v1_052_18.png",
+  "method": "seedNCC 0.792, vision PASS (r117_d2)"
+ },
+ "revival/exemplars/delta/009.png": {
+  "src": "/Volumes/RAID10/jon/scratch/grecs-exemplar-preview/r112/delta/030.png",
+  "line": "New_Testament_1550_v1_052_7.png",
+  "method": "seedNCC 0.775, vision PASS (r117_d3)"
  },
  "revival/exemplars/gamma/001.png": {
-  "word": "(r3-approved)",
+  "src": "repo gamma/001.png",
   "line": "",
-  "src": "/Volumes/RAID10/Projects/grecs-du-roi/revival/exemplars/gamma/002.png",
-  "method": "r3-approved-kept"
+  "method": "r4-approved-kept"
  },
  "revival/exemplars/gamma/002.png": {
-  "word": "γὰρ",
+  "src": "repo gamma/002.png",
   "line": "New_Testament_1550_v1_088_9.png",
-  "src": "/Volumes/RAID10/jon/scratch/grecs-exemplar-preview/r47/gamma/018.png",
-  "method": "word-GT+geometry+8x-vision"
+  "method": "r4-approved-kept (GT word γὰρ slot 0)"
  },
  "revival/exemplars/gamma/003.png": {
-  "word": "γὰρ",
+  "src": "repo gamma/003.png",
   "line": "New_Testament_1550_v1_081_32.png",
-  "src": "/Volumes/RAID10/jon/scratch/grecs-exemplar-preview/r47/gamma/016.png",
-  "method": "word-GT+geometry+8x-vision"
+  "method": "r4-approved-kept (GT word γὰρ slot 0)"
  },
  "revival/exemplars/gamma/004.png": {
-  "word": "γὰρ",
-  "line": "New_Testament_1550_v1_043_17.png",
-  "src": "/Volumes/RAID10/jon/scratch/grecs-exemplar-preview/r47/gamma/003.png",
-  "method": "word-GT+geometry+8x-vision"
+  "src": "/Volumes/RAID10/jon/scratch/grecs-exemplar-preview/r121/gamma/007.png",
+  "line": "New_Testament_1550_v1_039_17.png",
+  "method": "approved-template hit (seed gamma/001,002 NCC>=0.75, single-CC), anchorNCC 0.837, 10x vision PASS vs REFg / DIFF vs rho (r119_g_007_019)"
  },
  "revival/exemplars/gamma/005.png": {
-  "word": "γὰρ",
-  "line": "New_Testament_1550_v1_081_32.png",
-  "src": "/Volumes/RAID10/jon/scratch/grecs-exemplar-preview/r75/gamma_005.png",
-  "method": "word-GT+geometry+8x-vision"
+  "src": "/Volumes/RAID10/jon/scratch/grecs-exemplar-preview/r121/gamma/012.png",
+  "line": "New_Testament_1550_v1_041_17.png",
+  "method": "anchorNCC 0.780, vision PASS vs REFg (r119_g_012_016)"
  }
 }

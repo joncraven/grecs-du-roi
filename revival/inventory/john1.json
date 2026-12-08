@@ -57,7 +57,7 @@
     "revival/exemplars/gamma/004.png",
     "revival/exemplars/gamma/005.png"
    ],
-   "provenance": "r3 rework (t_58b9e9d5 r3): r2 pool rejected because whole-line GT-to-component alignment mislabeled iota as delta and lunate/C-bowl forms as gamma. Replacement set: every tile individually verified at 8x magnification against in-repo reference punches (delta: closed bowl at the base of a tall ascender curving left; gamma: arched body with tail sweeping below the baseline hooking left), harvested by whole-WORD ground-truth alignment with within-word geometry gates on ICDAR2023 line renders, or as single-connected-component page hits on the john1 z2.5 render (objective bowl-under-ascender / isolation gates + 8x vision QC). Blind unlabeled control (r94): iota decoys were the only tiles named iota. QC sheets + rejection evidence: /Volumes/RAID10/jon/scratch/grecs-exemplar-preview (r47-r97). Per-crop source word: revival/inventory/_exemplar_ledger.t_58b9e9d5.json"
+   "provenance": "r4 rework (t_58b9e9d5 r4): r3 delta set was rho-class (bowl RIGHT of stem) — gate never checked which side the ascender sits. Rebuilt from a context-strip-proven δ seed (δώδεκα slot 0) via Latin-d side gate (hole centroid LEFT, no sub-baseline left tail), objective anchor NCC vs seed with rho/001 negative control, and 10x vision SAME-vs-seed/DIFF-vs-rho per crop. gamma: r4-approved 001-003 kept byte-identical; r4-flagged 004 (extra stroke) and 005 (1-bit) culled; replaced by 2 approved-template hits, anchor-NCC gated, vision-QC'd. Seed: delta seed = r51/delta/008 = GT word δώδεκα slot 0 on line New_Testament_1550_v1_086_11 (word-region alignment; region stored in r51_ledger.json), identity confirmed by 10x context-strip read r103: bowl LEFT + ascender RIGHT per r4 contract"
   },
   {
    "gname": "delta",
@@ -71,9 +71,13 @@
     "revival/exemplars/delta/002.png",
     "revival/exemplars/delta/003.png",
     "revival/exemplars/delta/004.png",
-    "revival/exemplars/delta/005.png"
+    "revival/exemplars/delta/005.png",
+    "revival/exemplars/delta/006.png",
+    "revival/exemplars/delta/007.png",
+    "revival/exemplars/delta/008.png",
+    "revival/exemplars/delta/009.png"
    ],
-   "provenance": "r3 rework (t_58b9e9d5 r3): r2 pool rejected because whole-line GT-to-component alignment mislabeled iota as delta and lunate/C-bowl forms as gamma. Replacement set: every tile individually verified at 8x magnification against in-repo reference punches (delta: closed bowl at the base of a tall ascender curving left; gamma: arched body with tail sweeping below the baseline hooking left), harvested by whole-WORD ground-truth alignment with within-word geometry gates on ICDAR2023 line renders, or as single-connected-component page hits on the john1 z2.5 render (objective bowl-under-ascender / isolation gates + 8x vision QC). Blind unlabeled control (r94): iota decoys were the only tiles named iota. QC sheets + rejection evidence: /Volumes/RAID10/jon/scratch/grecs-exemplar-preview (r47-r97). Per-crop source word: revival/inventory/_exemplar_ledger.t_58b9e9d5.json"
+   "provenance": "r4 rework (t_58b9e9d5 r4): r3 delta set was rho-class (bowl RIGHT of stem) — gate never checked which side the ascender sits. Rebuilt from a context-strip-proven δ seed (δώδεκα slot 0) via Latin-d side gate (hole centroid LEFT, no sub-baseline left tail), objective anchor NCC vs seed with rho/001 negative control, and 10x vision SAME-vs-seed/DIFF-vs-rho per crop. gamma: r4-approved 001-003 kept byte-identical; r4-flagged 004 (extra stroke) and 005 (1-bit) culled; replaced by 2 approved-template hits, anchor-NCC gated, vision-QC'd. Seed: delta seed = r51/delta/008 = GT word δώδεκα slot 0 on line New_Testament_1550_v1_086_11 (word-region alignment; region stored in r51_ledger.json), identity confirmed by 10x context-strip read r103: bowl LEFT + ascender RIGHT per r4 contract"
   },
   {
    "gname": "epsilon",
