@@ -1,0 +1,62 @@
+{
+ "revival/exemplars/delta/001.png": {
+  "word": "δεξιάν",
+  "line": "New_Testament_1550_v1_042_19.png",
+  "src": "/Volumes/RAID10/jon/scratch/grecs-exemplar-preview/r47/delta/005.png",
+  "method": "word-GT+geometry+8x-vision"
+ },
+ "revival/exemplars/delta/002.png": {
+  "word": "δύο",
+  "line": "New_Testament_1550_v1_050_26.png",
+  "src": "/Volumes/RAID10/jon/scratch/grecs-exemplar-preview/r47/delta/014.png",
+  "method": "word-GT+geometry+8x-vision"
+ },
+ "revival/exemplars/delta/003.png": {
+  "word": "δύο",
+  "line": "New_Testament_1550_v1_080_29.png",
+  "src": "/Volumes/RAID10/jon/scratch/grecs-exemplar-preview/r47/delta/040.png",
+  "method": "word-GT+geometry+8x-vision"
+ },
+ "revival/exemplars/delta/004.png": {
+  "word": "(john1-z25 page hit)",
+  "line": "john1-z25.png",
+  "src": "/Volumes/RAID10/jon/scratch/grecs-exemplar-preview/r62/cand_011.png",
+  "method": "page-template-hit"
+ },
+ "revival/exemplars/delta/005.png": {
+  "word": "(john1-z25 page hit)",
+  "line": "john1-z25.png",
+  "src": "/Volumes/RAID10/jon/scratch/grecs-exemplar-preview/r62/cand_013.png",
+  "method": "page-template-hit"
+ },
+ "revival/exemplars/gamma/001.png": {
+  "word": "(r3-approved)",
+  "line": "",
+  "src": "/Volumes/RAID10/Projects/grecs-du-roi/revival/exemplars/gamma/002.png",
+  "method": "r3-approved-kept"
+ },
+ "revival/exemplars/gamma/002.png": {
+  "word": "γὰρ",
+  "line": "New_Testament_1550_v1_088_9.png",
+  "src": "/Volumes/RAID10/jon/scratch/grecs-exemplar-preview/r47/gamma/018.png",
+  "method": "word-GT+geometry+8x-vision"
+ },
+ "revival/exemplars/gamma/003.png": {
+  "word": "γὰρ",
+  "line": "New_Testament_1550_v1_081_32.png",
+  "src": "/Volumes/RAID10/jon/scratch/grecs-exemplar-preview/r47/gamma/016.png",
+  "method": "word-GT+geometry+8x-vision"
+ },
+ "revival/exemplars/gamma/004.png": {
+  "word": "γὰρ",
+  "line": "New_Testament_1550_v1_043_17.png",
+  "src": "/Volumes/RAID10/jon/scratch/grecs-exemplar-preview/r47/gamma/003.png",
+  "method": "word-GT+geometry+8x-vision"
+ },
+ "revival/exemplars/gamma/005.png": {
+  "word": "γὰρ",
+  "line": "New_Testament_1550_v1_081_32.png",
+  "src": "/Volumes/RAID10/jon/scratch/grecs-exemplar-preview/r75/gamma_005.png",
+  "method": "word-GT+geometry+8x-vision"
+ }
+}

@@ -12,7 +12,7 @@
   {
    "gname": "alpha",
    "unicode": [
-    "\u03b1"
+    "α"
    ],
    "role": "letter",
    "count_on_page": 123,
@@ -30,7 +30,7 @@
   {
    "gname": "beta",
    "unicode": [
-    "\u03b2"
+    "β"
    ],
    "role": "letter",
    "count_on_page": 9,
@@ -46,7 +46,7 @@
   {
    "gname": "gamma",
    "unicode": [
-    "\u03b3"
+    "γ"
    ],
    "role": "letter",
    "count_on_page": 26,
@@ -55,16 +55,14 @@
     "revival/exemplars/gamma/002.png",
     "revival/exemplars/gamma/003.png",
     "revival/exemplars/gamma/004.png",
-    "revival/exemplars/gamma/005.png",
-    "revival/exemplars/gamma/006.png",
-    "revival/exemplars/gamma/007.png"
+    "revival/exemplars/gamma/005.png"
    ],
-   "provenance": "r3 rework (t_58b9e9d5 r2): tiles are isolated single punches gated by (1) connected-component isolation on high-dpi ICDAR line renders, (2) OCR-ground-truth decode with whole-line glyph-count alignment (r9), (3) anchor NCC >=0.78 vs r2-confirmed exemplars, (4) objective column/row-run isolation gate, (5) ink width <= 1.4x dir median, and (6) per-sheet vision isolation QC. r2-flagged tiles culled."
+   "provenance": "r3 rework (t_58b9e9d5 r3): r2 pool rejected because whole-line GT-to-component alignment mislabeled iota as delta and lunate/C-bowl forms as gamma. Replacement set: every tile individually verified at 8x magnification against in-repo reference punches (delta: closed bowl at the base of a tall ascender curving left; gamma: arched body with tail sweeping below the baseline hooking left), harvested by whole-WORD ground-truth alignment with within-word geometry gates on ICDAR2023 line renders, or as single-connected-component page hits on the john1 z2.5 render (objective bowl-under-ascender / isolation gates + 8x vision QC). Blind unlabeled control (r94): iota decoys were the only tiles named iota. QC sheets + rejection evidence: /Volumes/RAID10/jon/scratch/grecs-exemplar-preview (r47-r97). Per-crop source word: revival/inventory/_exemplar_ledger.t_58b9e9d5.json"
   },
   {
    "gname": "delta",
    "unicode": [
-    "\u03b4"
+    "δ"
    ],
    "role": "letter",
    "count_on_page": 17,
@@ -73,16 +71,14 @@
     "revival/exemplars/delta/002.png",
     "revival/exemplars/delta/003.png",
     "revival/exemplars/delta/004.png",
-    "revival/exemplars/delta/005.png",
-    "revival/exemplars/delta/006.png",
-    "revival/exemplars/delta/007.png"
+    "revival/exemplars/delta/005.png"
    ],
-   "provenance": "r3 rework (t_58b9e9d5 r2): tiles are isolated single punches gated by (1) connected-component isolation on high-dpi ICDAR line renders, (2) OCR-ground-truth decode with whole-line glyph-count alignment (r9), (3) anchor NCC >=0.78 vs r2-confirmed exemplars, (4) objective column/row-run isolation gate, (5) ink width <= 1.4x dir median, and (6) per-sheet vision isolation QC. r2-flagged tiles culled."
+   "provenance": "r3 rework (t_58b9e9d5 r3): r2 pool rejected because whole-line GT-to-component alignment mislabeled iota as delta and lunate/C-bowl forms as gamma. Replacement set: every tile individually verified at 8x magnification against in-repo reference punches (delta: closed bowl at the base of a tall ascender curving left; gamma: arched body with tail sweeping below the baseline hooking left), harvested by whole-WORD ground-truth alignment with within-word geometry gates on ICDAR2023 line renders, or as single-connected-component page hits on the john1 z2.5 render (objective bowl-under-ascender / isolation gates + 8x vision QC). Blind unlabeled control (r94): iota decoys were the only tiles named iota. QC sheets + rejection evidence: /Volumes/RAID10/jon/scratch/grecs-exemplar-preview (r47-r97). Per-crop source word: revival/inventory/_exemplar_ledger.t_58b9e9d5.json"
   },
   {
    "gname": "epsilon",
    "unicode": [
-    "\u03b5"
+    "ε"
    ],
    "role": "letter",
    "count_on_page": 113,
@@ -102,7 +98,7 @@
   {
    "gname": "zeta",
    "unicode": [
-    "\u03b6"
+    "ζ"
    ],
    "role": "letter",
    "count_on_page": 6,
@@ -125,7 +121,7 @@
   {
    "gname": "eta",
    "unicode": [
-    "\u03b7"
+    "η"
    ],
    "role": "letter",
    "count_on_page": 49,
@@ -141,7 +137,7 @@
   {
    "gname": "theta",
    "unicode": [
-    "\u03b8"
+    "θ"
    ],
    "role": "letter",
    "count_on_page": 20,
@@ -164,7 +160,7 @@
   {
    "gname": "iota",
    "unicode": [
-    "\u03b9"
+    "ι"
    ],
    "role": "letter",
    "count_on_page": 86,
@@ -180,7 +176,7 @@
   {
    "gname": "kappa",
    "unicode": [
-    "\u03ba"
+    "κ"
    ],
    "role": "letter",
    "count_on_page": 42,
@@ -200,7 +196,7 @@
   {
    "gname": "lambda",
    "unicode": [
-    "\u03bb"
+    "λ"
    ],
    "role": "letter",
    "count_on_page": 26,
@@ -223,7 +219,7 @@
   {
    "gname": "mu",
    "unicode": [
-    "\u03bc"
+    "μ"
    ],
    "role": "letter",
    "count_on_page": 30,
@@ -239,7 +235,7 @@
   {
    "gname": "nu",
    "unicode": [
-    "\u03bd"
+    "ν"
    ],
    "role": "letter",
    "count_on_page": 107,
@@ -257,7 +253,7 @@
   {
    "gname": "xi",
    "unicode": [
-    "\u03be"
+    "ξ"
    ],
    "role": "letter",
    "count_on_page": 5,
@@ -273,7 +269,7 @@
   {
    "gname": "omicron",
    "unicode": [
-    "\u03bf"
+    "ο"
    ],
    "role": "letter",
    "count_on_page": 151,
@@ -291,7 +287,7 @@
   {
    "gname": "pi",
    "unicode": [
-    "\u03c0"
+    "π"
    ],
    "role": "letter",
    "count_on_page": 29,
@@ -308,7 +304,7 @@
   {
    "gname": "rho",
    "unicode": [
-    "\u03c1"
+    "ρ"
    ],
    "role": "letter",
    "count_on_page": 43,
@@ -326,7 +322,7 @@
   {
    "gname": "sigma",
    "unicode": [
-    "\u03c3"
+    "σ"
    ],
    "role": "letter",
    "count_on_page": 33,
@@ -345,7 +341,7 @@
   {
    "gname": "sigma.final",
    "unicode": [
-    "\u03c2"
+    "ς"
    ],
    "role": "letter",
    "count_on_page": 57,
@@ -365,7 +361,7 @@
   {
    "gname": "tau",
    "unicode": [
-    "\u03c4"
+    "τ"
    ],
    "role": "letter",
    "count_on_page": 86,
@@ -387,7 +383,7 @@
   {
    "gname": "upsilon",
    "unicode": [
-    "\u03c5"
+    "υ"
    ],
    "role": "letter",
    "count_on_page": 60,
@@ -406,7 +402,7 @@
   {
    "gname": "phi",
    "unicode": [
-    "\u03c6"
+    "φ"
    ],
    "role": "letter",
    "count_on_page": 9,
@@ -424,7 +420,7 @@
   {
    "gname": "chi",
    "unicode": [
-    "\u03c7"
+    "χ"
    ],
    "role": "letter",
    "count_on_page": 9,
@@ -441,7 +437,7 @@
   {
    "gname": "omega",
    "unicode": [
-    "\u03c9"
+    "ω"
    ],
    "role": "letter",
    "count_on_page": 37,
@@ -458,7 +454,7 @@
   {
    "gname": "Alpha",
    "unicode": [
-    "\u0391"
+    "Α"
    ],
    "role": "letter",
    "count_on_page": 8,
@@ -476,7 +472,7 @@
   {
    "gname": "Beta",
    "unicode": [
-    "\u0392"
+    "Β"
    ],
    "role": "letter",
    "count_on_page": 1,
@@ -491,7 +487,7 @@
   {
    "gname": "Gamma",
    "unicode": [
-    "\u0393"
+    "Γ"
    ],
    "role": "letter",
    "count_on_page": 8,
@@ -509,7 +505,7 @@
   {
    "gname": "Delta",
    "unicode": [
-    "\u0394"
+    "Δ"
    ],
    "role": "letter",
    "count_on_page": 4,
@@ -523,12 +519,12 @@
     "revival/exemplars/cap-Delta/007.png",
     "revival/exemplars/cap-Delta/008.png"
    ],
-   "note": "Triangular capital Delta as marginal chapter numeral (\u039b\u03ba. \u03b2\u00b4. \u0394\u00b4 etc.); distinct from minuscule delta. Not in the head-title."
+   "note": "Triangular capital Delta as marginal chapter numeral (Λκ. β´. Δ´ etc.); distinct from minuscule delta. Not in the head-title."
   },
   {
    "gname": "Epsilon",
    "unicode": [
-    "\u0395"
+    "Ε"
    ],
    "role": "letter",
    "count_on_page": 10,
@@ -546,7 +542,7 @@
   {
    "gname": "Eta",
    "unicode": [
-    "\u0397"
+    "Η"
    ],
    "role": "letter",
    "count_on_page": 3,
@@ -564,7 +560,7 @@
   {
    "gname": "Theta",
    "unicode": [
-    "\u0398"
+    "Θ"
    ],
    "role": "letter",
    "count_on_page": 7,
@@ -579,7 +575,7 @@
   {
    "gname": "Iota",
    "unicode": [
-    "\u1f38"
+    "Ἰ"
    ],
    "role": "letter",
    "count_on_page": 7,
@@ -597,7 +593,7 @@
   {
    "gname": "Kappa",
    "unicode": [
-    "\u039a"
+    "Κ"
    ],
    "role": "letter",
    "count_on_page": 7,
@@ -615,7 +611,7 @@
   {
    "gname": "Lambda",
    "unicode": [
-    "\u039b"
+    "Λ"
    ],
    "role": "letter",
    "count_on_page": 6,
@@ -633,7 +629,7 @@
   {
    "gname": "Mu",
    "unicode": [
-    "\u039c"
+    "Μ"
    ],
    "role": "letter",
    "count_on_page": 5,
@@ -651,7 +647,7 @@
   {
    "gname": "Nu",
    "unicode": [
-    "\u039d"
+    "Ν"
    ],
    "role": "letter",
    "count_on_page": 5,
@@ -667,7 +663,7 @@
   {
    "gname": "Omicron",
    "unicode": [
-    "\u039f"
+    "Ο"
    ],
    "role": "letter",
    "count_on_page": 10,
@@ -685,7 +681,7 @@
   {
    "gname": "Pi",
    "unicode": [
-    "\u03a0"
+    "Π"
    ],
    "role": "letter",
    "count_on_page": 1,
@@ -703,7 +699,7 @@
   {
    "gname": "Tau",
    "unicode": [
-    "\u03a4"
+    "Τ"
    ],
    "role": "letter",
    "count_on_page": 2,
@@ -721,7 +717,7 @@
   {
    "gname": "Upsilon",
    "unicode": [
-    "\u03a5"
+    "Υ"
    ],
    "role": "letter",
    "count_on_page": 1,
@@ -736,7 +732,7 @@
   {
    "gname": "Chi",
    "unicode": [
-    "\u03a7"
+    "Χ"
    ],
    "role": "letter",
    "count_on_page": 1,
@@ -752,7 +748,7 @@
   {
    "gname": "Omega",
    "unicode": [
-    "\u03a9"
+    "Ω"
    ],
    "role": "letter",
    "count_on_page": 1,
@@ -767,7 +763,7 @@
   {
    "gname": "Phi",
    "unicode": [
-    "\u03a6"
+    "Φ"
    ],
    "role": "letter",
    "count_on_page": 0,
@@ -781,12 +777,12 @@
     "revival/exemplars/cap-Phi/007.png",
     "revival/exemplars/cap-Phi/008.png"
    ],
-   "note": "Capital Phi is NOT on folio 161: the collated text and the 1550 scan both set \u03c6\u1ff6\u03c2 (1:5, 1:7-9) in minuscule \u03c6, and no \u03a6 occurs anywhere in the folio DOM. Slot kept per review round 1 request, with crops harvested from other 1550 Grecs-du-roi pages, to give the family its upright capital Phi for Phase 3."
+   "note": "Capital Phi is NOT on folio 161: the collated text and the 1550 scan both set φῶς (1:5, 1:7-9) in minuscule φ, and no Φ occurs anywhere in the folio DOM. Slot kept per review round 1 request, with crops harvested from other 1550 Grecs-du-roi pages, to give the family its upright capital Phi for Phase 3."
   },
   {
    "gname": "Alpha.titling",
    "unicode": [
-    "\u0391"
+    "Α"
    ],
    "role": "letter",
    "count_on_page": 1,
@@ -804,7 +800,7 @@
   {
    "gname": "Gamma.titling",
    "unicode": [
-    "\u0393"
+    "Γ"
    ],
    "role": "letter",
    "count_on_page": 1,
@@ -823,7 +819,7 @@
   {
    "gname": "Epsilon.titling",
    "unicode": [
-    "\u0395"
+    "Ε"
    ],
    "role": "letter",
    "count_on_page": 1,
@@ -842,7 +838,7 @@
   {
    "gname": "Eta.titling",
    "unicode": [
-    "\u0397"
+    "Η"
    ],
    "role": "letter",
    "count_on_page": 1,
@@ -859,7 +855,7 @@
   {
    "gname": "Iota.titling",
    "unicode": [
-    "\u0399"
+    "Ι"
    ],
    "role": "letter",
    "count_on_page": 1,
@@ -875,7 +871,7 @@
   {
    "gname": "Kappa.titling",
    "unicode": [
-    "\u039a"
+    "Κ"
    ],
    "role": "letter",
    "count_on_page": 1,
@@ -894,7 +890,7 @@
   {
    "gname": "Lambda.titling",
    "unicode": [
-    "\u039b"
+    "Λ"
    ],
    "role": "letter",
    "count_on_page": 1,
@@ -911,7 +907,7 @@
   {
    "gname": "Nu.titling",
    "unicode": [
-    "\u039d"
+    "Ν"
    ],
    "role": "letter",
    "count_on_page": 1,
@@ -930,7 +926,7 @@
   {
    "gname": "Omicron.titling",
    "unicode": [
-    "\u039f"
+    "Ο"
    ],
    "role": "letter",
    "count_on_page": 1,
@@ -948,7 +944,7 @@
   {
    "gname": "Tau.titling",
    "unicode": [
-    "\u03a4"
+    "Τ"
    ],
    "role": "letter",
    "count_on_page": 1,
@@ -967,7 +963,7 @@
   {
    "gname": "Upsilon.titling",
    "unicode": [
-    "\u03a5"
+    "Υ"
    ],
    "role": "letter",
    "count_on_page": 1,
@@ -986,7 +982,7 @@
   {
    "gname": "Omega.titling",
    "unicode": [
-    "\u03a9"
+    "Ω"
    ],
    "role": "letter",
    "count_on_page": 1,
@@ -1002,7 +998,7 @@
   {
    "gname": "oxia",
    "unicode": [
-    "\u0301"
+    "́"
    ],
    "role": "mark",
    "count_on_page": 101,
@@ -1012,7 +1008,7 @@
   {
    "gname": "varia",
    "unicode": [
-    "\u0300"
+    "̀"
    ],
    "role": "mark",
    "count_on_page": 61,
@@ -1022,7 +1018,7 @@
   {
    "gname": "perispomeni",
    "unicode": [
-    "\u0342"
+    "͂"
    ],
    "role": "mark",
    "count_on_page": 50,
@@ -1032,18 +1028,18 @@
   {
    "gname": "psili",
    "unicode": [
-    "\u0313",
-    "\u1fbd"
+    "̓",
+    "᾽"
    ],
    "role": "mark",
    "count_on_page": 102,
    "exemplars": [],
-   "note": "smooth breathing; same punch also serves as the koronis/elision mark U+1FBD (5 sites: \u03b4\u03b9\u1fbd, \u1f00\u03bb\u03bb\u1fbd)"
+   "note": "smooth breathing; same punch also serves as the koronis/elision mark U+1FBD (5 sites: δι᾽, ἀλλ᾽)"
   },
   {
    "gname": "dasia",
    "unicode": [
-    "\u0314"
+    "̔"
    ],
    "role": "mark",
    "count_on_page": 38,
@@ -1053,7 +1049,7 @@
   {
    "gname": "iota.sub",
    "unicode": [
-    "\u0345"
+    "ͅ"
    ],
    "role": "mark",
    "count_on_page": 10,
@@ -1063,7 +1059,7 @@
   {
    "gname": "dialytika",
    "unicode": [
-    "\u0308"
+    "̈"
    ],
    "role": "mark",
    "count_on_page": 0,
@@ -1073,7 +1069,7 @@
   {
    "gname": "macron.overline",
    "unicode": [
-    "\u0304"
+    "̄"
    ],
    "role": "mark",
    "count_on_page": 12,
@@ -1083,9 +1079,9 @@
   {
    "gname": "kai",
    "unicode": [
-    "\u03ba",
-    "\u03b1",
-    "\u1f76"
+    "κ",
+    "α",
+    "ὶ"
    ],
    "role": "ligature",
    "count_on_page": 1,
@@ -1097,13 +1093,13 @@
     "revival/exemplars/kai/005.png",
     "revival/exemplars/kai/006.png"
    ],
-   "note": "\u03ba\u03b1\u03b9 / \u03ba\u03b1\u1f76 fused sort (\u03d7-like)"
+   "note": "και / καὶ fused sort (ϗ-like)"
   },
   {
    "gname": "ou",
    "unicode": [
-    "\u03bf",
-    "\u03c5"
+    "ο",
+    "υ"
    ],
    "role": "ligature",
    "count_on_page": 1,
@@ -1115,46 +1111,46 @@
     "revival/exemplars/ou/005.png",
     "revival/exemplars/ou/006.png"
    ],
-   "note": "\u03bf\u03c5 monograph, very frequent"
+   "note": "ου monograph, very frequent"
   },
   {
    "gname": "os",
    "unicode": [
-    "\u03bf",
-    "\u03c2"
+    "ο",
+    "ς"
    ],
    "role": "ligature",
    "count_on_page": 1,
    "exemplars": [],
-   "note": "\u03bf\u03c2 / \u1f78\u03c2 fused"
+   "note": "ος / ὸς fused"
   },
   {
    "gname": "on",
    "unicode": [
-    "\u03bf",
-    "\u03bd"
+    "ο",
+    "ν"
    ],
    "role": "ligature",
    "count_on_page": 1,
    "exemplars": [],
-   "note": "\u03bf\u03bd fused"
+   "note": "ον fused"
   },
   {
    "gname": "st",
    "unicode": [
-    "\u03c3",
-    "\u03c4"
+    "σ",
+    "τ"
    ],
    "role": "ligature",
    "count_on_page": 1,
    "exemplars": [],
-   "note": "\u03c3\u03c4 (stigma-shaped sort in \u03bc\u03b1\u03c1\u03c4\u03c5\u03c1\u03af\u03b1, \u1f10\u03c3\u03c4\u1f76\u03bd, \u03a7\u03c1\u03b9\u03c3\u03c4\u03bf\u1fe6\u2026)"
+   "note": "στ (stigma-shaped sort in μαρτυρία, ἐστὶν, Χριστοῦ…)"
   },
   {
    "gname": "pr",
    "unicode": [
-    "\u03c0",
-    "\u03c1"
+    "π",
+    "ρ"
    ],
    "role": "ligature",
    "count_on_page": 1,
@@ -1166,25 +1162,25 @@
     "revival/exemplars/pr/005.png",
     "revival/exemplars/pr/006.png"
    ],
-   "note": "\u03c0\u03c1 (\u03c0\u03c1\u1f78\u03c2, \u03c0\u03c1\u1ff6\u03c4\u03bf\u03c2)"
+   "note": "πρ (πρὸς, πρῶτος)"
   },
   {
    "gname": "ge",
    "unicode": [
-    "\u03b3",
-    "\u03b5"
+    "γ",
+    "ε"
    ],
    "role": "ligature",
    "count_on_page": 1,
    "exemplars": [],
-   "note": "\u03b3\u03b5 in \u1f10\u03b3\u03ad\u03bd\u03b5\u03c4\u03bf / \u03b3\u03ad\u03b3\u03bf\u03bd\u03b5\u03bd"
+   "note": "γε in ἐγένετο / γέγονεν"
   },
   {
    "gname": "eis",
    "unicode": [
-    "\u03b5",
-    "\u03b9",
-    "\u03c2"
+    "ε",
+    "ι",
+    "ς"
    ],
    "role": "ligature",
    "count_on_page": 1,
@@ -1196,14 +1192,14 @@
     "revival/exemplars/eis/005.png",
     "revival/exemplars/eis/006.png"
    ],
-   "note": "\u03b5\u1f30\u03c2 fused"
+   "note": "εἰς fused"
   },
   {
    "gname": "ton",
    "unicode": [
-    "\u03c4",
-    "\u03bf",
-    "\u03bd"
+    "τ",
+    "ο",
+    "ν"
    ],
    "role": "ligature",
    "count_on_page": 1,
@@ -1215,14 +1211,14 @@
     "revival/exemplars/ton/005.png",
     "revival/exemplars/ton/006.png"
    ],
-   "note": "\u03c4\u1f78\u03bd fused"
+   "note": "τὸν fused"
   },
   {
    "gname": "tes",
    "unicode": [
-    "\u03c4",
-    "\u03b7",
-    "\u03c2"
+    "τ",
+    "η",
+    "ς"
    ],
    "role": "ligature",
    "count_on_page": 1,
@@ -1233,14 +1229,14 @@
     "revival/exemplars/tes/004.png",
     "revival/exemplars/tes/005.png"
    ],
-   "note": "\u03c4\u1fc6\u03c2 fused"
+   "note": "τῆς fused"
   },
   {
    "gname": "twn",
    "unicode": [
-    "\u03c4",
-    "\u03c9",
-    "\u03bd"
+    "τ",
+    "ω",
+    "ν"
    ],
    "role": "ligature",
    "count_on_page": 1,
@@ -1252,46 +1248,46 @@
     "revival/exemplars/twn/005.png",
     "revival/exemplars/twn/006.png"
    ],
-   "note": "\u03c4\u1ff6\u03bd fused"
+   "note": "τῶν fused"
   },
   {
    "gname": "au",
    "unicode": [
-    "\u03b1",
-    "\u03c5"
+    "α",
+    "υ"
    ],
    "role": "ligature",
    "count_on_page": 1,
    "exemplars": [],
-   "note": "\u03b1\u1f50 / \u03b1\u03c5"
+   "note": "αὐ / αυ"
   },
   {
    "gname": "eu",
    "unicode": [
-    "\u03b5",
-    "\u03c5"
+    "ε",
+    "υ"
    ],
    "role": "ligature",
    "count_on_page": 1,
    "exemplars": [],
-   "note": "\u03b5\u1f50 / \u03b5\u03c5"
+   "note": "εὐ / ευ"
   },
   {
    "gname": "ei",
    "unicode": [
-    "\u03b5",
-    "\u03b9"
+    "ε",
+    "ι"
    ],
    "role": "ligature",
    "count_on_page": 1,
    "exemplars": [],
-   "note": "\u03b5\u03b9 / \u03b5\u1f30"
+   "note": "ει / εἰ"
   },
   {
    "gname": "th",
    "unicode": [
-    "\u03c4",
-    "\u03b7"
+    "τ",
+    "η"
    ],
    "role": "ligature",
    "count_on_page": 1,
@@ -1303,36 +1299,36 @@
     "revival/exemplars/th/005.png",
     "revival/exemplars/th/006.png"
    ],
-   "note": "\u03c4\u03b7 / \u03c4\u1f74\u03bd"
+   "note": "τη / τὴν"
   },
   {
    "gname": "hn",
    "unicode": [
-    "\u03b7",
-    "\u03bd"
+    "η",
+    "ν"
    ],
    "role": "ligature",
    "count_on_page": 1,
    "exemplars": [],
-   "note": "\u03b7\u03bd / \u1f26\u03bd"
+   "note": "ην / ἦν"
   },
   {
    "gname": "men",
    "unicode": [
-    "\u03bc",
-    "\u03b5",
-    "\u03bd"
+    "μ",
+    "ε",
+    "ν"
    ],
    "role": "ligature",
    "count_on_page": 1,
    "exemplars": [],
-   "note": "\u03bc\u03b5\u03bd"
+   "note": "μεν"
   },
   {
    "gname": "de",
    "unicode": [
-    "\u03b4",
-    "\u03b5"
+    "δ",
+    "ε"
    ],
    "role": "ligature",
    "count_on_page": 1,
@@ -1343,78 +1339,78 @@
     "revival/exemplars/de/004.png",
     "revival/exemplars/de/005.png"
    ],
-   "note": "\u03b4\u1f72"
+   "note": "δὲ"
   },
   {
    "gname": "ous",
    "unicode": [
-    "\u03bf",
-    "\u03c5",
-    "\u03c2"
+    "ο",
+    "υ",
+    "ς"
    ],
    "role": "ligature",
    "count_on_page": 1,
    "exemplars": [],
-   "note": "\u03bf\u03c5\u03c2"
+   "note": "ους"
   },
   {
    "gname": "peri",
    "unicode": [
-    "\u03c0",
-    "\u03b5",
-    "\u03c1",
-    "\u03b9"
+    "π",
+    "ε",
+    "ρ",
+    "ι"
    ],
    "role": "ligature",
    "count_on_page": 1,
    "exemplars": [],
-   "note": "\u03c0\u03b5\u03c1\u1f76"
+   "note": "περὶ"
   },
   {
    "gname": "nomen.ThetaUpsilon",
    "unicode": [
-    "\u0398",
-    "\u03a5",
-    "\u0304"
+    "Θ",
+    "Υ",
+    "̄"
    ],
    "role": "nomen",
    "count_on_page": 4,
    "exemplars": [],
-   "note": "Overlined \u0398\u03a5 at \u0398\u03b5\u03bf\u1fe6/\u0398\u03b5\u03cc\u03bd sites (1:6, 1:12, 1:13, and contested 1:1)."
+   "note": "Overlined ΘΥ at Θεοῦ/Θεόν sites (1:6, 1:12, 1:13, and contested 1:1)."
   },
   {
    "gname": "nomen.IotaUpsilon",
    "unicode": [
-    "\u0399",
-    "\u03a5",
-    "\u0304"
+    "Ι",
+    "Υ",
+    "̄"
    ],
    "role": "nomen",
    "count_on_page": 1,
    "exemplars": [],
-   "note": "Overlined \u0399\u03a5 = \u1f38\u03b7\u03c3\u03bf\u1fe6 (1:17)."
+   "note": "Overlined ΙΥ = Ἰησοῦ (1:17)."
   },
   {
    "gname": "nomen.ChiUpsilon",
    "unicode": [
-    "\u03a7",
-    "\u03a5",
-    "\u0304"
+    "Χ",
+    "Υ",
+    "̄"
    ],
    "role": "nomen",
    "count_on_page": 1,
    "exemplars": [],
-   "note": "Overlined \u03a7\u03a5 = \u03a7\u03c1\u03b9\u03c3\u03c4\u03bf\u1fe6 (1:17)."
+   "note": "Overlined ΧΥ = Χριστοῦ (1:17)."
   },
   {
    "gname": "circ.article",
    "unicode": [
-    "\u1f41"
+    "ὁ"
    ],
    "role": "ligature",
    "count_on_page": 4,
    "exemplars": [],
-   "note": "Circled \u1f41/\u03c4\u1f78/\u03c4\u03bf\u1fe6 abbreviation sorts (e.g. near \u1f10\u03ba\u03b5\u1fd6\u03bd\u03bf\u03c2, \u03b5\u1f30\u03c2 \u03c4\u1f78\u03bd \u03ba\u03cc\u03bb\u03c0\u03bf\u03bd)."
+   "note": "Circled ὁ/τὸ/τοῦ abbreviation sorts (e.g. near ἐκεῖνος, εἰς τὸν κόλπον)."
   },
   {
    "gname": "period",
@@ -1449,7 +1445,7 @@
   {
    "gname": "semicolon",
    "unicode": [
-    "\u00b7"
+    "·"
    ],
    "role": "punct",
    "count_on_page": 3,
@@ -1459,7 +1455,7 @@
   {
    "gname": "apostrophe",
    "unicode": [
-    "\u2019"
+    "’"
    ],
    "role": "punct",
    "count_on_page": 0,
@@ -1499,22 +1495,22 @@
   {
    "gname": "keraia",
    "unicode": [
-    "\u00b4"
+    "´"
    ],
    "role": "punct",
    "count_on_page": 66,
    "exemplars": [],
-   "note": "numeral keraia in margin (\u03b1\u00b4)"
+   "note": "numeral keraia in margin (α´)"
   },
   {
    "gname": "stigma.numeral",
    "unicode": [
-    "\u03db"
+    "ϛ"
    ],
    "role": "punct",
    "count_on_page": 2,
    "exemplars": [],
-   "note": "stigma numeral \u03db\u00b4 at verse 6 (\u03db\u00b4) and 16 (\u03b9\u03db\u00b4) in the marginal numerals."
+   "note": "stigma numeral ϛ´ at verse 6 (ϛ´) and 16 (ιϛ´) in the marginal numerals."
   },
   {
    "gname": "endmark.li",
@@ -1556,14 +1552,14 @@
   {
    "gname": "initial.E",
    "unicode": [
-    "\u0395"
+    "Ε"
    ],
    "role": "ornament",
    "count_on_page": 1,
    "exemplars": [
     "revival/exemplars/initial.E/001.png"
    ],
-   "note": "Floriate woodcut drop-cap \u0395 (\u1f18\u03bd \u1f00\u03c1\u03c7\u1fc7). Distinct from titling Epsilon."
+   "note": "Floriate woodcut drop-cap Ε (Ἐν ἀρχῇ). Distinct from titling Epsilon."
   },
   {
    "gname": "siglum.unclear",
@@ -1571,7 +1567,7 @@
    "role": "ornament",
    "count_on_page": 2,
    "exemplars": [],
-   "note": "Unclear marginal book-siglum (\u03bc\u03b4\u03c1/\u03c1\u03b4\u03c1) at vv. 7 and 19."
+   "note": "Unclear marginal book-siglum (μδρ/ρδρ) at vv. 7 and 19."
   }
  ]
 }
