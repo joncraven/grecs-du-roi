@@ -2,6 +2,7 @@
 
 Source of truth for the *method*: `docs/implementation-plan.md` (2026-12-04, t_9b49d908).
 Charter (gates): `docs/rebuild-charter.md`.
+**Live card sequence since Phase 2 closed:** `docs/continuation-plan-2026-12-09.md` (t_abc05fea, 2026-12-09) — Phase 3 masters cards P3a–P6b.
 Do not treat this file as permission to costume Gazis or to deploy.
 
 ## Settled
