@@ -175,18 +175,28 @@ def body_top(mask):
     return int(rows[0]) if len(rows) else 0
 
 
+def body_left_edge(mask):
+    rs_ = mask.sum(axis=0)
+    peak = max(1, int(rs_.max()))
+    cols = np.where(rs_ >= 0.12 * peak)[0]
+    return int(cols[0]) if len(cols) else 0
+
+
 def fit_exemplar(crop, mask, target_xh_px, canvas_h, base_y):
     """Scale the crop so body(top..baseline) == frozen x-height; paste
-    sharing the baseline. Returns (tile, s_px_per_src_px)."""
+    sharing the baseline. Returns (tile, align_col): align_col = the column
+    in the tile of the body's left edge (the anchor used by overlays)."""
     base_r = body_baseline(mask)
     top_r = body_top(mask)
     body_h = max(1, base_r - top_r)
     s = target_xh_px / body_h
+    left = body_left_edge(mask)
     big = cv2.resize(crop, (max(1, round(crop.shape[1]*s)),
                             max(1, round(crop.shape[0]*s))),
                      interpolation=cv2.INTER_AREA)
     big = cv2.GaussianBlur(big, (0, 0), 0.8)
-    out = np.full((canvas_h, big.shape[1] + 8), 255, np.uint8)
+    margin = 12
+    out = np.full((canvas_h, big.shape[1] + 2*margin), 255, np.uint8)
     y0 = base_y - int(round(base_r * s))
     b = big
     if y0 < 0:
@@ -194,8 +204,9 @@ def fit_exemplar(crop, mask, target_xh_px, canvas_h, base_y):
         y0 = 0
     if y0 + b.shape[0] > canvas_h:
         b = b[:canvas_h - y0]
-    out[y0:y0+b.shape[0], :b.shape[1]] = np.minimum(out[y0:y0+b.shape[0], :b.shape[1]], b)
-    return out, s
+    out[y0:y0+b.shape[0], margin:margin+b.shape[1]] = np.minimum(
+        out[y0:y0+b.shape[0], margin:margin+b.shape[1]], b)
+    return out, margin + int(round(left * s))
 
 
 def draw_master_contour(img_bgr, polys, dx, dy, scale=None):
@@ -203,6 +214,98 @@ def draw_master_contour(img_bgr, polys, dx, dy, scale=None):
     for poly in polys:
         arr = np.array([(px * s + dx, dy - py * s) for px, py in poly], np.int32)
         cv2.polylines(img_bgr, [arr], True, OVERLAY_COLOR, 1)
+
+
+def master_anchor_col(polys, upm, base_y):
+    """Column where the master's robust left edge lands when drawn at
+    dx=0 (flattened polygon, first col with >=12 % of peak column count)."""
+    pts = np.array([p for poly in polys for p in poly])
+    lo, hi = pts[:, 0].min(), pts[:, 0].max()
+    bins = np.arange(lo, hi + 1)
+    cols = np.histogram(pts[:, 0], bins=bins)[0]
+    peak = max(1, cols.max())
+    k = np.argmax(cols >= 0.12 * peak)
+    return float(lo + k) * PX_PER_UPM
+
+
+def agreement_iou(gname, upm):
+    """Objective shape agreement: filled master vs each exemplar body, both
+    in the canonical frame (baseline row + robust left edge + frozen xHeight
+    scale), plus the exemplar-vs-exemplar ceiling for comparison."""
+    import itertools
+    from fontTools.pens.recordingPen import RecordingPen
+    otf = build_tmp_font()
+    polys = glyph_polys(otf, gname)
+    VOTE = 640
+    s = VOTE / upm["xHeight"]
+    h = int(2.2 * VOTE)
+    w = int(2 * 1000 * s)
+    acc = np.zeros((h, w), np.int32)
+    for poly in polys:
+        arr = np.array([(px * s + 40, VOTE - py * s) for px, py in poly], np.int32)
+        one = np.zeros((h, w), np.uint8)
+        cv2.fillPoly(one, [arr], 1)
+        acc += one
+    master = (acc % 2 == 1)
+    ms = body_left_edge(master)
+
+    def place(mask, base_row, left_col):
+        ys, xs = np.where(mask)
+        y0, y1, x0, x1 = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1
+        c = mask[y0:y1, x0:x1]
+        out = np.zeros((int(2.6 * VOTE), max(c.shape[1] + 40, w)), bool)
+        r0 = VOTE - (base_row - y0)
+        c0 = 20 - (left_col - x0)
+        rs_ = c
+        if r0 < 0:
+            rs_ = rs_[-r0:]
+            r0 = 0
+        if c0 < 0:
+            rs_ = rs_[:, -c0:]
+            c0 = 0
+        rs_ = rs_[:out.shape[0] - r0, :out.shape[1] - c0]
+        out[r0:r0 + rs_.shape[0], c0:c0 + rs_.shape[1]] = rs_
+        return out
+
+    def body_scaled(p):
+        keep = _traceable(p)
+        base = body_baseline(keep)
+        top = body_top(keep)
+        sc = VOTE / max(1, base - top)
+        big = cv2.resize((keep * 255).astype(np.uint8),
+                         (max(1, round(keep.shape[1] * sc)),
+                          max(1, round(keep.shape[0] * sc))),
+                         interpolation=cv2.INTER_AREA) > 127
+        return big, int(round(base * sc)), int(round(body_left_edge(keep) * sc))
+
+    def _traceable(p):
+        try:  # prefer the tail-aware body extraction from the trace tool
+            import revival_trace_alpha as ta
+            return ta.traceable_body(p)
+        except Exception:
+            im = cv2.imread(str(p), cv2.IMREAD_GRAYSCALE)
+            ink = (im < 128).astype(np.uint8)
+            n, lab, st, _ = cv2.connectedComponentsWithStats(ink, 8)
+            return (lab == 1 + int(np.argmax([st[j, 4] for j in range(1, n)])))
+
+    ex = sorted(EXEMPLARS.glob(f"{gname}/*.png"))
+    tiles = [place(b, br, lc) for b, br, lc in map(body_scaled, ex)]
+    WID = max(t.shape[1] for t in tiles)
+    tiles = [np.hstack([t, np.zeros((t.shape[0], WID - t.shape[1]), bool)])
+             for t in tiles]
+    Mc = np.zeros(tiles[0].shape, bool)
+    c0 = 20 - ms  # master robust left edge lands on col 20 like the tiles
+    mr = min(master.shape[0], Mc.shape[0])
+    m0, m1 = max(0, -c0), min(master.shape[1], Mc.shape[1] - c0)
+    if m1 > m0:
+        Mc[:mr, c0 + m0:c0 + m1] = master[:mr, m0:m1]
+    def iou(A, B):
+        hh = min(A.shape[0], B.shape[0]); ww = min(A.shape[1], B.shape[1])
+        return float((A[:hh, :ww] & B[:hh, :ww]).sum()
+                     / max(1, (A[:hh, :ww] | B[:hh, :ww]).sum()))
+    m_ious = [round(iou(Mc, t), 3) for t in tiles]
+    e_ious = [iou(a, b) for a, b in itertools.combinations(tiles, 2)]
+    return m_ious, float(np.median(e_ious))
 
 
 def specimen_for(gname: str) -> Path:
@@ -221,18 +324,20 @@ def specimen_for(gname: str) -> Path:
 
     master, _ = render_master(polys, upm)
     bodies = [exemplar_body(p) for p in ex_paths]
-    ex_tiles = [fit_exemplar(c, m, target_xh_px, row_h, base_y)
-                for c, m in bodies]
-
-    # color overlay tile: master contour on exemplar 001
-    ov = cv2.cvtColor(ex_tiles[0][0], cv2.COLOR_GRAY2BGR)
-    draw_master_contour(ov, polys, dx=4, dy=base_y)
+    fitted = [fit_exemplar(c, m, target_xh_px, row_h, base_y)
+              for c, m in bodies]
+    ex_tiles = [t for t, _ in fitted]
+    # overlay tile: master contour on exemplar 001, anchored by robust left
+    # edges (master drawn so ITS left edge = exemplar left edge column)
+    ov = cv2.cvtColor(ex_tiles[0], cv2.COLOR_GRAY2BGR)
+    a_col = fitted[0][1]
+    draw_master_contour(ov, polys, dx=a_col - master_anchor_col(polys, upm, base_y),
+                        dy=base_y)
 
     pad = 16
     m_bgr = cv2.cvtColor(master, cv2.COLOR_GRAY2BGR)
-    tiles = [t for t, _ in ex_tiles]
     row0_w = 2*pad + m_bgr.shape[1] + ov.shape[1]
-    row1_w = sum(t.shape[1] for t in tiles) + pad * (len(tiles) + 1)
+    row1_w = sum(t.shape[1] for t in ex_tiles) + pad * (len(ex_tiles) + 1)
     W = max(row0_w, row1_w) + pad
     header = 30
     H = header + 2*row_h + 3*pad
@@ -243,7 +348,7 @@ def specimen_for(gname: str) -> Path:
     canvas[y0:y0+row_h, xoff:xoff+ov.shape[1]] = ov
     y1 = y0 + row_h + pad
     xoff = pad
-    for t in tiles:
+    for t in ex_tiles:
         canvas[y1:y1+t.shape[0], xoff:xoff+t.shape[1]] = cv2.cvtColor(t, cv2.COLOR_GRAY2BGR)
         xoff += t.shape[1] + pad
     cv2.imwrite(str(EVIDENCE / "revival" / gname / "overlay.png"),
@@ -255,6 +360,19 @@ def specimen_for(gname: str) -> Path:
     out_dir.mkdir(parents=True, exist_ok=True)
     out = out_dir / "specimen.png"
     cv2.imwrite(str(out), gray)
+    try:
+        m_ious, ceil = agreement_iou(gname, upm)
+        (out_dir / "iou.json").write_text(json.dumps(
+            {"glyph": gname, "master_vs_exemplar_iou": m_ious,
+             "exemplar_vs_exemplar_median": round(ceil, 3),
+             "verdict": "PASS" if min(m_ious) >= 0.5 or sorted(m_ious)[-5] >= ceil * 0.9
+             else "REVIEW"}, indent=2) + "\n")
+        print(f"{gname}: master-vs-exemplar IoU {m_ious} "
+              f"(exemplar-vs-exemplar median {ceil:.3f})")
+    except SystemExit:
+        raise
+    except Exception as e:  # evidence must not block the raster
+        print(f"{gname}: IoU check failed: {e}", file=sys.stderr)
     return out
 
 
