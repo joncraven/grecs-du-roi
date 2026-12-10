@@ -1,0 +1,17 @@
+{
+  "glyph": "sigma.final",
+  "frame_class": "B",
+  "master_vs_exemplar_iou": [
+    0.11,
+    0.516,
+    0.428,
+    0.426,
+    0.406,
+    0.516,
+    0.43,
+    0.095,
+    0.495
+  ],
+  "exemplar_vs_exemplar_median": 0.304,
+  "verdict": "PASS"
+}
