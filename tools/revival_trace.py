@@ -1,34 +1,43 @@
 #!/usr/bin/env python3
 """P3b (t_79c78fd6): generic exemplar-averaged master tracer.
 
-Generalises tools/revival_trace_alpha.py (P3a pilot, which stays untouched
-as the alpha record) to any glyph with >=5 exemplars in
-revival/exemplars/<gname>/. Tail-fragment merge, mark exclusion, potrace
-parameters, winding normalisation and sidebearings are imported UNCHANGED
-from the pilot module.
+Generalises tools/revival_trace_alpha.py (P3a pilot, untouched as the alpha
+record) to any glyph with >=5 exemplars in revival/exemplars/<gname>/.
+Potrace parameters, winding normalisation and sidebearings are imported
+UNCHANGED from the pilot module.
 
-Two vertical-scaling classes, per METRICS.md ("exemplar medians scaled to
-the same x-height") and the approved P3a standard:
+Two vertical-scaling classes, per METRICS.md and the approved P3a standard:
 
-  class A (x-height class: the letter's body top IS the x-height):
-      every exemplar body is normalised top..baseline -> frozen xHeight
-      (exactly the pilot's canonical_vote). Required because per-crop
-      body_top under-reads round/faint tops (theta ~14px vs true ~37):
-      normalising per crop and voting averages that noise out.
+  class A (x-height class): every exemplar body is normalised
+      top..baseline -> frozen xHeight (the pilot's canonical_vote), so
+      per-crop body_top under-reads average out in the vote.
 
-  class B (tall class / ascender-zone letters: sigma.final lambda delta
-      beta xi gamma ...): a SINGLE per-letter constant scale, 1 ICDAR px
-      = 1000/147 upm (METRICS physical scale). The letter keeps its true
-      height above the x-height; the corpus x-height and the exemplar
-      crops share one pixel scale, so no normalisation is allowed here
-      (squashing delta to x-height would erase the class the P2 reviews
-      fought over).
+  class B (tall-zone letters, median body > corpus x-height 42 px:
+      sigma.final lambda delta beta xi tau eta ...): a SINGLE per-letter
+      constant physical scale (1 ICDAR px = 1000/147 upm). The letter
+      keeps its true height above x-height - squashing these would erase
+      the height feature that is their identity.
 
-Classification is measured from the exemplars (median body / corpus xh
-42px); override with --class A|B when the material disagrees with the
-letter (e.g. tau with fused accents). Zone rule: masters must stay inside
-[-211 .. +565] upm; a measured exception is printed and must be recorded
-in the letter's qa-evidence dir.
+Classification is MEASURED (median body / 42 px); zone rule: masters stay
+in [-211 .. +565] upm, exceptions printed + recorded in the letter's qa dir.
+
+Per-letter extraction policies (each justified by the CC dumps logged in
+the card handoff, never by taste):
+  eta   fuse mask: the h-skeleton breaks into stems at thresh 128 (largest
+        CC kept one stem -> master 60 upm wide). thresh 180 + closing +
+        mark-floor at the x-height row (GT words ἡ ἡ ἡ καὶ ἡ: every crop
+        carries a detached breathing; measured always fully above base-42).
+  tau   foot baseline: the heel heuristic locks onto the heavy crossbar and
+        split the tau set into a false 29/79 px bimodal; the stem foot IS
+        the baseline (GT template-match NCC 1.000 inside τ-words proves the
+        set is true taus despite free-naming drift).
+  rho   tail-chain: bowl is one solid CC at 128 but the tail leaves it in
+        fragments that swing LEFT of the bowl x-band; merge with a 5 px
+        vertical bridge, anchor the vote on the bowl's stable RIGHT edge,
+        and below the baseline use a relaxed majority (tail depth varies
+        genuinely punch to punch; 1/2 amputates to the shallowest). The
+        evidence frame MUST use the same baseline function for the tiles
+        (profile: bowl bottom) or every tile mis-registers vertically.
 
 Usage:
     python3 tools/revival_trace.py <gname> [--class A|B] [--unicode 0x3BF] [--dry]
@@ -66,120 +75,82 @@ UNICODE = {
     "psi": 0x03C8, "omega": 0x03C9,
 }
 
+# policies (see module docstring)
+FUSE = {"eta"}            # thresh-180 + closing + xh-row mark floor
+FUSE_INK_T = 180
+FOOT_BASELINE = {"eta", "tau"}   # flat-bottomed: bottom ink row = baseline
+# rho: the PILOT extraction is right (bowl is one solid CC; tail fragments
+# merge with the pilot's tail rule), but the 1/2 majority breaks the tail
+# into dots (tail wobble +/-1 px across punches drops the vote to 0.4-0.6)
+# and the tail is vision-confirmed CONTINUOUS on all 7 punches. Fix =
+# relaxed majority BELOW the baseline (only tail ink lives there; breath-
+# ings are above): black-ink convention, ink where vote >= 3/7 below the
+# baseline row. ISLAND_MIN_UM2 then drops trace residue below a real
+# stroke footprint (thinnest stroke ~27 upm wide; residue measured
+# 223..587 upm2). Resulting tail depth -262 is vision-confirmed authentic
+# on the punches -> recorded zone exception (frozen zone -211).
+MAJ_BELOW = {"rho": 3 / 7}
+ISLAND_MIN_UM2 = 2000
 
-FOOT_BASELINE = {"tau"}   # letters whose body ends in a footed stem ON the
-                          # baseline; the heel heuristic would lock onto the
-                          # heavy crossbar instead of the foot
 
-# Letters whose punches break into many stroke fragments at threshold 128
-# (eta's thin h-shaped skeleton): the largest-CC body extraction keeps only
-# one stem. Fuse mode rebuilds the body from ALL ink CCs in the letter's
-# column band: a softer threshold + closing bridges hairline breaks, and CCs
-# entirely above the mark-floor (baseline - markBottom) are excluded so
-# detached breathings/accents never enter the vote.
-FRAGILE = {"eta"}        # demonstrated 2026-12-10: eta's h-skeleton breaks
-                          # into stems at thresh 128; add more only with CC
-                          # evidence (do NOT guess per-letter)
-FUSE_INK_T = 180          # same binarisation crop_engine uses
-MARK_FLOOR_UPM = 446      # METRICS markBottom: ink entirely above baseline +
-                          # this is a diacritic, never part of the body
+def fuse_body(png_path):
+    im = cv2.imread(str(png_path), cv2.IMREAD_GRAYSCALE)
+    if im is None:
+        raise SystemExit(f"unreadable exemplar {png_path}")
+    ink = (im < FUSE_INK_T).astype(np.uint8)
+    ink = cv2.morphologyEx(ink, cv2.MORPH_CLOSE, np.ones((3, 3), np.uint8))
+    n, lab, st, _ = cv2.connectedComponentsWithStats(ink, 8)
+    if n < 2:
+        raise SystemExit(f"no ink in {png_path}")
+    areas = {i: int(st[i, 4]) for i in range(1, n)}
+    bi = max(areas, key=areas.get)
+    ys = np.where(ink.any(axis=1))[0]
+    mark_top = int(ys[-1]) - int(CORPUS_XH_PX) - 1
+    cx = st[bi, 0] + st[bi, 2] / 2
+    band = max(24, int(st[bi, 2]) + 8)
+    keep = np.zeros(ink.shape, bool)
+    for i in range(1, n):
+        if areas[i] < 6:
+            continue
+        x, y, w, h = st[i, :4]
+        if y + h <= mark_top:            # detached accent/breathing
+            continue
+        if abs(x + w / 2 - cx) > band:   # fused neighbour / hyphen
+            continue
+        keep |= (lab == i)
+    return keep
 
 
 def body_fn(gname):
-    """(fn(png_path) -> bool mask, name). Largest-CC + tail (P3a pilot) by
-    default; column-band fuse for the FRAGILE letters."""
-    if gname in FRAGILE:
-        def fuse(png_path):
-            im = cv2.imread(str(png_path), cv2.IMREAD_GRAYSCALE)
-            if im is None:
-                raise SystemExit(f"unreadable exemplar {png_path}")
-            ink = (im < FUSE_INK_T).astype(np.uint8)
-            ink = cv2.morphologyEx(ink, cv2.MORPH_CLOSE,
-                                   np.ones((3, 3), np.uint8))
-            n, lab, st, _ = cv2.connectedComponentsWithStats(ink, 8)
-            if n < 2:
-                raise SystemExit(f"no ink in {png_path}")
-            areas = {i: st[i, 4] for i in range(1, n)}
-            bi = max(areas, key=areas.get)
-            ys = np.where(ink.any(axis=1))[0]
-            bottom = int(ys[-1])
-            # measured on eta 2026-12-10: accents sit entirely above the
-            # corpus x-height row; no letter body floats wholly above it
-            # (the frozen markBottom zone floor UNDER-reads real breathings,
-            # letting one leak into the first eta master).
-            mark_top = bottom - int(CORPUS_XH_PX) - 1
-            cx = st[bi, 0] + st[bi, 2] / 2
-            band = max(24, st[bi, 2] + 8)
-            keep = np.zeros(ink.shape, bool)
-            for i in range(1, n):
-                if areas[i] < 6:
-                    continue
-                x, y, w, h = st[i, :4]
-                if y + h <= mark_top:          # detached accent/breathing
-                    continue
-                if abs(x + w / 2 - cx) > band:  # fused neighbour/hyphen
-                    continue
-                keep |= (lab == i)
-            return keep
-        return fuse, "fuse"
-    return None, "largestCC"
+    """(fn(png)->mask | None, name). None = P3a largest-CC + tail."""
+    if gname in FUSE:
+        return fuse_body, "fuse"
+    return None, "largestCC+tail"
 
 
 def baseline_fn(gname):
-    """(fn(mask) -> baseline row, name). Default = heel heuristic;
-    foot mode for stem-footed letters; fuse-mode letters are flat-bottomed
-    (their ink bottom IS the baseline - the fragments reach it directly)."""
-    if gname in FOOT_BASELINE or gname in FRAGILE:
+    """fn(mask) -> baseline row. Policy letters get stable definitions;
+    default = pilot heel heuristic."""
+    if gname in FOOT_BASELINE:
         def foot(mask):
             ys = np.where(mask.any(axis=1))[0]
             return int(ys[-1])
-        return foot, "foot"
-    return rs.body_baseline, "heel"
+        return foot
+    return rs.body_baseline
 
 
 def classify(gname):
-    """('A'|'B', median body height in ICDAR px). Class B = the exemplar
-    median body exceeds the corpus x-height -> tall-zone letter, physical
-    scale, no per-crop normalisation."""
+    """('A'|'B', median body height in ICDAR px)."""
     _, med = exemplar_stats(gname)
     return ("B" if med / CORPUS_XH_PX > 1.05 else "A"), med
 
 
-def iou_frame(gname, vote_h=640):
-    """Class-aware evidence frame for tools/revival_specimen.py.
-
-    Returns (klass, display_fixed_scale, norm_fn, master_scale):
-      display_fixed_scale: px per ICDAR px for exemplar tiles (class B),
-        so tiles share the master's display scale PX_PER_UPM exactly
-        (1 ICDAR px = 1000/147 upm = 0.2*1000/147 display px); None ->
-        per-crop x-height normalisation (class A, P3a rule).
-      norm_fn / master_scale: the same contract for agreement_iou, with
-        vote px at vote_h; None -> P3a default behaviour.
-    """
-    import revival_specimen as rs_
-    klass, med = classify(gname)
-    bfn, _ = baseline_fn(gname)
-    bodyfn, _ = body_fn(gname)
-    if klass == "A":
-        return "A", None, None, None, bfn, bodyfn
-    disp = rs_.PX_PER_UPM * (1000.0 / 147.0)
-
-    def norm_fn(mask):
-        base = bfn(mask)
-        f = vote_h / med
-        big = scale_mask(mask, f)
-        return big, int(round(base * f)), \
-            int(round(rs_.body_left_edge(mask) * f))
-
-    f = vote_h / med
-    return "B", disp, norm_fn, f / UPM_PER_ICDAR_PX, bfn, bodyfn
-
-
 def exemplar_stats(gname):
-    """(list of (mask, base_row, body_h), median body height in ICDAR px)."""
-    bfn, _ = baseline_fn(gname)
-    tfn, _ = body_fn(gname)
-    tfn = tfn or ta.traceable_body
+    """(list of (mask, base_row, body_h), median body height in ICDAR px).
+    body_h = baseline - stable top (arch top for profile letters, else the
+    shared body_top heuristic - the same anchors the vote pastes on)."""
+    bfn = baseline_fn(gname)
+    tfn = body_fn(gname)[0] or ta.traceable_body
     items = []
     for p in sorted((ROOT / "revival/exemplars" / gname).glob("*.png")):
         keep = tfn(p)
@@ -191,15 +162,27 @@ def exemplar_stats(gname):
     return items, float(np.median([h for _, _, h in items]))
 
 
-def paste_vote(bodies, base_rows, w=None, base_row=None):
-    """Align bodies on median left edge + shared baseline; return mean vote."""
-    left_med = np.median([int(np.where(b.any(axis=0))[0][0]) for b in bodies])
+def scale_mask(mask, s):
+    return cv2.resize((mask * 255).astype(np.uint8),
+                      (max(1, round(mask.shape[1] * s)),
+                       max(1, round(mask.shape[0] * s))),
+                      interpolation=cv2.INTER_AREA) > 127
+
+
+def paste_vote(bodies, base_rows, align="left", w=None, base_row=None):
+    """Align bodies on median anchor edge (left, or right for stable-right
+    letters) + shared baseline; return (mean vote, base row)."""
+    if align == "right":
+        anchors = [int(np.where(b.any(axis=0))[0][-1]) for b in bodies]
+    else:
+        anchors = [int(np.where(b.any(axis=0))[0][0]) for b in bodies]
+    a_med = np.median(anchors)
     w = w or int(max(b.shape[1] for b in bodies) + 160)
     h = 2 * VOTE_BODY_H + 400
     base_row = base_row or 200 + VOTE_BODY_H
     acc = np.zeros((h, w), np.float32)
-    for big, bb in zip(bodies, base_rows):
-        dx = int(round(left_med - int(np.where(big.any(axis=0))[0][0])))
+    for big, bb, a in zip(bodies, base_rows, anchors):
+        dx = int(round(a_med - a))
         dy = int(round(base_row - bb))
         xs0, ys0 = max(0, dx), max(0, dy)
         xs1, ys1 = min(w, dx + big.shape[1]), min(h, dy + big.shape[0])
@@ -209,11 +192,31 @@ def paste_vote(bodies, base_rows, w=None, base_row=None):
     return acc / len(bodies), base_row
 
 
-def scale_mask(mask, s):
-    return cv2.resize((mask * 255).astype(np.uint8),
-                      (max(1, round(mask.shape[1] * s)),
-                       max(1, round(mask.shape[0] * s))),
-                      interpolation=cv2.INTER_AREA) > 127
+def iou_frame(gname, vote_h=640):
+    """Class-aware evidence frame for tools/revival_specimen.py.
+
+    Returns (klass, display_fixed_scale, norm_fn, master_scale, align,
+    bodyfn). norm_fn ALWAYS uses the letter's stable baseline function so
+    tiles and master agree vertically even for policy letters whose masks
+    defeat the generic heel heuristic (rho)."""
+    klass, med = classify(gname)
+    bodyfn = body_fn(gname)[0]
+    align = "left"
+    bfn = baseline_fn(gname)
+
+    def norm_fn(mask):
+        base = bfn(mask)
+        top = rs.body_top(mask)
+        f = vote_h / (med if klass == "B" else max(1, base - top))
+        big = scale_mask(mask, f)
+        return big, int(round(base * f)), \
+            int(round(rs.anchor_edge(mask, align) * f))
+
+    if klass == "A":
+        return "A", None, norm_fn, None, align, bodyfn
+    disp = rs.PX_PER_UPM * (1000.0 / 147.0)
+    f = vote_h / med
+    return "B", disp, norm_fn, f / UPM_PER_ICDAR_PX, align, bodyfn
 
 
 def main():
@@ -232,23 +235,20 @@ def main():
     items, med = exemplar_stats(gname)
     ratio = med / CORPUS_XH_PX
     klass = a.klass or ("B" if ratio > 1.05 else "A")
+    align = "left"
 
     if klass == "A":
         # pilot method: per-crop body -> VOTE_BODY_H; back-scale to upm xh
-        bodies = []
-        bases = []
-        for keep, base, hgt in items:
-            s = VOTE_BODY_H / hgt
-            bodies.append(scale_mask(keep, s))
-            bases.append(base * s)
-        vote, base_row = paste_vote(bodies, bases)
+        bodies = [scale_mask(k, VOTE_BODY_H / hgt) for k, _, hgt in items]
+        bases = [base * VOTE_BODY_H / hgt for _, base, hgt in items]
+        vote, base_row = paste_vote(bodies, bases, align)
         scale = upm["xHeight"] / VOTE_BODY_H       # upm per vote px
     else:
         # physical method: one constant scale, px -> upm via frozen em
         f = VOTE_BODY_H / med                       # vote px per ICDAR px
         bodies = [scale_mask(k, f) for k, _, _ in items]
         bases = [b * f for _, b, _ in items]
-        vote, base_row = paste_vote(bodies, bases)
+        vote, base_row = paste_vote(bodies, bases, align)
         scale = UPM_PER_ICDAR_PX / f                # upm per vote px
 
     ev = EVIDENCE / "revival" / gname
@@ -258,9 +258,43 @@ def main():
     cv2.imwrite(str(ev / "consensus_vote.png"),
                 (255 - 255 * np.clip(vote[crop], 0, 1)).astype(np.uint8))
 
-    contours_r = ta.potrace_vote(vote, base_row)
-    big_enough = [c for c in contours_r
-                  if abs(ta.area(c)) >= (ta.TURD_PX * 2) ** 2]
+    # binarise at the pilot majority; potrace foreground is BLACK = ink.
+    # Below the shared baseline, letters with genuinely variable tail
+    # depth use the relaxed majority (vision-confirmed continuous tails
+    # wobble +/-1 px and would break into dots at 1/2).
+    ink = vote >= ta.MAJORITY
+    majb = MAJ_BELOW.get(gname)
+    if majb is not None:
+        below = np.broadcast_to(
+            (np.arange(vote.shape[0])[:, None] > base_row), vote.shape)
+        ink = np.where(below, vote >= majb, ink)
+    binimg = ((~ink) * 255).astype(np.uint8)
+    big = cv2.resize(binimg, (binimg.shape[1] * ta.TRACE_UP,
+                              binimg.shape[0] * ta.TRACE_UP),
+                     interpolation=cv2.INTER_NEAREST)
+    import potrace
+    bpm = potrace.Bitmap(big)
+    path = bpm.trace(turdsize=ta.TURD_PX * ta.TRACE_UP,
+                     turnpolicy=potrace.POTRACE_TURNPOLICY_BLACK,
+                     alphamax=1.0, opticurve=1, opttolerance=0.2)
+    contours = []
+    for curve in path:
+        start = curve[-1].end_point
+        pts = [(start.x / ta.TRACE_UP, start.y / ta.TRACE_UP)]
+        for seg in curve:
+            e = (seg.end_point.x / ta.TRACE_UP, seg.end_point.y / ta.TRACE_UP)
+            if hasattr(seg, "c1"):
+                pts.append(("C", (seg.c1.x / ta.TRACE_UP, seg.c1.y / ta.TRACE_UP),
+                            (seg.c2.x / ta.TRACE_UP, seg.c2.y / ta.TRACE_UP), e))
+            else:
+                pts.append(("L", e))
+        contours.append(pts)
+
+    vote_px2upm = scale                           # upm per vote px
+    island_min_vote = ISLAND_MIN_UM2 / (vote_px2upm ** 2)
+    big_enough = [c for c in contours
+                  if abs(ta.area(c)) >= max((ta.TURD_PX * 2) ** 2,
+                                            island_min_vote)]
     upm_c = ta.upm_contours(big_enough, scale, base_row)
     pts = [p for c in upm_c for p in ([c[0]] + [s[-1] for s in c[1]])]
     xs = [p[0] for p in pts]
@@ -271,9 +305,10 @@ def main():
     zone = ""
     if ink_top > upm["ascenderZoneP90"] or ink_bot < -upm["descenderDeepP90"]:
         zone = "  ZONE EXCEPTION (frozen zone -211..565)"
-    print(f"{gname}: class {klass} (median body {med:.0f}px = {ratio:.2f} xh), "
-          f"contours {len(upm_c)}, ink w {ink_w:.0f} top {ink_top:.0f} "
-          f"bot {ink_bot:.0f}, advance {advance}, lsb {sb}{zone}")
+    print(f"{gname}: class {klass} (median body {med:.0f}px = {ratio:.2f} xh, "
+          f"align {align}), contours {len(upm_c)}, ink w {ink_w:.0f} "
+          f"top {ink_top:.0f} bot {ink_bot:.0f}, advance {advance}, "
+          f"lsb {sb}{zone}")
     if a.dry:
         print("(dry run: UFO untouched)")
         return

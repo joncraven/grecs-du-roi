@@ -196,19 +196,30 @@ def body_left_edge(mask):
     return int(cols[0]) if len(cols) else 0
 
 
+def body_right_edge(mask):
+    rs_ = mask.sum(axis=0)
+    peak = max(1, int(rs_.max()))
+    cols = np.where(rs_ >= 0.12 * peak)[0]
+    return int(cols[-1]) if len(cols) else mask.shape[1] - 1
+
+
+def anchor_edge(mask, align):
+    return body_right_edge(mask) if align == "right" else body_left_edge(mask)
+
+
 def fit_exemplar(crop, mask, target_xh_px, canvas_h, base_y, fixed_scale=None,
-                 baseline=body_baseline):
+                 baseline=body_baseline, align="left"):
     """Scale the crop so body(top..baseline) == frozen x-height (class A,
     P3a pilot rule) or by a per-LETTER constant physical scale (class B
     tall letters, fixed_scale = target_xh/42 px per ICDAR px so the letter
     keeps its true height against the frozen rules). Returns (tile,
-    align_col): align_col = the column in the tile of the body's left edge
-    (the anchor used by overlays)."""
+    align_col): align_col = the column in the tile of the body's anchor
+    edge (left by default; right for letters with a stable right edge)."""
     base_r = baseline(mask)
     top_r = body_top(mask)
     body_h = max(1, base_r - top_r)
     s = fixed_scale or target_xh_px / body_h
-    left = body_left_edge(mask)
+    left = anchor_edge(mask, align)
     big = cv2.resize(crop, (max(1, round(crop.shape[1]*s)),
                             max(1, round(crop.shape[0]*s))),
                      interpolation=cv2.INTER_AREA)
@@ -234,25 +245,28 @@ def draw_master_contour(img_bgr, polys, dx, dy, scale=None):
         cv2.polylines(img_bgr, [arr], True, OVERLAY_COLOR, 1)
 
 
-def master_anchor_col(polys, upm, base_y):
-    """Column where the master's robust left edge lands when drawn at
-    dx=0 (flattened polygon, first col with >=12 % of peak column count)."""
+def master_anchor_col(polys, upm, base_y, align="left"):
+    """Column where the master's robust left (or right, align='right') edge
+    lands when drawn at dx=0 (flattened polygon, first/last col with >=12 %
+    of peak column count)."""
     pts = np.array([p for poly in polys for p in poly])
     lo, hi = pts[:, 0].min(), pts[:, 0].max()
     bins = np.arange(lo, hi + 1)
     cols = np.histogram(pts[:, 0], bins=bins)[0]
     peak = max(1, cols.max())
-    k = np.argmax(cols >= 0.12 * peak)
+    hit = np.where(cols >= 0.12 * peak)[0]
+    k = hit[-1] if align == "right" else hit[0]
     return float(lo + k) * PX_PER_UPM
 
 
-def agreement_iou(gname, upm, norm_fn=None, master_scale=None, bodyfn=None):
+def agreement_iou(gname, upm, norm_fn=None, master_scale=None, bodyfn=None,
+                  align="left"):
     """Objective shape agreement: filled master vs each exemplar body, both
-    in the canonical frame (baseline row + robust left edge + frozen xHeight
-    scale), plus the exemplar-vs-exemplar ceiling for comparison.
+    in the canonical frame (baseline row + robust anchor edge + frozen
+    xHeight scale), plus the exemplar-vs-exemplar ceiling for comparison.
 
-    norm_fn(mask) -> (scaled_mask, base_row_v, left_col_v) lets callers use a
-    letter-appropriate normalisation (P3b: class-B tall letters keep the
+    norm_fn(mask) -> (scaled_mask, base_row_v, anchor_col_v) lets callers use
+    a letter-appropriate normalisation (P3b: class-B tall letters keep the
     physical scale instead of squashing to x-height), with master_scale =
     matching vote-px-per-upm. Defaults to the P3a behaviour: per-exemplar
     body normalised to the frozen x-height."""
@@ -271,7 +285,7 @@ def agreement_iou(gname, upm, norm_fn=None, master_scale=None, bodyfn=None):
         cv2.fillPoly(one, [arr], 1)
         acc += one
     master = (acc % 2 == 1)
-    ms = body_left_edge(master)
+    ms = anchor_edge(master, align)
 
     def place(mask, base_row, left_col):
         ys, xs = np.where(mask)
@@ -302,7 +316,8 @@ def agreement_iou(gname, upm, norm_fn=None, master_scale=None, bodyfn=None):
                          (max(1, round(keep.shape[1] * sc)),
                           max(1, round(keep.shape[0] * sc))),
                          interpolation=cv2.INTER_AREA) > 127
-        return big, int(round(base * sc)), int(round(body_left_edge(keep) * sc))
+        return big, int(round(base * sc)), \
+            int(round(anchor_edge(keep, align) * sc))
 
     def _traceable(p):
         if bodyfn is not None:      # P3b fuse-mode letters
@@ -346,13 +361,13 @@ def specimen_for(gname: str) -> Path:
 
     try:  # class-aware frame (P3b); fall back to P3a rules if unavailable
         import revival_trace as rt
-        (klass, disp_scale, norm_fn, master_scale, bfn,
+        (klass, disp_scale, norm_fn, master_scale, align,
          bodyfn) = rt.iou_frame(gname)
     except SystemExit:
         raise
     except Exception:
         klass, disp_scale, norm_fn, master_scale = "A", None, None, None
-        bfn, bodyfn = body_baseline, None
+        align, bodyfn = "left", None
 
     polys = glyph_polys(otf, gname)
     asc, desc = upm["winAscent"], upm["winDescent"]
@@ -361,16 +376,22 @@ def specimen_for(gname: str) -> Path:
     xh_y = base_y - target_xh_px
 
     master, _ = render_master(polys, upm)
+    try:
+        import revival_trace as rt
+        bfn = rt.baseline_fn(gname)[0]
+    except Exception:
+        bfn = body_baseline
     bodies = [exemplar_body(p, bodyfn=bodyfn) for p in ex_paths]
     fitted = [fit_exemplar(c, m, target_xh_px, row_h, base_y,
-                           fixed_scale=disp_scale, baseline=bfn)
+                           fixed_scale=disp_scale, baseline=bfn, align=align)
               for c, m in bodies]
     ex_tiles = [t for t, _ in fitted]
-    # overlay tile: master contour on exemplar 001, anchored by robust left
-    # edges (master drawn so ITS left edge = exemplar left edge column)
+    # overlay tile: master contour on exemplar 001, anchored by robust
+    # anchor edges (master drawn so ITS anchor edge = exemplar edge column)
     ov = cv2.cvtColor(ex_tiles[0], cv2.COLOR_GRAY2BGR)
     a_col = fitted[0][1]
-    draw_master_contour(ov, polys, dx=a_col - master_anchor_col(polys, upm, base_y),
+    draw_master_contour(ov, polys,
+                        dx=a_col - master_anchor_col(polys, upm, base_y, align),
                         dy=base_y)
 
     pad = 16
