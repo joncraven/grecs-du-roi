@@ -91,6 +91,32 @@ FOOT_BASELINE = {"eta", "tau"}   # flat-bottomed: bottom ink row = baseline
 # on the punches -> recorded zone exception (frozen zone -211).
 MAJ_BELOW = {"rho": 3 / 7}
 ISLAND_MIN_UM2 = 2000
+# kappa: punches are fully connected (vision sweep of all 9), but the thin
+# DIAGONAL arm wobbles +/-1-2 ICDAR px across punches, so the averaged vote
+# dips under 1/2 near the arm tip and the traced master came out with the
+# arm as a detached island (contours at y 191..286 vs body -7..223; the
+# gap runs diagonally - the boxes even overlap vertically). Fix: MORPH_CLOSE
+# the binarised ink with the SMALLEST square kernel (searched 3..161 vote
+# px, ~1..72 upm) that leaves the foreground ONE connected component -
+# objective, no magic constant. Flagged thin-diagonal letters only; if no
+# size connects, keep the unclosed ink and let the reviewer see the dots.
+CLOSE_VOTE = {"kappa", "lambda", "chi"}
+
+
+def close_to_single(ink):
+    """Smallest square MORPH_CLOSE kernel leaving ink one CC; None if the
+    ink is already single, 'fail' if nothing connects it."""
+    ink8 = ink.astype(np.uint8)
+    n0, _ = cv2.connectedComponents(ink8, 8)
+    if n0 <= 2:
+        return None
+    for L in range(3, 162, 2):
+        k = np.ones((L, L), np.uint8)
+        closed = cv2.morphologyEx(ink8, cv2.MORPH_CLOSE, k)
+        n, _ = cv2.connectedComponents(closed, 8)
+        if n <= 2:
+            return L
+    return "fail"
 
 
 def fuse_body(png_path):
@@ -268,6 +294,16 @@ def main():
         below = np.broadcast_to(
             (np.arange(vote.shape[0])[:, None] > base_row), vote.shape)
         ink = np.where(below, vote >= majb, ink)
+    if gname in CLOSE_VOTE:
+        L = close_to_single(ink)
+        if isinstance(L, int):
+            ink = cv2.morphologyEx(
+                ink.astype(np.uint8), cv2.MORPH_CLOSE,
+                np.ones((L, L), np.uint8)).astype(bool)
+            print(f"{gname}: vote ink closed with {L}px kernel -> single CC")
+        elif L == "fail":
+            print(f"{gname}: vote ink never becomes one CC "
+                  "(review the vote raster)", file=sys.stderr)
     binimg = ((~ink) * 255).astype(np.uint8)
     big = cv2.resize(binimg, (binimg.shape[1] * ta.TRACE_UP,
                               binimg.shape[0] * ta.TRACE_UP),
