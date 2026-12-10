@@ -136,12 +136,26 @@ def render_master(polys, upm):
     return canvas[:, xs[0]:xs[-1] + 1], base_y
 
 
-def exemplar_body(png_path):
+def exemplar_body(png_path, bodyfn=None):
     """(crop, body-mask): crop trimmed to the largest connected component of
-    the exemplar (the QC'd letter body), mask = that component."""
+    the exemplar (the QC'd letter body), mask = that component. With
+    bodyfn (P3b fuse-mode letters), the mask is bodyfn(png) and the crop is
+    trimmed to that mask instead."""
     im = cv2.imread(str(png_path), cv2.IMREAD_GRAYSCALE)
     if im is None:
         raise SystemExit(f"unreadable exemplar {png_path}")
+    if bodyfn is not None:
+        m = bodyfn(png_path)
+        m = cv2.morphologyEx(m.astype(np.uint8), cv2.MORPH_CLOSE,
+                             np.ones((3, 3), np.uint8)).astype(bool)
+        ys, xs = np.where(m)
+        x, y = int(xs.min()), int(ys.min())
+        w = int(xs.max()) - x + 1
+        h = int(ys.max()) - y + 1
+        m4 = 4
+        a, b = max(0, y-m4), min(im.shape[0], y+h+m4)
+        c, d = max(0, x-m4), min(im.shape[1], x+w+m4)
+        return im[a:b, c:d], m[a:b, c:d]
     n, lab, st, _ = cv2.connectedComponentsWithStats((im < 128).astype(np.uint8), 8)
     if n < 2:
         raise SystemExit(f"no ink in {png_path}")
@@ -232,7 +246,7 @@ def master_anchor_col(polys, upm, base_y):
     return float(lo + k) * PX_PER_UPM
 
 
-def agreement_iou(gname, upm, norm_fn=None, master_scale=None):
+def agreement_iou(gname, upm, norm_fn=None, master_scale=None, bodyfn=None):
     """Objective shape agreement: filled master vs each exemplar body, both
     in the canonical frame (baseline row + robust left edge + frozen xHeight
     scale), plus the exemplar-vs-exemplar ceiling for comparison.
@@ -291,6 +305,8 @@ def agreement_iou(gname, upm, norm_fn=None, master_scale=None):
         return big, int(round(base * sc)), int(round(body_left_edge(keep) * sc))
 
     def _traceable(p):
+        if bodyfn is not None:      # P3b fuse-mode letters
+            return bodyfn(p)
         try:  # prefer the tail-aware body extraction from the trace tool
             import revival_trace_alpha as ta
             return ta.traceable_body(p)
@@ -330,12 +346,13 @@ def specimen_for(gname: str) -> Path:
 
     try:  # class-aware frame (P3b); fall back to P3a rules if unavailable
         import revival_trace as rt
-        klass, disp_scale, norm_fn, master_scale, bfn = rt.iou_frame(gname)
+        (klass, disp_scale, norm_fn, master_scale, bfn,
+         bodyfn) = rt.iou_frame(gname)
     except SystemExit:
         raise
     except Exception:
         klass, disp_scale, norm_fn, master_scale = "A", None, None, None
-        bfn = body_baseline
+        bfn, bodyfn = body_baseline, None
 
     polys = glyph_polys(otf, gname)
     asc, desc = upm["winAscent"], upm["winDescent"]
@@ -344,7 +361,7 @@ def specimen_for(gname: str) -> Path:
     xh_y = base_y - target_xh_px
 
     master, _ = render_master(polys, upm)
-    bodies = [exemplar_body(p) for p in ex_paths]
+    bodies = [exemplar_body(p, bodyfn=bodyfn) for p in ex_paths]
     fitted = [fit_exemplar(c, m, target_xh_px, row_h, base_y,
                            fixed_scale=disp_scale, baseline=bfn)
               for c, m in bodies]
@@ -384,7 +401,8 @@ def specimen_for(gname: str) -> Path:
     cv2.imwrite(str(out), gray)
     try:
         m_ious, ceil = agreement_iou(gname, upm, norm_fn=norm_fn,
-                                     master_scale=master_scale)
+                                     master_scale=master_scale,
+                                     bodyfn=bodyfn)
         (out_dir / "iou.json").write_text(json.dumps(
             {"glyph": gname, "frame_class": klass,
              "master_vs_exemplar_iou": m_ious,

@@ -71,10 +71,65 @@ FOOT_BASELINE = {"tau"}   # letters whose body ends in a footed stem ON the
                           # baseline; the heel heuristic would lock onto the
                           # heavy crossbar instead of the foot
 
+# Letters whose punches break into many stroke fragments at threshold 128
+# (eta's thin h-shaped skeleton): the largest-CC body extraction keeps only
+# one stem. Fuse mode rebuilds the body from ALL ink CCs in the letter's
+# column band: a softer threshold + closing bridges hairline breaks, and CCs
+# entirely above the mark-floor (baseline - markBottom) are excluded so
+# detached breathings/accents never enter the vote.
+FRAGILE = {"eta"}        # demonstrated 2026-12-10: eta's h-skeleton breaks
+                          # into stems at thresh 128; add more only with CC
+                          # evidence (do NOT guess per-letter)
+FUSE_INK_T = 180          # same binarisation crop_engine uses
+MARK_FLOOR_UPM = 446      # METRICS markBottom: ink entirely above baseline +
+                          # this is a diacritic, never part of the body
+
+
+def body_fn(gname):
+    """(fn(png_path) -> bool mask, name). Largest-CC + tail (P3a pilot) by
+    default; column-band fuse for the FRAGILE letters."""
+    if gname in FRAGILE:
+        def fuse(png_path):
+            im = cv2.imread(str(png_path), cv2.IMREAD_GRAYSCALE)
+            if im is None:
+                raise SystemExit(f"unreadable exemplar {png_path}")
+            ink = (im < FUSE_INK_T).astype(np.uint8)
+            ink = cv2.morphologyEx(ink, cv2.MORPH_CLOSE,
+                                   np.ones((3, 3), np.uint8))
+            n, lab, st, _ = cv2.connectedComponentsWithStats(ink, 8)
+            if n < 2:
+                raise SystemExit(f"no ink in {png_path}")
+            areas = {i: st[i, 4] for i in range(1, n)}
+            bi = max(areas, key=areas.get)
+            ys = np.where(ink.any(axis=1))[0]
+            bottom = int(ys[-1])
+            # measured on eta 2026-12-10: accents sit entirely above the
+            # corpus x-height row; no letter body floats wholly above it
+            # (the frozen markBottom zone floor UNDER-reads real breathings,
+            # letting one leak into the first eta master).
+            mark_top = bottom - int(CORPUS_XH_PX) - 1
+            cx = st[bi, 0] + st[bi, 2] / 2
+            band = max(24, st[bi, 2] + 8)
+            keep = np.zeros(ink.shape, bool)
+            for i in range(1, n):
+                if areas[i] < 6:
+                    continue
+                x, y, w, h = st[i, :4]
+                if y + h <= mark_top:          # detached accent/breathing
+                    continue
+                if abs(x + w / 2 - cx) > band:  # fused neighbour/hyphen
+                    continue
+                keep |= (lab == i)
+            return keep
+        return fuse, "fuse"
+    return None, "largestCC"
+
 
 def baseline_fn(gname):
-    """(fn(mask) -> baseline row, name). Default = heel heuristic."""
-    if gname in FOOT_BASELINE:
+    """(fn(mask) -> baseline row, name). Default = heel heuristic;
+    foot mode for stem-footed letters; fuse-mode letters are flat-bottomed
+    (their ink bottom IS the baseline - the fragments reach it directly)."""
+    if gname in FOOT_BASELINE or gname in FRAGILE:
         def foot(mask):
             ys = np.where(mask.any(axis=1))[0]
             return int(ys[-1])
@@ -104,8 +159,9 @@ def iou_frame(gname, vote_h=640):
     import revival_specimen as rs_
     klass, med = classify(gname)
     bfn, _ = baseline_fn(gname)
+    bodyfn, _ = body_fn(gname)
     if klass == "A":
-        return "A", None, None, None, bfn
+        return "A", None, None, None, bfn, bodyfn
     disp = rs_.PX_PER_UPM * (1000.0 / 147.0)
 
     def norm_fn(mask):
@@ -116,15 +172,17 @@ def iou_frame(gname, vote_h=640):
             int(round(rs_.body_left_edge(mask) * f))
 
     f = vote_h / med
-    return "B", disp, norm_fn, f / UPM_PER_ICDAR_PX, bfn
+    return "B", disp, norm_fn, f / UPM_PER_ICDAR_PX, bfn, bodyfn
 
 
 def exemplar_stats(gname):
     """(list of (mask, base_row, body_h), median body height in ICDAR px)."""
     bfn, _ = baseline_fn(gname)
+    tfn, _ = body_fn(gname)
+    tfn = tfn or ta.traceable_body
     items = []
     for p in sorted((ROOT / "revival/exemplars" / gname).glob("*.png")):
-        keep = ta.traceable_body(p)
+        keep = tfn(p)
         base = bfn(keep)
         top = rs.body_top(keep)
         items.append((keep, base, max(1, base - top)))

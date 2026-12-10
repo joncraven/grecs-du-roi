@@ -1,5 +1,6 @@
 {
   "glyph": "alpha",
+  "frame_class": "A",
   "master_vs_exemplar_iou": [
     0.614,
     0.709,
