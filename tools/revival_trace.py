@@ -76,9 +76,16 @@ UNICODE = {
 }
 
 # policies (see module docstring)
-FUSE = {"eta"}            # thresh-180 + closing + xh-row mark floor
+# FUSE: punch skeletons that BREAK into stems/arch fragments at thresh 128
+# (eta's h, mu's three-stem-and-arches): largest-CC keeps one fragment.
+# thresh 180 + closing bridges the hairline breaks; the x-height-row mark
+# floor excludes detached breathings (GT words prove every eta/rho crop
+# carries one; measured always fully above base-42 px).
+FUSE = {"eta", "mu"}
 FUSE_INK_T = 180
-FOOT_BASELINE = {"eta", "tau"}   # flat-bottomed: bottom ink row = baseline
+# (mu stays on the heel baseline: its clean punches carry a first-stem tail
+# below the baseline; the pilot heel rule stops at the strong stem row.)
+FOOT_BASELINE = {"eta", "tau"}   # flat-bottomed: ink bottom = baseline
 # rho: the PILOT extraction is right (bowl is one solid CC; tail fragments
 # merge with the pilot's tail rule), but the 1/2 majority breaks the tail
 # into dots (tail wobble +/-1 px across punches drops the vote to 0.4-0.6)
