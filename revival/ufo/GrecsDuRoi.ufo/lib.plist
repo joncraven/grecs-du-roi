@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>com.grecsduroi.ascenderMinuscule</key>
+    <integer>432</integer>
+    <key>com.grecsduroi.ascenderZoneP90</key>
+    <integer>565</integer>
+    <key>com.grecsduroi.descenderDeepP90</key>
+    <integer>211</integer>
+    <key>com.grecsduroi.descenderTypical</key>
+    <integer>85</integer>
+    <key>com.grecsduroi.markBottom</key>
+    <integer>446</integer>
+    <key>com.grecsduroi.markTopP90</key>
+    <integer>687</integer>
+    <key>com.grecsduroi.sidebearingMedian</key>
+    <integer>41</integer>
+  </dict>
+</plist>

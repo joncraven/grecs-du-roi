@@ -1,0 +1,35 @@
+{
+  "task": "t_52781ca4 P3a",
+  "unitsPerEm": 1000,
+  "scale": "ICDAR line-crop px; 1 em = 1 body = 1 line pitch",
+  "corpus": {
+    "pages_used": 37,
+    "xheight_px": 42.0,
+    "line_pitch_px_body": 147.0,
+    "xh_over_body": 0.2857
+  },
+  "ratios_to_xheight": {
+    "ascender_p50": 1.5122,
+    "ascender_zone_p90": 1.9762,
+    "descender_typical_p50": 0.2973,
+    "descender_deep_p90": 0.7381,
+    "mark_bottom_p50": 1.561,
+    "mark_top_p90": 2.4048,
+    "intra_word_gap_p50": 0.2857
+  },
+  "frozen_upm_1000": {
+    "xHeight": 286,
+    "ascenderMinuscule": 432,
+    "ascenderZoneP90": 565,
+    "descenderTypical": 85,
+    "descenderDeepP90": 211,
+    "markBottom": 446,
+    "markTopP90": 687,
+    "sidebearingMedian": 41,
+    "winAscent": 900,
+    "winDescent": -250,
+    "hheaAscender": 900,
+    "hheaDescender": -250,
+    "lineGap": 0
+  }
+}
