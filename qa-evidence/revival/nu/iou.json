@@ -1,0 +1,15 @@
+{
+  "glyph": "nu",
+  "frame_class": "A",
+  "master_vs_exemplar_iou": [
+    0.631,
+    0.767,
+    0.77,
+    0.545,
+    0.505,
+    0.708,
+    0.305
+  ],
+  "exemplar_vs_exemplar_median": 0.537,
+  "verdict": "PASS"
+}
