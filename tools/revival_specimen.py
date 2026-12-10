@@ -182,14 +182,17 @@ def body_left_edge(mask):
     return int(cols[0]) if len(cols) else 0
 
 
-def fit_exemplar(crop, mask, target_xh_px, canvas_h, base_y):
-    """Scale the crop so body(top..baseline) == frozen x-height; paste
-    sharing the baseline. Returns (tile, align_col): align_col = the column
-    in the tile of the body's left edge (the anchor used by overlays)."""
+def fit_exemplar(crop, mask, target_xh_px, canvas_h, base_y, fixed_scale=None):
+    """Scale the crop so body(top..baseline) == frozen x-height (class A,
+    P3a pilot rule) or by a per-LETTER constant physical scale (class B
+    tall letters, fixed_scale = target_xh/42 px per ICDAR px so the letter
+    keeps its true height against the frozen rules). Returns (tile,
+    align_col): align_col = the column in the tile of the body's left edge
+    (the anchor used by overlays)."""
     base_r = body_baseline(mask)
     top_r = body_top(mask)
     body_h = max(1, base_r - top_r)
-    s = target_xh_px / body_h
+    s = fixed_scale or target_xh_px / body_h
     left = body_left_edge(mask)
     big = cv2.resize(crop, (max(1, round(crop.shape[1]*s)),
                             max(1, round(crop.shape[0]*s))),
@@ -228,16 +231,22 @@ def master_anchor_col(polys, upm, base_y):
     return float(lo + k) * PX_PER_UPM
 
 
-def agreement_iou(gname, upm):
+def agreement_iou(gname, upm, norm_fn=None, master_scale=None):
     """Objective shape agreement: filled master vs each exemplar body, both
     in the canonical frame (baseline row + robust left edge + frozen xHeight
-    scale), plus the exemplar-vs-exemplar ceiling for comparison."""
+    scale), plus the exemplar-vs-exemplar ceiling for comparison.
+
+    norm_fn(mask) -> (scaled_mask, base_row_v, left_col_v) lets callers use a
+    letter-appropriate normalisation (P3b: class-B tall letters keep the
+    physical scale instead of squashing to x-height), with master_scale =
+    matching vote-px-per-upm. Defaults to the P3a behaviour: per-exemplar
+    body normalised to the frozen x-height."""
     import itertools
     from fontTools.pens.recordingPen import RecordingPen
     otf = build_tmp_font()
     polys = glyph_polys(otf, gname)
     VOTE = 640
-    s = VOTE / upm["xHeight"]
+    s = master_scale or VOTE / upm["xHeight"]
     h = int(2.2 * VOTE)
     w = int(2 * 1000 * s)
     acc = np.zeros((h, w), np.int32)
@@ -269,6 +278,8 @@ def agreement_iou(gname, upm):
 
     def body_scaled(p):
         keep = _traceable(p)
+        if norm_fn is not None:
+            return norm_fn(keep)
         base = body_baseline(keep)
         top = body_top(keep)
         sc = VOTE / max(1, base - top)
@@ -316,6 +327,14 @@ def specimen_for(gname: str) -> Path:
     if len(ex_paths) < 5:
         raise SystemExit(f"{gname}: only {len(ex_paths)} exemplars (need >=5)")
 
+    try:  # class-aware frame (P3b); fall back to P3a rules if unavailable
+        import revival_trace as rt
+        klass, disp_scale, norm_fn, master_scale = rt.iou_frame(gname)
+    except SystemExit:
+        raise
+    except Exception:
+        klass, disp_scale, norm_fn, master_scale = "A", None, None, None
+
     polys = glyph_polys(otf, gname)
     asc, desc = upm["winAscent"], upm["winDescent"]
     row_h = int((asc - desc) * PX_PER_UPM) + 40
@@ -324,7 +343,8 @@ def specimen_for(gname: str) -> Path:
 
     master, _ = render_master(polys, upm)
     bodies = [exemplar_body(p) for p in ex_paths]
-    fitted = [fit_exemplar(c, m, target_xh_px, row_h, base_y)
+    fitted = [fit_exemplar(c, m, target_xh_px, row_h, base_y,
+                           fixed_scale=disp_scale)
               for c, m in bodies]
     ex_tiles = [t for t, _ in fitted]
     # overlay tile: master contour on exemplar 001, anchored by robust left
@@ -361,13 +381,15 @@ def specimen_for(gname: str) -> Path:
     out = out_dir / "specimen.png"
     cv2.imwrite(str(out), gray)
     try:
-        m_ious, ceil = agreement_iou(gname, upm)
+        m_ious, ceil = agreement_iou(gname, upm, norm_fn=norm_fn,
+                                     master_scale=master_scale)
         (out_dir / "iou.json").write_text(json.dumps(
-            {"glyph": gname, "master_vs_exemplar_iou": m_ious,
+            {"glyph": gname, "frame_class": klass,
+             "master_vs_exemplar_iou": m_ious,
              "exemplar_vs_exemplar_median": round(ceil, 3),
              "verdict": "PASS" if min(m_ious) >= 0.5 or sorted(m_ious)[-5] >= ceil * 0.9
              else "REVIEW"}, indent=2) + "\n")
-        print(f"{gname}: master-vs-exemplar IoU {m_ious} "
+        print(f"{gname} [{klass}]: master-vs-exemplar IoU {m_ious} "
               f"(exemplar-vs-exemplar median {ceil:.3f})")
     except SystemExit:
         raise

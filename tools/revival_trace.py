@@ -67,6 +67,42 @@ UNICODE = {
 }
 
 
+def classify(gname):
+    """('A'|'B', median body height in ICDAR px). Class B = the exemplar
+    median body exceeds the corpus x-height -> tall-zone letter, physical
+    scale, no per-crop normalisation."""
+    _, med = exemplar_stats(gname)
+    return ("B" if med / CORPUS_XH_PX > 1.05 else "A"), med
+
+
+def iou_frame(gname, vote_h=640):
+    """Class-aware evidence frame for tools/revival_specimen.py.
+
+    Returns (klass, display_fixed_scale, norm_fn, master_scale):
+      display_fixed_scale: px per ICDAR px for exemplar tiles (class B),
+        so tiles share the master's display scale PX_PER_UPM exactly
+        (1 ICDAR px = 1000/147 upm = 0.2*1000/147 display px); None ->
+        per-crop x-height normalisation (class A, P3a rule).
+      norm_fn / master_scale: the same contract for agreement_iou, with
+        vote px at vote_h; None -> P3a default behaviour.
+    """
+    import revival_specimen as rs_
+    klass, med = classify(gname)
+    if klass == "A":
+        return "A", None, None, None
+    disp = rs_.PX_PER_UPM * (1000.0 / 147.0)
+
+    def norm_fn(mask):
+        base = rs_.body_baseline(mask)
+        f = vote_h / med
+        big = scale_mask(mask, f)
+        return big, int(round(base * f)), \
+            int(round(rs_.body_left_edge(mask) * f))
+
+    f = vote_h / med
+    return "B", disp, norm_fn, f / UPM_PER_ICDAR_PX
+
+
 def exemplar_stats(gname):
     """(list of (mask, base_row, body_h), median body height in ICDAR px)."""
     items = []
