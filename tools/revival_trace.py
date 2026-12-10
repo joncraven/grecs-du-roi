@@ -67,6 +67,21 @@ UNICODE = {
 }
 
 
+FOOT_BASELINE = {"tau"}   # letters whose body ends in a footed stem ON the
+                          # baseline; the heel heuristic would lock onto the
+                          # heavy crossbar instead of the foot
+
+
+def baseline_fn(gname):
+    """(fn(mask) -> baseline row, name). Default = heel heuristic."""
+    if gname in FOOT_BASELINE:
+        def foot(mask):
+            ys = np.where(mask.any(axis=1))[0]
+            return int(ys[-1])
+        return foot, "foot"
+    return rs.body_baseline, "heel"
+
+
 def classify(gname):
     """('A'|'B', median body height in ICDAR px). Class B = the exemplar
     median body exceeds the corpus x-height -> tall-zone letter, physical
@@ -88,27 +103,29 @@ def iou_frame(gname, vote_h=640):
     """
     import revival_specimen as rs_
     klass, med = classify(gname)
+    bfn, _ = baseline_fn(gname)
     if klass == "A":
-        return "A", None, None, None
+        return "A", None, None, None, bfn
     disp = rs_.PX_PER_UPM * (1000.0 / 147.0)
 
     def norm_fn(mask):
-        base = rs_.body_baseline(mask)
+        base = bfn(mask)
         f = vote_h / med
         big = scale_mask(mask, f)
         return big, int(round(base * f)), \
             int(round(rs_.body_left_edge(mask) * f))
 
     f = vote_h / med
-    return "B", disp, norm_fn, f / UPM_PER_ICDAR_PX
+    return "B", disp, norm_fn, f / UPM_PER_ICDAR_PX, bfn
 
 
 def exemplar_stats(gname):
     """(list of (mask, base_row, body_h), median body height in ICDAR px)."""
+    bfn, _ = baseline_fn(gname)
     items = []
     for p in sorted((ROOT / "revival/exemplars" / gname).glob("*.png")):
         keep = ta.traceable_body(p)
-        base = rs.body_baseline(keep)
+        base = bfn(keep)
         top = rs.body_top(keep)
         items.append((keep, base, max(1, base - top)))
     if len(items) < 5:

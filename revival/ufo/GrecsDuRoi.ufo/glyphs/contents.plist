@@ -14,5 +14,7 @@
     <string>nu.glif</string>
     <key>omicron</key>
     <string>omicron.glif</string>
+    <key>tau</key>
+    <string>tau.glif</string>
   </dict>
 </plist>

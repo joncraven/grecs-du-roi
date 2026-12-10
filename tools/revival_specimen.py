@@ -182,14 +182,15 @@ def body_left_edge(mask):
     return int(cols[0]) if len(cols) else 0
 
 
-def fit_exemplar(crop, mask, target_xh_px, canvas_h, base_y, fixed_scale=None):
+def fit_exemplar(crop, mask, target_xh_px, canvas_h, base_y, fixed_scale=None,
+                 baseline=body_baseline):
     """Scale the crop so body(top..baseline) == frozen x-height (class A,
     P3a pilot rule) or by a per-LETTER constant physical scale (class B
     tall letters, fixed_scale = target_xh/42 px per ICDAR px so the letter
     keeps its true height against the frozen rules). Returns (tile,
     align_col): align_col = the column in the tile of the body's left edge
     (the anchor used by overlays)."""
-    base_r = body_baseline(mask)
+    base_r = baseline(mask)
     top_r = body_top(mask)
     body_h = max(1, base_r - top_r)
     s = fixed_scale or target_xh_px / body_h
@@ -329,11 +330,12 @@ def specimen_for(gname: str) -> Path:
 
     try:  # class-aware frame (P3b); fall back to P3a rules if unavailable
         import revival_trace as rt
-        klass, disp_scale, norm_fn, master_scale = rt.iou_frame(gname)
+        klass, disp_scale, norm_fn, master_scale, bfn = rt.iou_frame(gname)
     except SystemExit:
         raise
     except Exception:
         klass, disp_scale, norm_fn, master_scale = "A", None, None, None
+        bfn = body_baseline
 
     polys = glyph_polys(otf, gname)
     asc, desc = upm["winAscent"], upm["winDescent"]
@@ -344,7 +346,7 @@ def specimen_for(gname: str) -> Path:
     master, _ = render_master(polys, upm)
     bodies = [exemplar_body(p) for p in ex_paths]
     fitted = [fit_exemplar(c, m, target_xh_px, row_h, base_y,
-                           fixed_scale=disp_scale)
+                           fixed_scale=disp_scale, baseline=bfn)
               for c, m in bodies]
     ex_tiles = [t for t, _ in fitted]
     # overlay tile: master contour on exemplar 001, anchored by robust left

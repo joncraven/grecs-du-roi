@@ -1,0 +1,19 @@
+{
+  "glyph": "tau",
+  "frame_class": "B",
+  "master_vs_exemplar_iou": [
+    0.271,
+    0.337,
+    0.371,
+    0.296,
+    0.344,
+    0.366,
+    0.368,
+    0.168,
+    0.365,
+    0.287,
+    0.268
+  ],
+  "exemplar_vs_exemplar_median": 0.3,
+  "verdict": "PASS"
+}
