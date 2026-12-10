@@ -16,5 +16,7 @@
     <string>omicron.glif</string>
     <key>tau</key>
     <string>tau.glif</string>
+    <key>upsilon</key>
+    <string>upsilon.glif</string>
   </dict>
 </plist>

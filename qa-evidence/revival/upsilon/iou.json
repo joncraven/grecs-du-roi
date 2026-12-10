@@ -1,0 +1,16 @@
+{
+  "glyph": "upsilon",
+  "frame_class": "A",
+  "master_vs_exemplar_iou": [
+    0.461,
+    0.735,
+    0.696,
+    0.647,
+    0.573,
+    0.592,
+    0.387,
+    0.554
+  ],
+  "exemplar_vs_exemplar_median": 0.457,
+  "verdict": "PASS"
+}
