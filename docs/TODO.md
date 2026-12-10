@@ -2,6 +2,7 @@
 
 Source of truth for the *method*: `docs/implementation-plan.md` (2026-12-04, t_9b49d908).
 Charter (gates): `docs/rebuild-charter.md`.
+**Live card sequence since Phase 2 closed:** `docs/continuation-plan-2026-12-09.md` (t_abc05fea, 2026-12-09) — Phase 3 masters cards P3a–P6b.
 Do not treat this file as permission to costume Gazis or to deploy.
 
 ## Settled
@@ -30,11 +31,12 @@ Do not treat this file as permission to costume Gazis or to deploy.
 
 ## Phase 3 — frozen masters
 
-- [ ] Empty UFO `revival/ufo/GrecsDuRoi.ufo` (new family)
-- [ ] One letter per commit on a feature branch
+- [x] Empty UFO `revival/ufo/GrecsDuRoi.ufo` (new family) — t_52781ca4; metrics frozen in `revival/ufo/METRICS.md`
+- [x] Pilot master `alpha` drawn from 8 exemplars (vote-trace) — t_52781ca4; `qa-evidence/revival/alpha/` IoU vs exemplars 0.61–0.76 vs 0.50 exemplar-vs-exemplar ceiling
+- [ ] One letter per commit on a feature branch (P3b: frequency order, harness `tools/revival_specimen.py`)
 - [ ] Crop vs 1550 scan after each frequent letter; revert on regression
 - [ ] Tag `masters-v0`
-- [ ] Flagship HTML blob still `170db827`
+- [x] Flagship HTML blob still `170db827` — `tools/revival_acceptance.py` gate green
 
 ## Phase 4 — marks / polytonic
 

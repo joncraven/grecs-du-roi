@@ -1,0 +1,15 @@
+{
+  "glyph": "alpha",
+  "master_vs_exemplar_iou": [
+    0.614,
+    0.709,
+    0.627,
+    0.753,
+    0.646,
+    0.684,
+    0.247,
+    0.757
+  ],
+  "exemplar_vs_exemplar_median": 0.502,
+  "verdict": "PASS"
+}
