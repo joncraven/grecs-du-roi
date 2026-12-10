@@ -6,5 +6,7 @@
     <string>_notdef.glif</string>
     <key>alpha</key>
     <string>alpha.glif</string>
+    <key>omicron</key>
+    <string>omicron.glif</string>
   </dict>
 </plist>
