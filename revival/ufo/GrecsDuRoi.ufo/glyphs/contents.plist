@@ -10,6 +10,8 @@
     <string>epsilon.glif</string>
     <key>eta</key>
     <string>eta.glif</string>
+    <key>gamma</key>
+    <string>gamma.glif</string>
     <key>iota</key>
     <string>iota.glif</string>
     <key>kappa</key>
@@ -34,6 +36,8 @@
     <string>sigma.final.glif</string>
     <key>tau</key>
     <string>tau.glif</string>
+    <key>theta</key>
+    <string>theta.glif</string>
     <key>upsilon</key>
     <string>upsilon.glif</string>
   </dict>

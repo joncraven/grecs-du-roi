@@ -107,7 +107,7 @@ ISLAND_MIN_UM2 = 2000
 # px, ~1..72 upm) that leaves the foreground ONE connected component -
 # objective, no magic constant. Flagged thin-diagonal letters only; if no
 # size connects, keep the unclosed ink and let the reviewer see the dots.
-CLOSE_VOTE = {"kappa", "lambda", "chi"}
+CLOSE_VOTE = {"kappa", "lambda", "chi", "pi", "theta", "gamma"}
 
 
 def close_to_single(ink):

@@ -1,0 +1,14 @@
+{
+  "glyph": "pi",
+  "frame_class": "A",
+  "master_vs_exemplar_iou": [
+    0.26,
+    0.594,
+    0.444,
+    0.519,
+    0.485,
+    0.188
+  ],
+  "exemplar_vs_exemplar_median": 0.218,
+  "verdict": "PASS"
+}
