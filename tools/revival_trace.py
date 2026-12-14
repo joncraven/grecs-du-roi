@@ -81,7 +81,12 @@ UNICODE = {
 # thresh 180 + closing bridges the hairline breaks; the x-height-row mark
 # floor excludes detached breathings (GT words prove every eta/rho crop
 # carries one; measured always fully above base-42 px).
-FUSE = {"eta", "mu"}
+# gamma: the shoulder->tail hairline is faint ink (profiles: 2-4px rows
+# across all 5 punches); at thresh 128 the letter breaks into 2-4 CCs and
+# the largest-CC body is a fragment -> bimodal baseline anchors (body h
+# 34 vs 58-62 px). thresh 180 + 3px close bridges the hairline: every
+# punch fuses to ONE CC spanning rows 0..~65 (measured, see card).
+FUSE = {"eta", "mu", "gamma"}
 FUSE_INK_T = 180
 # (mu stays on the heel baseline: its clean punches carry a first-stem tail
 # below the baseline; the pilot heel rule stops at the strong stem row.)
