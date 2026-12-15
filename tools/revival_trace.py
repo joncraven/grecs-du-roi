@@ -142,7 +142,7 @@ def unicode_for(gname, override=None):
 # beta: same failure at 128 on 001 (7 CCs - bowl arcs and stem fragment)
 # -> bimodal anchors, master-vs-exemplar IoU 0.027..0.404. thresh 180 +
 # 3px close fuses one CC (a1203..2207) on ALL 6 punches (measured).
-FUSE = {"eta", "mu", "gamma", "beta", "xi"}
+FUSE = {"eta", "mu", "gamma", "beta", "xi", "phi"}
 FUSE_INK_T = 180
 
 
@@ -193,6 +193,10 @@ FOOT_BASELINE = {"eta", "tau", "theta"}   # flat-bottomed: ink bottom = baseline
 # 223..587 upm2). Resulting tail depth -262 is vision-confirmed authentic
 # on the punches -> recorded zone exception (frozen zone -211).
 MAJ_BELOW = {"rho": 3 / 7}
+# zeta: 12 punches are a thin S; 1/2 majority splits the mid-stroke
+# (vote raster is one curve, measured) into two contours. 0.30 is the
+# first threshold that leaves a single stroke on the consensus vote.
+MAJ_INK = {"zeta": 0.30}
 # theta: the interior dot/bar is on EVERY vision-QC'd punch (all 12 crops
 # carry an enclosed counter) but wobbles +/-1 ICDAR px, so its per-pixel
 # vote tops out at 0.42 < the 1/2 majority and the master came out an
@@ -222,7 +226,7 @@ ISLAND_MIN_UM2_DEFAULT = 2000
 # px, ~1..72 upm) that leaves the foreground ONE connected component -
 # objective, no magic constant. Flagged thin-diagonal letters only; if no
 # size connects, keep the unclosed ink and let the reviewer see the dots.
-CLOSE_VOTE = {"kappa", "lambda", "chi", "pi", "theta", "gamma"}
+CLOSE_VOTE = {"kappa", "lambda", "chi", "pi", "theta", "gamma", "zeta"}
 
 
 def fill_counter_hole(ink, vote, majh):
@@ -478,7 +482,8 @@ def main():
     # Below the shared baseline, letters with genuinely variable tail
     # depth use the relaxed majority (vision-confirmed continuous tails
     # wobble +/-1 px and would break into dots at 1/2).
-    ink = vote >= ta.MAJORITY
+    maj = MAJ_INK.get(gname, ta.MAJORITY)
+    ink = vote >= maj
     majb = MAJ_BELOW.get(gname)
     if majb is not None:
         below = np.broadcast_to(
