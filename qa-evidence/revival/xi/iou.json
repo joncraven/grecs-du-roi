@@ -1,0 +1,13 @@
+{
+  "glyph": "xi",
+  "frame_class": "B",
+  "master_vs_exemplar_iou": [
+    0.743,
+    0.737,
+    0.264,
+    0.711,
+    0.723
+  ],
+  "exemplar_vs_exemplar_median": 0.605,
+  "verdict": "REVIEW"
+}

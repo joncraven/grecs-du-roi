@@ -44,5 +44,7 @@
     <string>theta.glif</string>
     <key>upsilon</key>
     <string>upsilon.glif</string>
+    <key>xi</key>
+    <string>xi.glif</string>
   </dict>
 </plist>

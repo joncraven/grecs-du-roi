@@ -89,7 +89,7 @@ UNICODE = {
 # beta: same failure at 128 on 001 (7 CCs - bowl arcs and stem fragment)
 # -> bimodal anchors, master-vs-exemplar IoU 0.027..0.404. thresh 180 +
 # 3px close fuses one CC (a1203..2207) on ALL 6 punches (measured).
-FUSE = {"eta", "mu", "gamma", "beta"}
+FUSE = {"eta", "mu", "gamma", "beta", "xi"}
 FUSE_INK_T = 180
 
 
