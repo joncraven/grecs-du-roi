@@ -331,7 +331,11 @@ def agreement_iou(gname, upm, norm_fn=None, master_scale=None, bodyfn=None,
             n, lab, st, _ = cv2.connectedComponentsWithStats(ink, 8)
             return (lab == 1 + int(np.argmax([st[j, 4] for j in range(1, n)])))
 
-    ex = sorted(EXEMPLARS.glob(f"{gname}/*.png"))
+    try:
+        import revival_trace as rt
+        ex = rt.exemplar_pngs(gname)
+    except Exception:
+        ex = sorted(EXEMPLARS.glob(f"{gname}/*.png"))
     tiles = [place(b, br, lc) for b, br, lc in map(body_scaled, ex)]
     WID = max(t.shape[1] for t in tiles)
     tiles = [np.hstack([t, np.zeros((t.shape[0], WID - t.shape[1]), bool)])
@@ -355,7 +359,11 @@ def specimen_for(gname: str) -> Path:
     upm = load_metrics()
     target_xh_px = upm["xHeight"] * PX_PER_UPM
     otf = build_tmp_font()
-    ex_paths = sorted(EXEMPLARS.glob(f"{gname}/*.png"))
+    try:
+        import revival_trace as rt
+        ex_paths = rt.exemplar_pngs(gname)
+    except Exception:
+        ex_paths = sorted(EXEMPLARS.glob(f"{gname}/*.png"))
     if len(ex_paths) < 5:
         raise SystemExit(f"{gname}: only {len(ex_paths)} exemplars (need >=5)")
 
@@ -411,13 +419,15 @@ def specimen_for(gname: str) -> Path:
     for t in ex_tiles:
         canvas[y1:y1+t.shape[0], xoff:xoff+t.shape[1]] = cv2.cvtColor(t, cv2.COLOR_GRAY2BGR)
         xoff += t.shape[1] + pad
-    cv2.imwrite(str(EVIDENCE / "revival" / gname / "overlay.png"),
+    import revival_trace as rt
+    ekey = rt.evidence_key(gname)
+    out_dir = EVIDENCE / "revival" / ekey
+    out_dir.mkdir(parents=True, exist_ok=True)
+    cv2.imwrite(str(out_dir / "overlay.png"),
                 _strip_with_rules(canvas.copy(), y0, y1, base_y, xh_y, color=True))
 
     gray = cv2.cvtColor(_strip_with_rules(canvas, y0, y1, base_y, xh_y, color=False),
                         cv2.COLOR_BGR2GRAY)
-    out_dir = EVIDENCE / "revival" / gname
-    out_dir.mkdir(parents=True, exist_ok=True)
     out = out_dir / "specimen.png"
     cv2.imwrite(str(out), gray)
     try:

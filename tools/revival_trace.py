@@ -73,7 +73,60 @@ UNICODE = {
     "rho": 0x03C1, "sigma": 0x03C3, "sigma.final": 0x03C2,
     "tau": 0x03C4, "upsilon": 0x03C5, "phi": 0x03C6, "chi": 0x03C7,
     "psi": 0x03C8, "omega": 0x03C9,
+    "Alpha": 0x0391, "Beta": 0x0392, "Gamma": 0x0393, "Delta": 0x0394,
+    "Epsilon": 0x0395, "Zeta": 0x0396, "Eta": 0x0397, "Theta": 0x0398,
+    "Iota": 0x0399, "Kappa": 0x039A, "Lambda": 0x039B, "Mu": 0x039C,
+    "Nu": 0x039D, "Xi": 0x039E, "Omicron": 0x039F, "Pi": 0x03A0,
+    "Rho": 0x03A1, "Sigma": 0x03A3, "Tau": 0x03A4, "Upsilon": 0x03A5,
+    "Phi": 0x03A6, "Chi": 0x03A7, "Psi": 0x03A8, "Omega": 0x03A9,
 }
+
+_INV_SLOTS = None
+
+
+def inventory_slot(gname):
+    """John 1 slot dict, or None. Capitals live in cap-<Name>/ on this
+    case-insensitive volume; titling in <Name>.titling/. Never glob
+    revival/exemplars/<gname> for a capital — it aliases the minuscule."""
+    global _INV_SLOTS
+    if _INV_SLOTS is None:
+        import json
+        inv = json.loads((ROOT / "revival/inventory/john1.json").read_text())
+        _INV_SLOTS = {s["gname"]: s for s in inv["slots"]}
+    return _INV_SLOTS.get(gname)
+
+
+def exemplar_pngs(gname):
+    slot = inventory_slot(gname)
+    if slot and slot.get("exemplars"):
+        paths = [ROOT / p for p in slot["exemplars"]]
+        return [p for p in paths if p.is_file()]
+    return sorted((ROOT / "revival/exemplars" / gname).glob("*.png"))
+
+
+def evidence_key(gname):
+    """qa-evidence/revival/<key>/ — use the exemplar folder name so
+    capitals (Alpha) do not collide with minuscules (alpha) on APFS."""
+    slot = inventory_slot(gname)
+    if slot and slot.get("exemplars"):
+        return Path(slot["exemplars"][0]).parent.name
+    return gname
+
+
+def unicode_for(gname, override=None):
+    """cmap codepoint, or None for .titling (same letter as the capital;
+    encoding both would collide). Inventory unicode is the display letter."""
+    if override is not None:
+        return override
+    if ".titling" in gname:
+        return None
+    if gname in UNICODE:
+        return UNICODE[gname]
+    slot = inventory_slot(gname)
+    if slot and slot.get("unicode"):
+        return ord(slot["unicode"][0])
+    return None
+
 
 # policies (see module docstring)
 # FUSE: punch skeletons that BREAK into stems/arch fragments at thresh 128
@@ -315,7 +368,7 @@ def exemplar_stats(gname):
     bfn = baseline_fn(gname)
     tfn = body_fn(gname)[0] or ta.traceable_body
     items = []
-    for p in sorted((ROOT / "revival/exemplars" / gname).glob("*.png")):
+    for p in exemplar_pngs(gname):
         keep = tfn(p)
         base = bfn(keep)
         top = rs.body_top(keep)
@@ -390,8 +443,8 @@ def main():
     ap.add_argument("--dry", action="store_true")
     a = ap.parse_args()
     gname = a.gname
-    uni = a.unicode if a.unicode is not None else UNICODE.get(gname)
-    if uni is None:
+    uni = unicode_for(gname, a.unicode)
+    if uni is None and ".titling" not in gname:
         raise SystemExit(f"no unicode mapping for {gname}; pass --unicode")
 
     upm = rs.load_metrics()
@@ -414,7 +467,7 @@ def main():
         vote, base_row = paste_vote(bodies, bases, align)
         scale = UPM_PER_ICDAR_PX / f                # upm per vote px
 
-    ev = EVIDENCE / "revival" / gname
+    ev = EVIDENCE / "revival" / evidence_key(gname)
     ev.mkdir(parents=True, exist_ok=True)
     span = int(ratio * VOTE_BODY_H * 0.85) + 30
     crop = slice(max(0, base_row - span), base_row + span)
@@ -492,7 +545,10 @@ def main():
     font = ufoLib2.Font.open(str(UFO_PATH))
     g = font.newGlyph(gname) if gname not in font else font[gname]
     g.clear()
-    g.unicode = uni
+    if uni is not None:
+        g.unicode = uni
+    else:
+        g.unicodes = []
     g.width = advance
     pen = g.getPen()
     ox = sb - min(xs)
