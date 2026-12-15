@@ -1,0 +1,17 @@
+{
+  "glyph": "delta",
+  "frame_class": "B",
+  "master_vs_exemplar_iou": [
+    0.678,
+    0.675,
+    0.661,
+    0.624,
+    0.505,
+    0.55,
+    0.449,
+    0.577,
+    0.724
+  ],
+  "exemplar_vs_exemplar_median": 0.607,
+  "verdict": "PASS"
+}
