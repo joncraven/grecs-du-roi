@@ -8,6 +8,8 @@
     <string>alpha.glif</string>
     <key>beta</key>
     <string>beta.glif</string>
+    <key>chi</key>
+    <string>chi.glif</string>
     <key>delta</key>
     <string>delta.glif</string>
     <key>epsilon</key>
@@ -30,6 +32,8 @@
     <string>omega.glif</string>
     <key>omicron</key>
     <string>omicron.glif</string>
+    <key>phi</key>
+    <string>phi.glif</string>
     <key>pi</key>
     <string>pi.glif</string>
     <key>rho</key>
