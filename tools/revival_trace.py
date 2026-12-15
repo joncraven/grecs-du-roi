@@ -86,7 +86,10 @@ UNICODE = {
 # the largest-CC body is a fragment -> bimodal baseline anchors (body h
 # 34 vs 58-62 px). thresh 180 + 3px close bridges the hairline: every
 # punch fuses to ONE CC spanning rows 0..~65 (measured, see card).
-FUSE = {"eta", "mu", "gamma"}
+# beta: same failure at 128 on 001 (7 CCs - bowl arcs and stem fragment)
+# -> bimodal anchors, master-vs-exemplar IoU 0.027..0.404. thresh 180 +
+# 3px close fuses one CC (a1203..2207) on ALL 6 punches (measured).
+FUSE = {"eta", "mu", "gamma", "beta"}
 FUSE_INK_T = 180
 
 
@@ -151,7 +154,11 @@ MAJ_BELOW = {"rho": 3 / 7}
 # +/-1px punch wobble in the vote (MORPH_CLOSE cannot bridge 161+px
 # without filling the counter) -> dropped as a floating sliver; the loss
 # is a terminal detail, the floating island would be a defect.
-MAJ_HOLE = {"theta": 0.35}
+MAJ_HOLE = {"theta": 0.35, "beta": 0.35}
+# beta: with the two bowls' counters the vote MERGED them into one hole
+# (a1997 @upm y50..425) - the bowl junction stroke is thin ink wobbling
+# +/-1px, same failure class as theta's bar; MAJ_HOLE re-adds it and
+# re-splits the counters (checked: hole census 2 after fill).
 ISLAND_MIN_UM2_DEFAULT = 2000
 # kappa: punches are fully connected (vision sweep of all 9), but the thin
 # DIAGONAL arm wobbles +/-1-2 ICDAR px across punches, so the averaged vote
