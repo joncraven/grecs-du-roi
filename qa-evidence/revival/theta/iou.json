@@ -1,0 +1,20 @@
+{
+  "glyph": "theta",
+  "frame_class": "A",
+  "master_vs_exemplar_iou": [
+    0.486,
+    0.542,
+    0.523,
+    0.536,
+    0.531,
+    0.566,
+    0.625,
+    0.481,
+    0.451,
+    0.612,
+    0.456,
+    0.625
+  ],
+  "exemplar_vs_exemplar_median": 0.471,
+  "verdict": "PASS"
+}

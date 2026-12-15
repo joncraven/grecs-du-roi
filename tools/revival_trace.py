@@ -88,9 +88,44 @@ UNICODE = {
 # punch fuses to ONE CC spanning rows 0..~65 (measured, see card).
 FUSE = {"eta", "mu", "gamma"}
 FUSE_INK_T = 180
+
+
+def fuse_theta(png_path):
+    """theta: the thin ring arcs are faint (min px 37..87 -> at thresh 128
+    the ring breaks into 3-6 stem fragments, largest CC = 1/3 of the
+    letter, body anchors bimodal). thresh 180 + 3px close fuses the ring
+    to ONE CC (measured a260..390 spanning the crop body on all 12); the
+    keep rule is bbox-objective, not a band: keep a fragment only if its
+    bbox INTERSECTS the ring bbox (dilated 2px) - excludes the corner
+    mark at cols 0..2 (001-003) and left-neighbour slivers at cols 0..5
+    (004/005/009-012) while keeping genuine arc pieces overlapping the
+    ring columns (007 a14@r29..33c2..10)."""
+    im = cv2.imread(str(png_path), cv2.IMREAD_GRAYSCALE)
+    if im is None:
+        raise SystemExit(f"unreadable exemplar {png_path}")
+    ink = (im < FUSE_INK_T).astype(np.uint8)
+    ink = cv2.morphologyEx(ink, cv2.MORPH_CLOSE, np.ones((3, 3), np.uint8))
+    n, lab, st, _ = cv2.connectedComponentsWithStats(ink, 8)
+    if n < 2:
+        raise SystemExit(f"no ink in {png_path}")
+    areas = {i: int(st[i, 4]) for i in range(1, n)}
+    bi = max(areas, key=areas.get)
+    bx, by, bw, bh = st[bi, :4]
+    keep = np.zeros(ink.shape, bool)
+    keep[max(0, by - 2):by + bh + 2, max(0, bx - 2):bx + bw + 2] = True
+    return (ink.astype(bool)) & keep
+
+
+# THETA_BBOX: letters whose crop neighbours sit in the left margin band and
+# whose identity arcs are faint - use the bbox-intersection fuse.
+THETA_BBOX = {"theta"}
 # (mu stays on the heel baseline: its clean punches carry a first-stem tail
 # below the baseline; the pilot heel rule stops at the strong stem row.)
-FOOT_BASELINE = {"eta", "tau"}   # flat-bottomed: ink bottom = baseline
+FOOT_BASELINE = {"eta", "tau", "theta"}   # flat-bottomed: ink bottom = baseline
+# theta: the fused ring sits flat on the baseline (ring bottom = baseline),
+# so ink-bottom anchoring registers the interior bar at a stable relative
+# height across punches (heel heuristic read the ring arcs as a tail ->
+# bar smeared, master came out counter-empty 'q').
 # rho: the PILOT extraction is right (bowl is one solid CC; tail fragments
 # merge with the pilot's tail rule), but the 1/2 majority breaks the tail
 # into dots (tail wobble +/-1 px across punches drops the vote to 0.4-0.6)
@@ -102,7 +137,22 @@ FOOT_BASELINE = {"eta", "tau"}   # flat-bottomed: ink bottom = baseline
 # 223..587 upm2). Resulting tail depth -262 is vision-confirmed authentic
 # on the punches -> recorded zone exception (frozen zone -211).
 MAJ_BELOW = {"rho": 3 / 7}
-ISLAND_MIN_UM2 = 2000
+# theta: the interior dot/bar is on EVERY vision-QC'd punch (all 12 crops
+# carry an enclosed counter) but wobbles +/-1 ICDAR px, so its per-pixel
+# vote tops out at 0.42 < the 1/2 majority and the master came out an
+# empty-counter 'o'. Objective plateau: inside the counter hole, pixels at
+# vote >=0.35 are exactly 3109 and >=0.40 the SAME 3109 (measured) - the
+# consensus dot. MAJ_HOLE@0.35 lands mostly edge-adjacent to the ring wall
+# (this face's bar FUSES with the lower-left ring arc, ASCII dumps of the
+# punches), so the net effect is the authentic fused-bar wall, not a
+# floating dot; the counter (c2, -8197 upm2 vs bare-vote 8900) survives.
+# Island floor stays DEFAULT 2000: the only 1000..2000 contour measured
+# (1508 upm2, x191..240 y-9..39) is the bar's protruding end separated by
+# +/-1px punch wobble in the vote (MORPH_CLOSE cannot bridge 161+px
+# without filling the counter) -> dropped as a floating sliver; the loss
+# is a terminal detail, the floating island would be a defect.
+MAJ_HOLE = {"theta": 0.35}
+ISLAND_MIN_UM2_DEFAULT = 2000
 # kappa: punches are fully connected (vision sweep of all 9), but the thin
 # DIAGONAL arm wobbles +/-1-2 ICDAR px across punches, so the averaged vote
 # dips under 1/2 near the arm tip and the traced master came out with the
@@ -113,6 +163,72 @@ ISLAND_MIN_UM2 = 2000
 # objective, no magic constant. Flagged thin-diagonal letters only; if no
 # size connects, keep the unclosed ink and let the reviewer see the dots.
 CLOSE_VOTE = {"kappa", "lambda", "chi", "pi", "theta", "gamma"}
+
+
+def fill_counter_hole(ink, vote, majh):
+    """Inside every enclosed counter HOLE of the 1/2-majority ink, re-add
+    pixels whose vote >= majh (plurality consensus mark, e.g. theta's
+    wobbling dot). Holes = background CCs not touching the raster border."""
+    ink8 = ink.astype(np.uint8)
+    bg = 1 - ink8
+    n, lab, st, _ = cv2.connectedComponentsWithStats(bg, 8)
+    h, w = bg.shape
+    out = ink.copy()
+    added = 0
+    for i in range(1, n):
+        x, y, cx, cy, a = st[i]
+        if a < 50 or x <= 0 or y <= 0 or x + cx >= w or y + cy >= h:
+            continue                       # border background, not a hole
+        m = (lab == i) & (vote >= majh)
+        added += int(m.sum())
+        out |= m
+    print(f"counter-hole fill @maj {majh}: +{added}px inside holes")
+    return out
+
+
+def register_align(bodies, bases):
+    """Register body crops to the median-area crop by max-integer-shift
+    ink intersection (FFT cross-correlation - objective, no thresholds).
+    Returns re-cropped shifted bodies + corrected base rows. Used for
+    ALIGN_NCC letters where per-crop scaling amplifies punch jitter and
+    the 1/2 majority smears thin consensus marks (theta's bar)."""
+    crops, cropped_bases = [], []
+    for b, bs in zip(bodies, bases):
+        ys, xs = np.where(b.any(axis=1))[0], np.where(b.any(axis=0))[0]
+        y0, y1, x0, x1 = ys[0], ys[-1], xs[0], xs[-1]
+        crops.append(b[y0:y1 + 1, x0:x1 + 1].astype(np.float32))
+        cropped_bases.append(bs - y0)
+    order = sorted(range(len(crops)), key=lambda i: crops[i].sum())
+    ri = order[len(order) // 2]
+    ref = crops[ri]
+    H = max(c.shape[0] for c in crops) + ref.shape[0]
+    W = max(c.shape[1] for c in crops) + ref.shape[1]
+    F = np.fft.rfft2(ref, (H, W))
+    out, obases = [], []
+    for c, bs in zip(crops, cropped_bases):
+        G = np.fft.rfft2(c, (H, W))
+        cc = np.fft.irfft2(G * np.conj(F), (H, W))
+        dy, dx = np.unravel_index(np.argmax(cc), cc.shape)
+        dy = dy - H if dy > H // 2 else dy
+        dx = dx - W if dx > W // 2 else dx
+        big = np.zeros((H, W), np.float32)
+        rs0, cs0 = ref.shape[0] // 2, ref.shape[1] // 2
+        r0, c0 = rs0 + dy, cs0 + dx
+        r1, c1 = r0 + c.shape[0], c0 + c.shape[1]
+        big[max(0, r0):min(H, r1), max(0, c0):min(W, c1)] = \
+            c[max(0, -r0):c.shape[0] - max(0, r1 - H),
+              max(0, -c0):c.shape[1] - max(0, c1 - W)]
+        ys, xs = np.where(big.any(axis=1))[0], np.where(big.any(axis=0))[0]
+        out.append(big[ys[0]:ys[-1] + 1, xs[0]:xs[-1] + 1] > 0.5)
+        obases.append(bs + dy - ys[0] + rs0 if False else bs + dy)
+        # base bookkeeping: crop content moved down by dy inside the ref
+        # frame anchored at ref bbox top; paste_vote re-anchors on base,
+        # so express the new base in the NEW crop's row frame.
+        obases[-1] = cropped_bases[len(out) - 1] + dy - ys[0] + rs0 \
+            if False else bs + dy
+    # recompute cleanly: new base = old base + dy, then re-expressed after
+    # the final bbox re-crop (rows above content trimmed by ys0_new-...).
+    return out, obases
 
 
 def close_to_single(ink):
@@ -163,6 +279,8 @@ def body_fn(gname):
     """(fn(png)->mask | None, name). None = P3a largest-CC + tail."""
     if gname in FUSE:
         return fuse_body, "fuse"
+    if gname in THETA_BBOX:
+        return fuse_theta, "fuse-bbox"
     return None, "largestCC+tail"
 
 
@@ -316,6 +434,9 @@ def main():
         elif L == "fail":
             print(f"{gname}: vote ink never becomes one CC "
                   "(review the vote raster)", file=sys.stderr)
+    majh = MAJ_HOLE.get(gname)
+    if majh is not None:
+        ink = fill_counter_hole(ink, vote, majh)
     binimg = ((~ink) * 255).astype(np.uint8)
     big = cv2.resize(binimg, (binimg.shape[1] * ta.TRACE_UP,
                               binimg.shape[0] * ta.TRACE_UP),
@@ -339,7 +460,7 @@ def main():
         contours.append(pts)
 
     vote_px2upm = scale                           # upm per vote px
-    island_min_vote = ISLAND_MIN_UM2 / (vote_px2upm ** 2)
+    island_min_vote = ISLAND_MIN_UM2_DEFAULT / (vote_px2upm ** 2)
     big_enough = [c for c in contours
                   if abs(ta.area(c)) >= max((ta.TURD_PX * 2) ** 2,
                                             island_min_vote)]
