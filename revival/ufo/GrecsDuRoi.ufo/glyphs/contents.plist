@@ -6,6 +6,8 @@
     <string>_notdef.glif</string>
     <key>Alpha</key>
     <string>A_lpha.glif</string>
+    <key>Alpha.titling</key>
+    <string>A_lpha.titling.glif</string>
     <key>Beta</key>
     <string>B_eta.glif</string>
     <key>Chi</key>
