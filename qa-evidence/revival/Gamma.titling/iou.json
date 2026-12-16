@@ -1,0 +1,16 @@
+{
+  "glyph": "Gamma.titling",
+  "frame_class": "A",
+  "master_vs_exemplar_iou": [
+    0.586,
+    0.801,
+    0.649,
+    0.522,
+    0.682,
+    0.62,
+    0.605,
+    0.551
+  ],
+  "exemplar_vs_exemplar_median": 0.539,
+  "verdict": "PASS"
+}
