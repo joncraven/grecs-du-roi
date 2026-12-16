@@ -1,0 +1,16 @@
+{
+  "glyph": "Omicron",
+  "frame_class": "B",
+  "master_vs_exemplar_iou": [
+    0.709,
+    0.698,
+    0.779,
+    0.705,
+    0.757,
+    0.777,
+    0.802,
+    0.727
+  ],
+  "exemplar_vs_exemplar_median": 0.691,
+  "verdict": "PASS"
+}
