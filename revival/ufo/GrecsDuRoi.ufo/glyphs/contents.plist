@@ -28,6 +28,8 @@
     <string>O_micron.titling.glif</string>
     <key>Phi</key>
     <string>P_hi.glif</string>
+    <key>Tau</key>
+    <string>T_au.glif</string>
     <key>alpha</key>
     <string>alpha.glif</string>
     <key>beta</key>
