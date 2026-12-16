@@ -142,7 +142,14 @@ def unicode_for(gname, override=None):
 # beta: same failure at 128 on 001 (7 CCs - bowl arcs and stem fragment)
 # -> bimodal anchors, master-vs-exemplar IoU 0.027..0.404. thresh 180 +
 # 3px close fuses one CC (a1203..2207) on ALL 6 punches (measured).
-FUSE = {"eta", "mu", "gamma", "beta", "xi", "chi"}
+FUSE = {
+    "eta", "mu", "gamma", "beta", "xi", "chi",
+    # P3c capitals: largest-CC at 128 keeps the interior bar (Theta) or
+    # splits the ring (Omicron/Omega/Phi). thresh 180 + 3px close is the
+    # same fuse measured on minuscule theta/beta.
+    "Theta", "Omicron", "Omega", "Phi", "Alpha", "Beta",
+    "Omicron.titling", "Omega.titling", "Alpha.titling", "Phi.titling",
+}
 FUSE_INK_T = 180
 
 
@@ -177,7 +184,7 @@ def fuse_theta(png_path):
 THETA_BBOX = {"theta"}
 # (mu stays on the heel baseline: its clean punches carry a first-stem tail
 # below the baseline; the pilot heel rule stops at the strong stem row.)
-FOOT_BASELINE = {"eta", "tau", "theta"}   # flat-bottomed: ink bottom = baseline
+FOOT_BASELINE = {"eta", "tau", "theta", "Theta", "Tau", "Eta"}   # flat-bottomed: ink bottom = baseline
 # theta: the fused ring sits flat on the baseline (ring bottom = baseline),
 # so ink-bottom anchoring registers the interior bar at a stable relative
 # height across punches (heel heuristic read the ring arcs as a tail ->
@@ -211,7 +218,7 @@ MAJ_INK = {"zeta": 0.30}
 # +/-1px punch wobble in the vote (MORPH_CLOSE cannot bridge 161+px
 # without filling the counter) -> dropped as a floating sliver; the loss
 # is a terminal detail, the floating island would be a defect.
-MAJ_HOLE = {"theta": 0.35, "beta": 0.35}
+MAJ_HOLE = {"theta": 0.35, "beta": 0.35, "Theta": 0.35, "Omicron": 0.35, "Beta": 0.35}
 # beta: with the two bowls' counters the vote MERGED them into one hole
 # (a1997 @upm y50..425) - the bowl junction stroke is thin ink wobbling
 # +/-1px, same failure class as theta's bar; MAJ_HOLE re-adds it and
@@ -226,7 +233,11 @@ ISLAND_MIN_UM2_DEFAULT = 2000
 # px, ~1..72 upm) that leaves the foreground ONE connected component -
 # objective, no magic constant. Flagged thin-diagonal letters only; if no
 # size connects, keep the unclosed ink and let the reviewer see the dots.
-CLOSE_VOTE = {"kappa", "lambda", "chi", "pi", "theta", "gamma", "zeta"}
+CLOSE_VOTE = {
+    "kappa", "lambda", "chi", "pi", "theta", "gamma", "zeta",
+    "Kappa", "Lambda", "Chi", "Upsilon", "Alpha",
+    "Lambda.titling", "Upsilon.titling", "Upsilon",
+}
 
 
 def fill_counter_hole(ink, vote, majh):
