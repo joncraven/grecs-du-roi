@@ -16,6 +16,8 @@
     <string>G_amma.titling.glif</string>
     <key>Iota</key>
     <string>I_ota.glif</string>
+    <key>Iota.titling</key>
+    <string>I_ota.titling.glif</string>
     <key>Omega</key>
     <string>O_mega.glif</string>
     <key>Omicron</key>

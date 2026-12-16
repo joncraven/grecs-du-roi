@@ -1,0 +1,14 @@
+{
+  "glyph": "Iota.titling",
+  "frame_class": "A",
+  "master_vs_exemplar_iou": [
+    0.701,
+    0.63,
+    0.578,
+    0.66,
+    0.701,
+    0.63
+  ],
+  "exemplar_vs_exemplar_median": 0.623,
+  "verdict": "PASS"
+}
