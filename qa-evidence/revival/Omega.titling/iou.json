@@ -1,0 +1,13 @@
+{
+  "glyph": "Omega.titling",
+  "frame_class": "A",
+  "master_vs_exemplar_iou": [
+    0.723,
+    0.609,
+    0.684,
+    0.597,
+    0.736
+  ],
+  "exemplar_vs_exemplar_median": 0.609,
+  "verdict": "PASS"
+}

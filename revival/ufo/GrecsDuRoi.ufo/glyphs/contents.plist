@@ -20,6 +20,8 @@
     <string>I_ota.titling.glif</string>
     <key>Omega</key>
     <string>O_mega.glif</string>
+    <key>Omega.titling</key>
+    <string>O_mega.titling.glif</string>
     <key>Omicron</key>
     <string>O_micron.glif</string>
     <key>Omicron.titling</key>
