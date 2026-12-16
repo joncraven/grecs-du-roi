@@ -1,0 +1,15 @@
+{
+  "glyph": "Nu.titling",
+  "frame_class": "A",
+  "master_vs_exemplar_iou": [
+    0.423,
+    0.492,
+    0.568,
+    0.479,
+    0.687,
+    0.423,
+    0.519
+  ],
+  "exemplar_vs_exemplar_median": 0.39,
+  "verdict": "PASS"
+}
