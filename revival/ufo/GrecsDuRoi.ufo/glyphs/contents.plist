@@ -38,6 +38,8 @@
     <string>P_hi.glif</string>
     <key>Tau</key>
     <string>T_au.glif</string>
+    <key>Upsilon.titling</key>
+    <string>U_psilon.titling.glif</string>
     <key>alpha</key>
     <string>alpha.glif</string>
     <key>beta</key>

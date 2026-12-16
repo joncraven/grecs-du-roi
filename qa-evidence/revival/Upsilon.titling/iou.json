@@ -1,0 +1,14 @@
+{
+  "glyph": "Upsilon.titling",
+  "frame_class": "A",
+  "master_vs_exemplar_iou": [
+    0.65,
+    0.689,
+    0.703,
+    0.466,
+    0.624,
+    0.611
+  ],
+  "exemplar_vs_exemplar_median": 0.475,
+  "verdict": "PASS"
+}
