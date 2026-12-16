@@ -22,6 +22,8 @@
     <string>O_mega.glif</string>
     <key>Omicron</key>
     <string>O_micron.glif</string>
+    <key>Omicron.titling</key>
+    <string>O_micron.titling.glif</string>
     <key>Phi</key>
     <string>P_hi.glif</string>
     <key>alpha</key>
