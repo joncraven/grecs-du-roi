@@ -14,18 +14,28 @@
     <string>C_hi.glif</string>
     <key>Delta</key>
     <string>D_elta.glif</string>
+    <key>Epsilon</key>
+    <string>E_psilon.glif</string>
     <key>Epsilon.titling</key>
     <string>E_psilon.titling.glif</string>
+    <key>Eta</key>
+    <string>E_ta.glif</string>
     <key>Eta.titling</key>
     <string>E_ta.titling.glif</string>
+    <key>Gamma</key>
+    <string>G_amma.glif</string>
     <key>Gamma.titling</key>
     <string>G_amma.titling.glif</string>
     <key>Iota</key>
     <string>I_ota.glif</string>
     <key>Iota.titling</key>
     <string>I_ota.titling.glif</string>
+    <key>Kappa</key>
+    <string>K_appa.glif</string>
     <key>Kappa.titling</key>
     <string>K_appa.titling.glif</string>
+    <key>Nu</key>
+    <string>N_u.glif</string>
     <key>Nu.titling</key>
     <string>N_u.titling.glif</string>
     <key>Omega</key>
@@ -40,6 +50,8 @@
     <string>P_hi.glif</string>
     <key>Tau</key>
     <string>T_au.glif</string>
+    <key>Upsilon</key>
+    <string>U_psilon.glif</string>
     <key>Upsilon.titling</key>
     <string>U_psilon.titling.glif</string>
     <key>alpha</key>

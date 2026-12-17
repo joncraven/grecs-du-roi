@@ -1,0 +1,14 @@
+{
+  "glyph": "Gamma",
+  "frame_class": "B",
+  "master_vs_exemplar_iou": [
+    0.637,
+    0.618,
+    0.619,
+    0.412,
+    0.654,
+    0.653
+  ],
+  "exemplar_vs_exemplar_median": 0.508,
+  "verdict": "PASS"
+}
