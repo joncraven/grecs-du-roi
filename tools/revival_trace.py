@@ -149,6 +149,14 @@ FUSE = {
     # same fuse measured on minuscule theta/beta.
     "Theta", "Omicron", "Omega", "Phi", "Alpha", "Beta",
     "Omicron.titling", "Omega.titling", "Alpha.titling", "Phi.titling",
+    # P3c KO (t_46cd680d): re-gated Kappa/Mu/Upsilon traced as bare stems
+    # (ink w 143, IoU 0.11-0.14 vs the clean K/M/Y punches the seed gate
+    # selected) — at thresh 128 the faint diagonal arms leave the largest
+    # CC (specimen tiles 4-8 stem-only). thresh 180 + 3px close is the
+    # same fuse measured on minuscule kappa/mu/upsilon.
+    "Kappa", "Mu", "Upsilon", "Lambda", "Nu", "Eta", "Pi",
+    # Tau.titling: the title-bar right tip is faint ink; the vote lost it
+    "Tau.titling", "Lambda.titling",
 }
 FUSE_INK_T = 180
 
@@ -203,7 +211,12 @@ MAJ_BELOW = {"rho": 3 / 7}
 # zeta: 12 punches are a thin S; 1/2 majority splits the mid-stroke
 # (vote raster is one curve, measured) into two contours. 0.30 is the
 # first threshold that leaves a single stroke on the consensus vote.
-MAJ_INK = {"zeta": 0.30}
+MAJ_INK = {"zeta": 0.30,
+           # Epsilon (t_46cd680d): after the IoU-outlier cull the 3 thin arms
+           # of the E wobble under the 1/2 majority (master ink w halved
+           # 340->171); 0.35 restores the full-width arms (same class as
+           # zeta's thin S).
+           "Epsilon": 0.35}
 # theta: the interior dot/bar is on EVERY vision-QC'd punch (all 12 crops
 # carry an enclosed counter) but wobbles +/-1 ICDAR px, so its per-pixel
 # vote tops out at 0.42 < the 1/2 majority and the master came out an
