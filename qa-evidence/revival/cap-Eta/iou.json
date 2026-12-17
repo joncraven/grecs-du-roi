@@ -1,0 +1,14 @@
+{
+  "glyph": "Eta",
+  "frame_class": "B",
+  "master_vs_exemplar_iou": [
+    0.736,
+    0.735,
+    0.807,
+    0.804,
+    0.733,
+    0.804
+  ],
+  "exemplar_vs_exemplar_median": 0.828,
+  "verdict": "PASS"
+}
