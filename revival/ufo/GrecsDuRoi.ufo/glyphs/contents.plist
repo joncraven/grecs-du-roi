@@ -72,8 +72,12 @@
     <string>beta.glif</string>
     <key>chi</key>
     <string>chi.glif</string>
+    <key>dasia</key>
+    <string>dasia.glif</string>
     <key>delta</key>
     <string>delta.glif</string>
+    <key>dialytika</key>
+    <string>dialytika.glif</string>
     <key>epsilon</key>
     <string>epsilon.glif</string>
     <key>eta</key>
@@ -82,10 +86,14 @@
     <string>gamma.glif</string>
     <key>iota</key>
     <string>iota.glif</string>
+    <key>iota.sub</key>
+    <string>iota.sub.glif</string>
     <key>kappa</key>
     <string>kappa.glif</string>
     <key>lambda</key>
     <string>lambda.glif</string>
+    <key>macron.overline</key>
+    <string>macron.overline.glif</string>
     <key>mu</key>
     <string>mu.glif</string>
     <key>nu</key>
@@ -94,10 +102,16 @@
     <string>omega.glif</string>
     <key>omicron</key>
     <string>omicron.glif</string>
+    <key>oxia</key>
+    <string>oxia.glif</string>
+    <key>perispomeni</key>
+    <string>perispomeni.glif</string>
     <key>phi</key>
     <string>phi.glif</string>
     <key>pi</key>
     <string>pi.glif</string>
+    <key>psili</key>
+    <string>psili.glif</string>
     <key>rho</key>
     <string>rho.glif</string>
     <key>sigma</key>
@@ -110,6 +124,8 @@
     <string>theta.glif</string>
     <key>upsilon</key>
     <string>upsilon.glif</string>
+    <key>varia</key>
+    <string>varia.glif</string>
     <key>xi</key>
     <string>xi.glif</string>
     <key>zeta</key>

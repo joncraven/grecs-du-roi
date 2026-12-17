@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="macron.overline" format="2">
+  <unicode hex="0304"/>
+  <anchor x="80" y="448" name="foot"/>
+  <outline>
+    <contour>
+      <point x="10" y="448" type="line"/>
+      <point x="150" y="448" type="line"/>
+      <point x="150" y="470" type="line"/>
+      <point x="10" y="470" type="line"/>
+    </contour>
+  </outline>
+</glyph>

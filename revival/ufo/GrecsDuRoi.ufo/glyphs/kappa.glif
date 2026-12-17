@@ -2,6 +2,9 @@
 <glyph name="kappa" format="2">
   <advance width="310"/>
   <unicode hex="03BA"/>
+  <anchor x="155.2" y="304" name="top"/>
+  <anchor x="155.2" y="-20" name="bottom"/>
+  <anchor x="166.6" y="-80" name="iota_sub"/>
   <outline>
     <contour>
       <point x="41.0" y="7.15" type="line"/>

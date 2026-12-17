@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="varia" format="2">
+  <unicode hex="0300"/>
+  <anchor x="98" y="380" name="foot"/>
+  <outline>
+    <contour>
+      <point x="48" y="512" type="line"/>
+      <point x="68" y="520" type="line"/>
+      <point x="146" y="388" type="line"/>
+      <point x="122" y="380" type="line"/>
+    </contour>
+  </outline>
+</glyph>

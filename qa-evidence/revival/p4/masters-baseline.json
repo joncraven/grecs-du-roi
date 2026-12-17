@@ -1,0 +1,674 @@
+{
+ ".notdef": {
+  "bbox": [
+   80,
+   0,
+   520,
+   286
+  ],
+  "contours": 1,
+  "digest": "a63d9f4f8a3aa0f2",
+  "points": 4,
+  "width": 600
+ },
+ "Alpha": {
+  "bbox": [
+   41.0,
+   -26.945,
+   523.249,
+   442.177
+  ],
+  "contours": 2,
+  "digest": "a39e63a25c35d763",
+  "points": 116,
+  "width": 564
+ },
+ "Alpha.titling": {
+  "bbox": [
+   41.0,
+   -8.491,
+   366.325,
+   286.0
+  ],
+  "contours": 1,
+  "digest": "9c1d6e6f0ed6dc84",
+  "points": 148,
+  "width": 407
+ },
+ "Beta": {
+  "bbox": [
+   41.0,
+   -6.505,
+   408.177,
+   476.318
+  ],
+  "contours": 3,
+  "digest": "f973131094d6ac4b",
+  "points": 82,
+  "width": 449
+ },
+ "Chi": {
+  "bbox": [
+   41.0,
+   -6.484,
+   496.814,
+   414.966
+  ],
+  "contours": 1,
+  "digest": "826bd3106f0a1eec",
+  "points": 92,
+  "width": 538
+ },
+ "Delta": {
+  "bbox": [
+   41.0,
+   -6.59,
+   489.788,
+   421.769
+  ],
+  "contours": 2,
+  "digest": "83a2e1b6853d8165",
+  "points": 152,
+  "width": 531
+ },
+ "Epsilon": {
+  "bbox": [
+   41.0,
+   -7.132,
+   381.402,
+   414.966
+  ],
+  "contours": 1,
+  "digest": "3f9f989099e552cd",
+  "points": 76,
+  "width": 422
+ },
+ "Epsilon.titling": {
+  "bbox": [
+   41.0,
+   -8.938,
+   262.65,
+   286.0
+  ],
+  "contours": 1,
+  "digest": "93ffc455d271c9e2",
+  "points": 120,
+  "width": 304
+ },
+ "Eta": {
+  "bbox": [
+   41.0,
+   -6.962,
+   577.783,
+   448.363
+  ],
+  "contours": 1,
+  "digest": "0ffb26ad8e57fa2a",
+  "points": 92,
+  "width": 619
+ },
+ "Eta.titling": {
+  "bbox": [
+   41.0,
+   -9.384,
+   373.028,
+   286.0
+  ],
+  "contours": 1,
+  "digest": "7ba46ff044780476",
+  "points": 120,
+  "width": 414
+ },
+ "Gamma": {
+  "bbox": [
+   41.0,
+   -7.015,
+   353.883,
+   448.98
+  ],
+  "contours": 1,
+  "digest": "dc685480bd64e798",
+  "points": 88,
+  "width": 395
+ },
+ "Gamma.titling": {
+  "bbox": [
+   41.0,
+   -9.384,
+   145.122,
+   286.0
+  ],
+  "contours": 1,
+  "digest": "e5e430f3264c573b",
+  "points": 44,
+  "width": 186
+ },
+ "Iota": {
+  "bbox": [
+   41.0,
+   -7.132,
+   183.645,
+   414.966
+  ],
+  "contours": 1,
+  "digest": "103dc57783501711",
+  "points": 24,
+  "width": 225
+ },
+ "Iota.titling": {
+  "bbox": [
+   41.0,
+   -9.384,
+   144.675,
+   286.0
+  ],
+  "contours": 1,
+  "digest": "7f90928ed3750979",
+  "points": 50,
+  "width": 186
+ },
+ "Kappa": {
+  "bbox": [
+   41.0,
+   -6.962,
+   523.478,
+   448.363
+  ],
+  "contours": 1,
+  "digest": "54184d69839c6bbb",
+  "points": 160,
+  "width": 564
+ },
+ "Kappa.titling": {
+  "bbox": [
+   41.0,
+   -8.491,
+   335.044,
+   286.0
+  ],
+  "contours": 1,
+  "digest": "afa6081cb3296891",
+  "points": 138,
+  "width": 376
+ },
+ "Lambda": {
+  "bbox": [
+   41.0,
+   -7.015,
+   504.01,
+   448.98
+  ],
+  "contours": 1,
+  "digest": "99e880c74dc440ee",
+  "points": 138,
+  "width": 545
+ },
+ "Lambda.titling": {
+  "bbox": [
+   41.0,
+   -8.491,
+   356.494,
+   286.0
+  ],
+  "contours": 1,
+  "digest": "7b30efb1caed6f2a",
+  "points": 218,
+  "width": 397
+ },
+ "Mu": {
+  "bbox": [
+   41.0,
+   -6.409,
+   646.336,
+   455.782
+  ],
+  "contours": 1,
+  "digest": "1af3bfded9cd3950",
+  "points": 198,
+  "width": 687
+ },
+ "Nu": {
+  "bbox": [
+   41.0,
+   -27.062,
+   578.681,
+   455.782
+  ],
+  "contours": 1,
+  "digest": "68b77a57438ab85b",
+  "points": 146,
+  "width": 620
+ },
+ "Nu.titling": {
+  "bbox": [
+   41.0,
+   -7.597,
+   335.938,
+   286.0
+  ],
+  "contours": 1,
+  "digest": "5968c4c5b31474fc",
+  "points": 164,
+  "width": 377
+ },
+ "Omega": {
+  "bbox": [
+   41.0,
+   -7.425,
+   605.939,
+   442.097
+  ],
+  "contours": 1,
+  "digest": "3ce258b85da73de9",
+  "points": 144,
+  "width": 647
+ },
+ "Omega.titling": {
+  "bbox": [
+   41.0,
+   -7.597,
+   421.738,
+   286.0
+  ],
+  "contours": 1,
+  "digest": "2edcd2f56b3517af",
+  "points": 174,
+  "width": 463
+ },
+ "Omicron": {
+  "bbox": [
+   41.0,
+   -7.015,
+   551.714,
+   448.98
+  ],
+  "contours": 2,
+  "digest": "ac26ed1f5ca9f4bf",
+  "points": 134,
+  "width": 593
+ },
+ "Omicron.titling": {
+  "bbox": [
+   41.0,
+   -8.491,
+   352.025,
+   286.0
+  ],
+  "contours": 2,
+  "digest": "657544648aa11a9d",
+  "points": 180,
+  "width": 393
+ },
+ "Phi": {
+  "bbox": [
+   41.0,
+   -197.832,
+   551.714,
+   448.98
+  ],
+  "contours": 3,
+  "digest": "9a5766956113745f",
+  "points": 170,
+  "width": 593
+ },
+ "Pi": {
+  "bbox": [
+   41.0,
+   -6.218,
+   537.758,
+   442.177
+  ],
+  "contours": 1,
+  "digest": "b2d7bf1ea035e376",
+  "points": 82,
+  "width": 579
+ },
+ "Tau": {
+  "bbox": [
+   41.0,
+   -6.59,
+   469.359,
+   421.769
+  ],
+  "contours": 1,
+  "digest": "2249592da8fb8e2d",
+  "points": 46,
+  "width": 510
+ },
+ "Tau.titling": {
+  "bbox": [
+   41.0,
+   -7.597,
+   350.238,
+   286.0
+  ],
+  "contours": 1,
+  "digest": "c096bbd8073428f9",
+  "points": 108,
+  "width": 391
+ },
+ "Theta": {
+  "bbox": [
+   41.0,
+   -6.59,
+   551.077,
+   421.769
+  ],
+  "contours": 2,
+  "digest": "350b625c2f369bca",
+  "points": 146,
+  "width": 592
+ },
+ "Upsilon": {
+  "bbox": [
+   41.0,
+   -6.59,
+   537.237,
+   421.769
+  ],
+  "contours": 1,
+  "digest": "1fc0b91f5fdb9eb9",
+  "points": 78,
+  "width": 578
+ },
+ "Upsilon.titling": {
+  "bbox": [
+   41.0,
+   -9.384,
+   336.384,
+   286.0
+  ],
+  "contours": 1,
+  "digest": "6e4eeda9c11f71e5",
+  "points": 62,
+  "width": 377
+ },
+ "alpha": {
+  "bbox": [
+   41.0,
+   -30.388,
+   396.713,
+   286.0
+  ],
+  "contours": 2,
+  "digest": "7167fa767fbba3ab",
+  "points": 204,
+  "width": 438
+ },
+ "beta": {
+  "bbox": [
+   41.0,
+   -115.466,
+   496.825,
+   482.993
+  ],
+  "contours": 2,
+  "digest": "d353c71ffb1f5e87",
+  "points": 186,
+  "width": 538
+ },
+ "chi": {
+  "bbox": [
+   41.0,
+   -26.834,
+   428.867,
+   530.166
+  ],
+  "contours": 1,
+  "digest": "5aee0ebd388c8014",
+  "points": 178,
+  "width": 470
+ },
+ "delta": {
+  "bbox": [
+   41.0,
+   -7.079,
+   237.641,
+   503.401
+  ],
+  "contours": 2,
+  "digest": "f68ec778d593424d",
+  "points": 86,
+  "width": 279
+ },
+ "epsilon": {
+  "bbox": [
+   41.0,
+   -10.725,
+   248.35,
+   286.0
+  ],
+  "contours": 4,
+  "digest": "e76c8308299bf932",
+  "points": 152,
+  "width": 289
+ },
+ "eta": {
+  "bbox": [
+   41.0,
+   -6.696,
+   265.809,
+   306.122
+  ],
+  "contours": 1,
+  "digest": "4631c4a448f8a8f9",
+  "points": 88,
+  "width": 307
+ },
+ "gamma": {
+  "bbox": [
+   41.0,
+   -20.759,
+   272.027,
+   428.571
+  ],
+  "contours": 1,
+  "digest": "da6ce6da2a9864ea",
+  "points": 100,
+  "width": 313
+ },
+ "iota": {
+  "bbox": [
+   41.0,
+   -7.15,
+   131.716,
+   286.0
+  ],
+  "contours": 1,
+  "digest": "71bbd38f16386d76",
+  "points": 60,
+  "width": 173
+ },
+ "kappa": {
+  "bbox": [
+   41.0,
+   -6.703,
+   269.353,
+   285.553
+  ],
+  "contours": 1,
+  "digest": "2fdefeb154423457",
+  "points": 76,
+  "width": 310
+ },
+ "lambda": {
+  "bbox": [
+   41.0,
+   -7.292,
+   293.083,
+   333.333
+  ],
+  "contours": 1,
+  "digest": "77fac4f5d763f3c1",
+  "points": 76,
+  "width": 334
+ },
+ "mu": {
+  "bbox": [
+   41.0,
+   -170.259,
+   448.55,
+   286.0
+  ],
+  "contours": 1,
+  "digest": "b4b09484bac842cc",
+  "points": 118,
+  "width": 490
+ },
+ "nu": {
+  "bbox": [
+   41.0,
+   -7.597,
+   141.547,
+   286.0
+  ],
+  "contours": 1,
+  "digest": "d8d39317a28436f6",
+  "points": 40,
+  "width": 183
+ },
+ "omega": {
+  "bbox": [
+   41.0,
+   -13.406,
+   374.816,
+   286.0
+  ],
+  "contours": 1,
+  "digest": "d07648355cfbaa6f",
+  "points": 132,
+  "width": 416
+ },
+ "omicron": {
+  "bbox": [
+   41.0,
+   -7.597,
+   250.138,
+   286.0
+  ],
+  "contours": 2,
+  "digest": "2e7dedb720c8a150",
+  "points": 188,
+  "width": 291
+ },
+ "phi": {
+  "bbox": [
+   41.0,
+   -196.918,
+   516.989,
+   401.361
+  ],
+  "contours": 3,
+  "digest": "bc8b62701cd56da2",
+  "points": 238,
+  "width": 558
+ },
+ "pi": {
+  "bbox": [
+   41.0,
+   -13.406,
+   405.203,
+   286.0
+  ],
+  "contours": 1,
+  "digest": "4b279caea17503b9",
+  "points": 56,
+  "width": 446
+ },
+ "rho": {
+  "bbox": [
+   41.0,
+   -277.509,
+   296.613,
+   286.0
+  ],
+  "contours": 2,
+  "digest": "6a66806b1984201e",
+  "points": 188,
+  "width": 338
+ },
+ "sigma": {
+  "bbox": [
+   41.0,
+   -7.15,
+   424.419,
+   286.0
+  ],
+  "contours": 1,
+  "digest": "9f96bb2d6741af31",
+  "points": 266,
+  "width": 465
+ },
+ "sigma.final": {
+  "bbox": [
+   41.0,
+   -7.292,
+   238.396,
+   333.333
+  ],
+  "contours": 5,
+  "digest": "cf38bc85742cc87c",
+  "points": 86,
+  "width": 279
+ },
+ "tau": {
+  "bbox": [
+   41.0,
+   -6.101,
+   265.001,
+   557.823
+  ],
+  "contours": 3,
+  "digest": "355cbf39e7108f27",
+  "points": 50,
+  "width": 306
+ },
+ "theta": {
+  "bbox": [
+   41.0,
+   -10.278,
+   339.959,
+   286.0
+  ],
+  "contours": 2,
+  "digest": "f56cf77b0ee438dc",
+  "points": 192,
+  "width": 381
+ },
+ "upsilon": {
+  "bbox": [
+   41.0,
+   -7.15,
+   305.55,
+   286.0
+  ],
+  "contours": 1,
+  "digest": "c1a6654019cc1d15",
+  "points": 112,
+  "width": 347
+ },
+ "xi": {
+  "bbox": [
+   41.0,
+   -116.071,
+   409.112,
+   707.483
+  ],
+  "contours": 1,
+  "digest": "04b84f132048f8e6",
+  "points": 166,
+  "width": 450
+ },
+ "zeta": {
+  "bbox": [
+   41.0,
+   -6.601,
+   292.562,
+   475.989
+  ],
+  "contours": 1,
+  "digest": "d2a13827941f55fd",
+  "points": 102,
+  "width": 334
+ }
+}

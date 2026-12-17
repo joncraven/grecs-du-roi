@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="perispomeni" format="2">
+  <unicode hex="0342"/>
+  <anchor x="80" y="390" name="foot"/>
+  <outline>
+    <contour>
+      <point x="10" y="402" type="line"/>
+      <point x="68" y="478" type="line"/>
+      <point x="76" y="478" type="line"/>
+      <point x="150" y="402" type="line"/>
+      <point x="140" y="390" type="line"/>
+      <point x="74" y="452" type="line"/>
+      <point x="20" y="392" type="line"/>
+    </contour>
+  </outline>
+</glyph>

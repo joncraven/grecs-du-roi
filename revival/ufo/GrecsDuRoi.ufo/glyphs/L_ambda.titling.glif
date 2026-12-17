@@ -1,6 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Lambda.titling" format="2">
   <advance width="397"/>
+  <anchor x="198.7" y="304" name="top"/>
+  <anchor x="198.7" y="-20" name="bottom"/>
   <outline>
     <contour>
       <point x="116.52187500000001" y="-8.043750000000001" type="line"/>

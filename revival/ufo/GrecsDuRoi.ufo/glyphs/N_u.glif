@@ -2,6 +2,8 @@
 <glyph name="Nu" format="2">
   <advance width="620"/>
   <unicode hex="039D"/>
+  <anchor x="428.1" y="471.8" name="top"/>
+  <anchor x="309.8" y="-20" name="bottom"/>
   <outline>
     <contour>
       <point x="503.9039115646259" y="-16.735756802721088" type="line"/>

@@ -1,6 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Omicron.titling" format="2">
   <advance width="393"/>
+  <anchor x="196.5" y="304" name="top"/>
+  <anchor x="196.5" y="-20" name="bottom"/>
   <outline>
     <contour>
       <point x="167.01875" y="-8.2671875" type="line"/>

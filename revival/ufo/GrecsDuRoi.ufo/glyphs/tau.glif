@@ -2,6 +2,9 @@
 <glyph name="tau" format="2">
   <advance width="306"/>
   <unicode hex="03C4"/>
+  <anchor x="202.3" y="573.8" name="top"/>
+  <anchor x="153.0" y="-20" name="bottom"/>
+  <anchor x="164.2" y="-80" name="iota_sub"/>
   <outline>
     <contour>
       <point x="210.96173469387756" y="48.37372448979592" type="line"/>

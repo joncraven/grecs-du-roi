@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="oxia" format="2">
+  <unicode hex="0301"/>
+  <anchor x="80" y="380" name="foot"/>
+  <outline>
+    <contour>
+      <point x="30" y="388" type="line"/>
+      <point x="108" y="520" type="line"/>
+      <point x="128" y="512" type="line"/>
+      <point x="52" y="380" type="line"/>
+    </contour>
+  </outline>
+</glyph>

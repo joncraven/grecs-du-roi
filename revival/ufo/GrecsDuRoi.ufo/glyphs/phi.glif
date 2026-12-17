@@ -2,6 +2,9 @@
 <glyph name="phi" format="2">
   <advance width="558"/>
   <unicode hex="03C6"/>
+  <anchor x="383.7" y="417.4" name="top"/>
+  <anchor x="279.0" y="-20" name="bottom"/>
+  <anchor x="302.8" y="-80" name="iota_sub"/>
   <outline>
     <contour>
       <point x="292.4774659863946" y="-183.4343112244898" type="line"/>

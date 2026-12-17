@@ -2,6 +2,9 @@
 <glyph name="rho" format="2">
   <advance width="338"/>
   <unicode hex="03C1"/>
+  <anchor x="168.8" y="304" name="top"/>
+  <anchor x="168.8" y="-20" name="bottom"/>
+  <anchor x="181.6" y="-80" name="iota_sub"/>
   <outline>
     <contour>
       <point x="41.0" y="-252.2609375" type="line"/>

@@ -24,6 +24,7 @@ from repo_paths import ROOT  # noqa: E402
 
 UFO = ROOT / "revival/ufo/GrecsDuRoi.ufo"
 OTF = ROOT / "src/fonts/grecs-du-roi.otf"
+FEA = ROOT / "revival/features/grek.fea"
 INV = ROOT / "revival/inventory/john1.json"
 COPYRIGHT = (
     "Copyright (c) 2026, Jonathan Craven (https://craven.fr), "
@@ -57,8 +58,11 @@ def stamp_names(font: ufoLib2.Font) -> None:
     font.info.openTypeNameVersion = "Version 0.001"
     font.info.versionMajor = 0
     font.info.versionMinor = 1
-    # P3c: no features yet
-    font.features.text = ""
+    # P4: GPOS mark anchors from the generated grek.fea (P5 appends ligatures)
+    if FEA.is_file():
+        font.features.text = FEA.read_text(encoding="utf-8")
+    else:
+        font.features.text = ""
 
 
 def compile_otf() -> Path:
@@ -101,10 +105,28 @@ def check(path: Path) -> int:
     # tables (acceptance mentions ttx -l)
     tt = TTFont(str(path))
     print("tables:", " ".join(tt.keys()))
-    if "GSUB" in tt or "GPOS" in tt:
-        print("FAIL: P3c OTF must have no GSUB/GPOS yet", file=sys.stderr)
+    if "GSUB" in tt:
+        print("FAIL: P4 OTF must have no GSUB yet (P5 owns ligatures)", file=sys.stderr)
         return 1
-    print("OK: no GSUB/GPOS")
+    if "GPOS" not in tt:
+        print("FAIL: P4 OTF must carry GPOS mark anchors", file=sys.stderr)
+        return 1
+    print("OK: GPOS present, GSUB absent")
+    cmap = tt.getBestCmap()
+    pua = [cp for cp in cmap if 0xE000 <= cp <= 0xF8FF or cp >= 0xF0000]
+    if pua:
+        print(f"FAIL: {len(pua)} PUA codepoints in cmap", file=sys.stderr)
+        return 1
+    print("OK: 0 PUA codepoints in cmap")
+    need = {0x301: "oxia", 0x300: "varia", 0x304: "macron.overline",
+            0x313: "psili", 0x314: "dasia", 0x342: "perispomeni",
+            0x345: "iota.sub", 0x308: "dialytika"}
+    absent = [f"U+{cp:04X} {g}" for cp, g in need.items()
+              if cmap.get(cp) != g]
+    if absent:
+        print("FAIL mark cmap:", absent, file=sys.stderr)
+        return 1
+    print("OK: all 8 combining marks in cmap")
     tt.close()
     return 0
 

@@ -2,6 +2,9 @@
 <glyph name="beta" format="2">
   <advance width="538"/>
   <unicode hex="03B2"/>
+  <anchor x="369.2" y="499.0" name="top"/>
+  <anchor x="268.9" y="-20" name="bottom"/>
+  <anchor x="291.7" y="-80" name="iota_sub"/>
   <outline>
     <contour>
       <point x="41.0" y="-84.90114795918366" type="line"/>

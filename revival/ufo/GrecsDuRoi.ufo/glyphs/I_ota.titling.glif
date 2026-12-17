@@ -1,6 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Iota.titling" format="2">
   <advance width="186"/>
+  <anchor x="92.8" y="304" name="top"/>
+  <anchor x="92.8" y="-20" name="bottom"/>
   <outline>
     <contour>
       <point x="105.796875" y="-8.490625" type="line"/>

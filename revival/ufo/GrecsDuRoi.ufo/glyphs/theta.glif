@@ -2,6 +2,9 @@
 <glyph name="theta" format="2">
   <advance width="381"/>
   <unicode hex="03B8"/>
+  <anchor x="190.5" y="304" name="top"/>
+  <anchor x="190.5" y="-20" name="bottom"/>
+  <anchor x="205.4" y="-80" name="iota_sub"/>
   <outline>
     <contour>
       <point x="299.29375" y="-9.83125" type="line"/>

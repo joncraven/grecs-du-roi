@@ -2,6 +2,9 @@
 <glyph name="zeta" format="2">
   <advance width="334"/>
   <unicode hex="03B6"/>
+  <anchor x="222.1" y="492.0" name="top"/>
+  <anchor x="166.8" y="-20" name="bottom"/>
+  <anchor x="179.4" y="-80" name="iota_sub"/>
   <outline>
     <contour>
       <point x="156.14668367346937" y="-3.300382653061224" type="line"/>

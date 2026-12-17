@@ -1,0 +1,2 @@
+baseline glyphs: 56  now: 64  added: ['dasia', 'dialytika', 'iota.sub', 'macron.overline', 'oxia', 'perispomeni', 'psili', 'varia']
+OK: frozen master outlines unchanged; only additions: ['dasia', 'dialytika', 'iota.sub', 'macron.overline', 'oxia', 'perispomeni', 'psili', 'varia']

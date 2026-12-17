@@ -2,6 +2,9 @@
 <glyph name="lambda" format="2">
   <advance width="334"/>
   <unicode hex="03BB"/>
+  <anchor x="167.0" y="351.3" name="top"/>
+  <anchor x="167.0" y="-20" name="bottom"/>
+  <anchor x="179.6" y="-80" name="iota_sub"/>
   <outline>
     <contour>
       <point x="41.0" y="9.635416666666666" type="line"/>

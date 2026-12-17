@@ -2,6 +2,9 @@
 <glyph name="gamma" format="2">
   <advance width="313"/>
   <unicode hex="03B3"/>
+  <anchor x="207.3" y="444.6" name="top"/>
+  <anchor x="156.5" y="-20" name="bottom"/>
+  <anchor x="168.1" y="-80" name="iota_sub"/>
   <outline>
     <contour>
       <point x="95.24107142857142" y="-14.062499999999998" type="line"/>

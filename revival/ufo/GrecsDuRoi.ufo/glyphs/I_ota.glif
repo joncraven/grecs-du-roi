@@ -2,6 +2,8 @@
 <glyph name="Iota" format="2">
   <advance width="225"/>
   <unicode hex="0399"/>
+  <anchor x="143.7" y="431.0" name="top"/>
+  <anchor x="112.3" y="-20" name="bottom"/>
   <outline>
     <contour>
       <point x="41.0" y="6.483843537414966" type="line"/>

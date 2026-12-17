@@ -2,6 +2,8 @@
 <glyph name="Delta" format="2">
   <advance width="531"/>
   <unicode hex="0394"/>
+  <anchor x="364.1" y="437.8" name="top"/>
+  <anchor x="265.4" y="-20" name="bottom"/>
   <outline>
     <contour>
       <point x="41.659013605442176" y="10.21471088435374" type="line"/>

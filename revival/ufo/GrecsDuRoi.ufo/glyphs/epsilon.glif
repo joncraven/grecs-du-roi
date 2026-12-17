@@ -2,6 +2,9 @@
 <glyph name="epsilon" format="2">
   <advance width="289"/>
   <unicode hex="03B5"/>
+  <anchor x="144.7" y="304" name="top"/>
+  <anchor x="144.7" y="-20" name="bottom"/>
+  <anchor x="155.0" y="-80" name="iota_sub"/>
   <outline>
     <contour>
       <point x="132.609375" y="-10.278125000000001" type="line"/>

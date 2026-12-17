@@ -2,6 +2,8 @@
 <glyph name="Chi" format="2">
   <advance width="538"/>
   <unicode hex="03A7"/>
+  <anchor x="369.2" y="431.0" name="top"/>
+  <anchor x="268.9" y="-20" name="bottom"/>
   <outline>
     <contour>
       <point x="381.4017857142857" y="-3.241921768707483" type="line"/>

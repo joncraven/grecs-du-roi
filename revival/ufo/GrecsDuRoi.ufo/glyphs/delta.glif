@@ -2,6 +2,9 @@
 <glyph name="delta" format="2">
   <advance width="279"/>
   <unicode hex="03B4"/>
+  <anchor x="182.6" y="519.4" name="top"/>
+  <anchor x="139.3" y="-20" name="bottom"/>
+  <anchor x="149.2" y="-80" name="iota_sub"/>
   <outline>
     <contour>
       <point x="156.625" y="54.272959183673464" type="line"/>

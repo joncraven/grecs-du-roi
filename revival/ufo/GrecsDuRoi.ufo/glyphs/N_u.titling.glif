@@ -1,6 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Nu.titling" format="2">
   <advance width="377"/>
+  <anchor x="188.5" y="304" name="top"/>
+  <anchor x="188.5" y="-20" name="bottom"/>
   <outline>
     <contour>
       <point x="326.553125" y="-3.7984375000000004" type="line"/>

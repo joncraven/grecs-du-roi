@@ -2,6 +2,9 @@
 <glyph name="omicron" format="2">
   <advance width="291"/>
   <unicode hex="03BF"/>
+  <anchor x="145.6" y="304" name="top"/>
+  <anchor x="145.6" y="-20" name="bottom"/>
+  <anchor x="156.0" y="-80" name="iota_sub"/>
   <outline>
     <contour>
       <point x="79.43125" y="-7.3734375000000005" type="line"/>

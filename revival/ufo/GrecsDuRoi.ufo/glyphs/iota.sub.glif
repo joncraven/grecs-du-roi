@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iota.sub" format="2">
+  <unicode hex="0345"/>
+  <anchor x="62" y="-70" name="foot"/>
+  <outline>
+    <contour>
+      <point x="52" y="-172" type="line"/>
+      <point x="72" y="-172" type="line"/>
+      <point x="72" y="-70" type="line"/>
+      <point x="52" y="-70" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -2,6 +2,9 @@
 <glyph name="sigma.final" format="2">
   <advance width="279"/>
   <unicode hex="03C2"/>
+  <anchor x="139.7" y="351.3" name="top"/>
+  <anchor x="139.7" y="-20" name="bottom"/>
+  <anchor x="149.6" y="-80" name="iota_sub"/>
   <outline>
     <contour>
       <point x="68.60416666666666" y="6.510416666666666" type="line"/>

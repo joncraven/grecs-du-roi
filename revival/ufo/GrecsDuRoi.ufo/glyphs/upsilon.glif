@@ -2,6 +2,9 @@
 <glyph name="upsilon" format="2">
   <advance width="347"/>
   <unicode hex="03C5"/>
+  <anchor x="173.3" y="304" name="top"/>
+  <anchor x="173.3" y="-20" name="bottom"/>
+  <anchor x="186.5" y="-80" name="iota_sub"/>
   <outline>
     <contour>
       <point x="96.859375" y="6.703125" type="line"/>

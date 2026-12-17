@@ -2,6 +2,8 @@
 <glyph name="Tau" format="2">
   <advance width="510"/>
   <unicode hex="03A4"/>
+  <anchor x="349.4" y="437.8" name="top"/>
+  <anchor x="255.2" y="-20" name="bottom"/>
   <outline>
     <contour>
       <point x="156.32738095238093" y="6.919642857142857" type="line"/>

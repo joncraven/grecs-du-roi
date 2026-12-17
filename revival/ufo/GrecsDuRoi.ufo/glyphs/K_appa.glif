@@ -2,6 +2,8 @@
 <glyph name="Kappa" format="2">
   <advance width="564"/>
   <unicode hex="039A"/>
+  <anchor x="388.4" y="464.4" name="top"/>
+  <anchor x="282.2" y="-20" name="bottom"/>
   <outline>
     <contour>
       <point x="41.0" y="20.538371598639454" type="line"/>

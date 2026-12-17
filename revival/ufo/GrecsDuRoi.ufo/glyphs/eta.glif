@@ -2,6 +2,9 @@
 <glyph name="eta" format="2">
   <advance width="307"/>
   <unicode hex="03B7"/>
+  <anchor x="153.4" y="304" name="top"/>
+  <anchor x="153.4" y="-20" name="bottom"/>
+  <anchor x="164.6" y="-80" name="iota_sub"/>
   <outline>
     <contour>
       <point x="184.01658163265307" y="6.935586734693877" type="line"/>
