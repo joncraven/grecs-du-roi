@@ -1,0 +1,16 @@
+{
+  "glyph": "Tau.titling",
+  "frame_class": "A",
+  "master_vs_exemplar_iou": [
+    0.812,
+    0.817,
+    0.719,
+    0.715,
+    0.599,
+    0.675,
+    0.582,
+    0.765
+  ],
+  "exemplar_vs_exemplar_median": 0.744,
+  "verdict": "PASS"
+}

@@ -58,6 +58,8 @@
     <string>P_i.glif</string>
     <key>Tau</key>
     <string>T_au.glif</string>
+    <key>Tau.titling</key>
+    <string>T_au.titling.glif</string>
     <key>Theta</key>
     <string>T_heta.glif</string>
     <key>Upsilon</key>
