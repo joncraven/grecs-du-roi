@@ -52,6 +52,8 @@
     <string>O_micron.titling.glif</string>
     <key>Phi</key>
     <string>P_hi.glif</string>
+    <key>Pi</key>
+    <string>P_i.glif</string>
     <key>Tau</key>
     <string>T_au.glif</string>
     <key>Theta</key>
