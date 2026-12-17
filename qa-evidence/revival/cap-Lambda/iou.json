@@ -1,0 +1,15 @@
+{
+  "glyph": "Lambda",
+  "frame_class": "B",
+  "master_vs_exemplar_iou": [
+    0.766,
+    0.802,
+    0.764,
+    0.814,
+    0.618,
+    0.702,
+    0.791
+  ],
+  "exemplar_vs_exemplar_median": 0.715,
+  "verdict": "PASS"
+}
