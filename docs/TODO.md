@@ -53,7 +53,8 @@ Do not treat this file as permission to costume Gazis or to deploy.
 
 ## Phase 6 — overlay PASS then live swap
 
-- [ ] CSS measure so render_lines ≈ scan_lines (21, not 34)
+- [x] P6a measure study DONE (t_59485887): scan truth = **27** body lines @ pitch 30 px (not 21 — legacy seg artifact); lab recipe measure 499 px / fs 28 px / lh 1.0714 / continuous prose → 27 render lines, overlay-lab PASS. `docs/measure-study.md`
+- [ ] CSS measure so render_lines ≈ scan_lines (27, not 34) — bake lab ratios into flagship (P6b; `.verse` inline + floated initial is what collapses 34→27)
 - [ ] `python3 tools/halfline_check.py` → PASS (`worst_px` ≤ half-line)
 - [ ] Five letter crops vs scan in `qa-evidence/revival/`
 - [ ] Flagship `@font-face` → `grecs-du-roi.woff2` + cache-bust
