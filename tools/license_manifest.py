@@ -24,6 +24,11 @@ FONTS = ROOT / "src" / "fonts"
 # artifact -> (upstream family, license kind, license file in src/fonts or None,
 #              provenance note)
 ENTRIES = {
+    "grecs-du-roi.otf": (
+        "GrecsDuRoi", "OFL-1.1", "OFL-GrecsDuRoi.txt",
+        "New family; exemplar-averaged revival from Estienne 1550 PD metal "
+        "impressions (not a GFS Gazis derivative). Built by tools/revival_build.py "
+        "from revival/ufo/GrecsDuRoi.ufo"),
     "grecs-roi-greek.woff2": (
         "GrecsRoi Greek", "OFL-1.1", "OFL-GFSGazis.txt",
         "Derivative of GFS Gazis (OFL); rebuilt by tools/build_typography.py"),

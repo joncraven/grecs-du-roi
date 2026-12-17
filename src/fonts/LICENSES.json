@@ -37,12 +37,21 @@
       "license_file": "OFL-GFSDidot.txt",
       "license_sha256": "9e19c0d2e7e7adcbe9dfd0749e34dda41e7e356e0f2cc082d61d2fc9b6e0cef7"
     },
+    "grecs-du-roi.otf": {
+      "family": "GrecsDuRoi",
+      "license": "OFL-1.1",
+      "provenance": "New family; exemplar-averaged revival from Estienne 1550 PD metal impressions (not a GFS Gazis derivative). Built by tools/revival_build.py from revival/ufo/GrecsDuRoi.ufo",
+      "sha256": "dd4de5323abe3e767bcabbeb0173d1ed2f89d8170dd9cddb26aa8ae453615bf0",
+      "bytes": 23620,
+      "license_file": "OFL-GrecsDuRoi.txt",
+      "license_sha256": "98794c7b60f140512c79eb623d854879cd4cc66569a8e941c59c170133ea2ad1"
+    },
     "grecs-roi-greek-cursive.otf": {
       "family": "GrecsRoi Greek Cursive",
       "license": "OFL-1.1",
       "provenance": "Desktop twin of the cursive woff2",
-      "sha256": "c2ff567591a7cd87bd06e5768cecb4406dd5acc0c0de0c6a9b61ee1513d07a27",
-      "bytes": 207408,
+      "sha256": "4a6e6d7095cf752552920933c10f11ad1102cf506a73ddc5044606876ca49c5f",
+      "bytes": 214388,
       "license_file": "OFL-GFSGazis.txt",
       "license_sha256": "d4c4c42b54e30321fc1f3d8c8fd4d3c62bc7f64f4f8702ef27ffc0c89144c40e"
     },
@@ -50,8 +59,8 @@
       "family": "GrecsRoi Greek Cursive",
       "license": "OFL-1.1",
       "provenance": "Phase-2.1/2.2 slanted derivative + fused ligatures (tools/cursive_masters.py, tools/ligature_engine.py)",
-      "sha256": "2eeaeb7b7cbdab1e635a2ee3bc6c65a8e06bf53694c594ba5675c88979d3f717",
-      "bytes": 63656,
+      "sha256": "4369ee291de96580a1504ee0b534e3d975c4c4b628ff4db96353057a3bf15031",
+      "bytes": 38172,
       "license_file": "OFL-GFSGazis.txt",
       "license_sha256": "d4c4c42b54e30321fc1f3d8c8fd4d3c62bc7f64f4f8702ef27ffc0c89144c40e"
     },
