@@ -1,0 +1,16 @@
+{
+  "glyph": "Lambda.titling",
+  "frame_class": "A",
+  "master_vs_exemplar_iou": [
+    0.793,
+    0.585,
+    0.715,
+    0.602,
+    0.762,
+    0.635,
+    0.781,
+    0.782
+  ],
+  "exemplar_vs_exemplar_median": 0.654,
+  "verdict": "PASS"
+}
