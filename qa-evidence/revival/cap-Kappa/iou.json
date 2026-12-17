@@ -1,0 +1,16 @@
+{
+  "glyph": "Kappa",
+  "frame_class": "B",
+  "master_vs_exemplar_iou": [
+    0.816,
+    0.818,
+    0.796,
+    0.731,
+    0.502,
+    0.496,
+    0.562,
+    0.811
+  ],
+  "exemplar_vs_exemplar_median": 0.632,
+  "verdict": "PASS"
+}
