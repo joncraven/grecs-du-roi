@@ -128,6 +128,8 @@
     <string>ous.glif</string>
     <key>oxia</key>
     <string>oxia.glif</string>
+    <key>peri</key>
+    <string>peri.glif</string>
     <key>perispomeni</key>
     <string>perispomeni.glif</string>
     <key>phi</key>
@@ -144,6 +146,8 @@
     <string>sigma.glif</string>
     <key>sigma.final</key>
     <string>sigma.final.glif</string>
+    <key>st</key>
+    <string>st.glif</string>
     <key>tau</key>
     <string>tau.glif</string>
     <key>tes</key>
