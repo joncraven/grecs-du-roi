@@ -1,22 +1,22 @@
 {
  "john1": {
   "input": "Ἐν ἀρχῇ ἦν ὁ λόγος",
-  "on": "[Epsilon=0+422|psili=0@-206,39+0|nu=1+183|.notdef=2+600|alpha=3+438|psili=3@-289,-88+0|rho=4+338|chi=5+470|eta=6+307|perispomeni=6@-234,-86+0|iota.sub=6@-204,-10+0|.notdef=7+600|eta=8+307|psili=8@-224,-88+0|perispomeni=8@-194,2+0|nu=9+183|.notdef=10+600|omicron=11+291|dasia=11@-215,-88+0|.notdef=12+600|lambda=13+334|omicron=14+291|oxia=14@-225,-76+0|gamma=15+313|omicron=16+291|sigma.final=17+279]",
-  "off": "[Epsilon=0+422|psili=0+0|nu=1+183|.notdef=2+600|alpha=3+438|psili=3+0|rho=4+338|chi=5+470|eta=6+307|perispomeni=6+0|iota.sub=6+0|.notdef=7+600|eta=8+307|psili=8+0|perispomeni=8+0|nu=9+183|.notdef=10+600|omicron=11+291|dasia=11+0|.notdef=12+600|lambda=13+334|omicron=14+291|oxia=14+0|gamma=15+313|omicron=16+291|sigma.final=17+279]",
-  "lab_woff2": "[Epsilon=0+422|psili=0+0|nu=1+183|.notdef=2+600|alpha=3+438|psili=3+0|rho=4+338|chi=5+470|eta=6+307|perispomeni=6+0|iota.sub=6+0|.notdef=7+600|eta=8+307|psili=8+0|perispomeni=8+0|nu=9+183|.notdef=10+600|omicron=11+291|dasia=11+0|.notdef=12+600|lambda=13+334|omicron=14+291|oxia=14+0|gamma=15+313|omicron=16+291|sigma.final=17+279]",
-  "nfc": "[Epsilon=0+422|psili=0@-206,39+0|nu=1+183|.notdef=2+600|alpha=3+438|psili=3@-289,-88+0|rho=4+338|chi=5+470|eta=6+307|perispomeni=6@-234,-86+0|iota.sub=6@-204,-10+0|.notdef=7+600|eta=8+307|psili=8@-224,-88+0|perispomeni=8@-194,2+0|nu=9+183|.notdef=10+600|omicron=11+291|dasia=11@-215,-88+0|.notdef=12+600|lambda=13+334|omicron=14+291|oxia=14@-225,-76+0|gamma=15+313|omicron=16+291|sigma.final=17+279]",
-  "nfd": "[Epsilon=0+422|psili=0@-206,39+0|nu=2+183|.notdef=3+600|alpha=4+438|psili=4@-289,-88+0|rho=6+338|chi=7+470|eta=8+307|perispomeni=8@-234,-86+0|iota.sub=8@-204,-10+0|.notdef=11+600|eta=12+307|psili=12@-224,-88+0|perispomeni=12@-194,2+0|nu=15+183|.notdef=16+600|omicron=17+291|dasia=17@-215,-88+0|.notdef=19+600|lambda=20+334|omicron=21+291|oxia=21@-225,-76+0|gamma=23+313|omicron=24+291|sigma.final=25+279]"
+  "on": "[Epsilon=0+422|psili=0@-206,39+0|nu=1+183|.notdef=2+600|alpha=3+438|psili=3@-289,-88+0|rho=4+338|chi=5+470|eta=6+307|perispomeni=6@-234,-86+0|iota.sub=6@-204,-10+0|.notdef=7+600|hn=8+245|psili=8@-225,-88+0|perispomeni=8@-195,2+0|.notdef=10+600|omicron=11+291|dasia=11@-215,-88+0|.notdef=12+600|lambda=13+334|omicron=14+291|oxia=14@-225,-76+0|gamma=15+313|os=16+442]",
+  "off": "[Epsilon=0+422|psili=0+0|nu=1+183|.notdef=2+600|alpha=3+438|psili=3+0|rho=4+338|chi=5+470|eta=6+307|perispomeni=6+0|iota.sub=6+0|.notdef=7+600|hn=8+245|psili=8+0|perispomeni=8+0|.notdef=10+600|omicron=11+291|dasia=11+0|.notdef=12+600|lambda=13+334|omicron=14+291|oxia=14+0|gamma=15+313|os=16+442]",
+  "lab_woff2": "[Epsilon=0+422|psili=0@-206,39+0|nu=1+183|.notdef=2+600|alpha=3+438|psili=3@-289,-88+0|rho=4+338|chi=5+470|eta=6+307|perispomeni=6@-234,-86+0|iota.sub=6@-204,-10+0|.notdef=7+600|hn=8+245|psili=8@-225,-88+0|perispomeni=8@-195,2+0|.notdef=10+600|omicron=11+291|dasia=11@-215,-88+0|.notdef=12+600|lambda=13+334|omicron=14+291|oxia=14@-225,-76+0|gamma=15+313|os=16+442]",
+  "nfc": "[Epsilon=0+422|psili=0@-206,39+0|nu=1+183|.notdef=2+600|alpha=3+438|psili=3@-289,-88+0|rho=4+338|chi=5+470|eta=6+307|perispomeni=6@-234,-86+0|iota.sub=6@-204,-10+0|.notdef=7+600|hn=8+245|psili=8@-225,-88+0|perispomeni=8@-195,2+0|.notdef=10+600|omicron=11+291|dasia=11@-215,-88+0|.notdef=12+600|lambda=13+334|omicron=14+291|oxia=14@-225,-76+0|gamma=15+313|os=16+442]",
+  "nfd": "[Epsilon=0+422|psili=0@-206,39+0|nu=2+183|.notdef=3+600|alpha=4+438|psili=4@-289,-88+0|rho=6+338|chi=7+470|eta=8+307|perispomeni=8@-234,-86+0|iota.sub=8@-204,-10+0|.notdef=11+600|hn=12+245|psili=12@-225,-88+0|perispomeni=12@-195,2+0|.notdef=16+600|omicron=17+291|dasia=17@-215,-88+0|.notdef=19+600|lambda=20+334|omicron=21+291|oxia=21@-225,-76+0|gamma=23+313|os=24+442]"
  },
  "stacks": {
   "input": "ἄἦΐ",
   "on": "[alpha=0+438|psili=0@-289,-88+0|oxia=0@-259,12+0|eta=3+307|psili=3@-224,-88+0|perispomeni=3@-194,2+0|iota=6+173|dialytika=6@-167,-100+0|oxia=6@-147,-16+0]",
   "off": "[alpha=0+438|psili=0+0|oxia=0+0|eta=3+307|psili=3+0|perispomeni=3+0|iota=6+173|dialytika=6+0|oxia=6+0]",
-  "lab_woff2": "[alpha=0+438|psili=0+0|oxia=0+0|eta=3+307|psili=3+0|perispomeni=3+0|iota=6+173|dialytika=6+0|oxia=6+0]"
+  "lab_woff2": "[alpha=0+438|psili=0@-289,-88+0|oxia=0@-259,12+0|eta=3+307|psili=3@-224,-88+0|perispomeni=3@-194,2+0|iota=6+173|dialytika=6@-167,-100+0|oxia=6@-147,-16+0]"
  },
  "nomina": {
   "input": "Θ̄Ῡ",
   "on": "[Theta=0+592|macron.overline=0@-264,-10+0|Upsilon=2+578|macron.overline=2@-260,-10+0]",
   "off": "[Theta=0+592|macron.overline=0+0|Upsilon=2+578|macron.overline=2+0]",
-  "lab_woff2": "[Theta=0+592|macron.overline=0+0|Upsilon=2+578|macron.overline=2+0]"
+  "lab_woff2": "[Theta=0+592|macron.overline=0@-264,-10+0|Upsilon=2+578|macron.overline=2@-260,-10+0]"
  }
 }

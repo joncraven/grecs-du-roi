@@ -153,10 +153,15 @@ def main() -> int:
         fails.append(f"{len(pua)} PUA codepoints in cmap")
     else:
         print("ok 0 PUA in cmap")
-    if "GSUB" in tt:
-        fails.append("GSUB present before P5")
+    if "GSUB" not in tt:
+        fails.append("GSUB absent (P5 ligatures must be present)")
     else:
-        print("ok no GSUB (P5 owns ligatures)")
+        tags = {fr.FeatureTag
+                for fr in tt["GSUB"].table.FeatureList.FeatureRecord}
+        if "rlig" in tags or not {"liga", "clig", "dlig"} <= tags:
+            fails.append(f"P5 GSUB feature tags wrong: {sorted(tags)}")
+        else:
+            print("ok GSUB = P5 ligatures (liga/clig/dlig, no rlig)")
     tt.close()
 
     (OUT / "hb-shape-dumps.json").write_text(
