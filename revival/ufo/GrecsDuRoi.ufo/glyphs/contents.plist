@@ -82,6 +82,8 @@
     <string>dialytika.glif</string>
     <key>ei</key>
     <string>ei.glif</string>
+    <key>eis</key>
+    <string>eis.glif</string>
     <key>epsilon</key>
     <string>epsilon.glif</string>
     <key>eta</key>
@@ -118,8 +120,12 @@
     <string>omicron.glif</string>
     <key>on</key>
     <string>on.glif</string>
+    <key>os</key>
+    <string>os.glif</string>
     <key>ou</key>
     <string>ou.glif</string>
+    <key>ous</key>
+    <string>ous.glif</string>
     <key>oxia</key>
     <string>oxia.glif</string>
     <key>perispomeni</key>
@@ -140,6 +146,8 @@
     <string>sigma.final.glif</string>
     <key>tau</key>
     <string>tau.glif</string>
+    <key>tes</key>
+    <string>tes.glif</string>
     <key>th</key>
     <string>th.glif</string>
     <key>theta</key>
