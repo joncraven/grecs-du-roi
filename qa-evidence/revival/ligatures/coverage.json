@@ -1,0 +1,164 @@
+{
+  "generated_by": "tools/fusion-coverage.py (HarfBuzz real-shaping)",
+  "gate": 60.0,
+  "shipping_features": [
+    "liga",
+    "clig",
+    "rlig",
+    "dlig",
+    "hlig"
+  ],
+  "required_sequences": [
+    "γερ",
+    "μω",
+    "οὐ",
+    "φησ"
+  ],
+  "nomina_sacra_expected": {
+    "ΘΣ": "θεός/θεοῦ/θεόν (God)",
+    "ΚΣ": "κύριος (Lord) — WH v.10",
+    "ΙΣ": "Ἰησοῦς (Jesus) — WH v.17",
+    "ΧΣ": "Χριστός (Christ) — WH v.17"
+  },
+  "corpus_files": [
+    "dem_18_psephisma.json",
+    "hymn_delos_callimachus.json",
+    "iliad_a1_117.json",
+    "john1_wh.json"
+  ],
+  "report": [
+    {
+      "font": "grecs-du-roi",
+      "path": "src/fonts/grecs-du-roi.otf",
+      "cmap_codepoints": 52,
+      "greek_codepoints": 44,
+      "gsub_ligature_counts": {
+        "clig": 4,
+        "dlig": 2,
+        "liga": 14
+      },
+      "harfbuzz": true,
+      "pairs_total": 17916,
+      "pairs_covered": 3199,
+      "pairs_pct": 17.855548113418173,
+      "words_total": 4144,
+      "words_covered": 2203,
+      "words_pct": 53.16119691119691,
+      "top_fusions": [
+        {
+          "text": "ος",
+          "count": 183
+        },
+        {
+          "text": "ον",
+          "count": 176
+        },
+        {
+          "text": "ου",
+          "count": 97
+        },
+        {
+          "text": "ει",
+          "count": 89
+        },
+        {
+          "text": "στ",
+          "count": 78
+        },
+        {
+          "text": "εί",
+          "count": 60
+        },
+        {
+          "text": "δε",
+          "count": 56
+        },
+        {
+          "text": "ην",
+          "count": 55
+        },
+        {
+          "text": "πρ",
+          "count": 45
+        },
+        {
+          "text": "γε",
+          "count": 45
+        },
+        {
+          "text": "μεν",
+          "count": 42
+        },
+        {
+          "text": "οῦ",
+          "count": 41
+        },
+        {
+          "text": "ὸν",
+          "count": 37
+        },
+        {
+          "text": "μέν",
+          "count": 36
+        },
+        {
+          "text": "όν",
+          "count": 32
+        },
+        {
+          "text": "τη",
+          "count": 29
+        },
+        {
+          "text": "ὸς",
+          "count": 28
+        },
+        {
+          "text": "εύ",
+          "count": 27
+        },
+        {
+          "text": "εῖ",
+          "count": 26
+        },
+        {
+          "text": "αὐ",
+          "count": 22
+        },
+        {
+          "text": "ού",
+          "count": 21
+        },
+        {
+          "text": "οὐ",
+          "count": 21
+        },
+        {
+          "text": "γέ",
+          "count": 20
+        },
+        {
+          "text": "ός",
+          "count": 20
+        },
+        {
+          "text": "εις",
+          "count": 20
+        }
+      ],
+      "required_seq_live": {
+        "γερ": false,
+        "μω": false,
+        "οὐ": true,
+        "φησ": false
+      },
+      "corpus_lines": 498,
+      "nomina_sacra_letters": {
+        "ΘΣ": false,
+        "ΚΣ": false,
+        "ΙΣ": false,
+        "ΧΣ": false
+      }
+    }
+  ]
+}

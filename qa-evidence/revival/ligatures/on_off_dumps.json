@@ -1,0 +1,1968 @@
+[
+ {
+  "word": "Εὑρήκαμεν",
+  "on": "[Epsilon=0+422|upsilon=1+347|dasia=1@-244,-88+0|rho=3+338|eta=4+307|oxia=4@-234,-76+0|kappa=6+310|alpha=7+438|men=8+422]",
+  "off": "[Epsilon=0+422|upsilon=1+347|dasia=1@-244,-88+0|rho=3+338|eta=4+307|oxia=4@-234,-76+0|kappa=6+310|alpha=7+438|mu=8+490|epsilon=9+289|nu=10+183]",
+  "lig_glyphs": [
+   "men"
+  ]
+ },
+ {
+  "word": "Κυρίου,",
+  "on": "[Kappa=0+564|upsilon=1+347|rho=2+338|iota=3+173|oxia=3@-167,-76+0|ou=5+476|.notdef=7+600]",
+  "off": "[Kappa=0+564|upsilon=1+347|rho=2+338|iota=3+173|oxia=3@-167,-76+0|omicron=5+291|upsilon=6+347|.notdef=7+600]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "Λευείτας",
+  "on": "[Lambda=0+545|eu=1+503|ei=3+320|oxia=3@-289,-76+0|tau=6+306|alpha=7+438|sigma.final=8+279]",
+  "off": "[Lambda=0+545|epsilon=1+289|upsilon=2+347|epsilon=3+289|iota=4+173|oxia=4@-167,-76+0|tau=6+306|alpha=7+438|sigma.final=8+279]",
+  "lig_glyphs": [
+   "eu",
+   "ei"
+  ]
+ },
+ {
+  "word": "Οὗτος",
+  "on": "[Omicron=0+593|upsilon=1+347|dasia=1@-244,-88+0|perispomeni=1@-234,2+0|tau=4+306|os=5+442]",
+  "off": "[Omicron=0+593|upsilon=1+347|dasia=1@-244,-88+0|perispomeni=1@-234,2+0|tau=4+306|omicron=5+291|sigma.final=6+279]",
+  "lig_glyphs": [
+   "os"
+  ]
+ },
+ {
+  "word": "Πέτρος).",
+  "on": "[Pi=0+579|epsilon=1+289|oxia=1@-224,-76+0|tau=3+306|rho=4+338|os=5+442|.notdef=7+600|.notdef=8+600]",
+  "off": "[Pi=0+579|epsilon=1+289|oxia=1@-224,-76+0|tau=3+306|rho=4+338|omicron=5+291|sigma.final=6+279|.notdef=7+600|.notdef=8+600]",
+  "lig_glyphs": [
+   "os"
+  ]
+ },
+ {
+  "word": "Πέτρου",
+  "on": "[Pi=0+579|epsilon=1+289|oxia=1@-224,-76+0|tau=3+306|rho=4+338|ou=5+476]",
+  "off": "[Pi=0+579|epsilon=1+289|oxia=1@-224,-76+0|tau=3+306|rho=4+338|omicron=5+291|upsilon=6+347]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "Πέτρου.",
+  "on": "[Pi=0+579|epsilon=1+289|oxia=1@-224,-76+0|tau=3+306|rho=4+338|ou=5+476|.notdef=7+600]",
+  "off": "[Pi=0+579|epsilon=1+289|oxia=1@-224,-76+0|tau=3+306|rho=4+338|omicron=5+291|upsilon=6+347|.notdef=7+600]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "Σίμωνος",
+  "on": "[.notdef=0+600|iota=1+173|oxia=1@-167,-76+0|mu=3+490|omega=4+416|nu=5+183|os=6+442]",
+  "off": "[.notdef=0+600|iota=1+173|oxia=1@-167,-76+0|mu=3+490|omega=4+416|nu=5+183|omicron=6+291|sigma.final=7+279]",
+  "lig_glyphs": [
+   "os"
+  ]
+ },
+ {
+  "word": "Ταῦτα",
+  "on": "[Tau=0+510|au=1+620|perispomeni=1@-486,-86+0|tau=4+306|alpha=5+438]",
+  "off": "[Tau=0+510|alpha=1+438|upsilon=2+347|perispomeni=2@-254,-86+0|tau=4+306|alpha=5+438]",
+  "lig_glyphs": [
+   "au"
+  ]
+ },
+ {
+  "word": "Φίλιππον",
+  "on": "[Phi=0+593|iota=1+173|oxia=1@-167,-76+0|lambda=3+334|iota=4+173|pi=5+446|pi=6+446|on=7+333]",
+  "off": "[Phi=0+593|iota=1+173|oxia=1@-167,-76+0|lambda=3+334|iota=4+173|pi=5+446|pi=6+446|omicron=7+291|nu=8+183]",
+  "lig_glyphs": [
+   "on"
+  ]
+ },
+ {
+  "word": "Φίλιππος",
+  "on": "[Phi=0+593|iota=1+173|oxia=1@-167,-76+0|lambda=3+334|iota=4+173|pi=5+446|pi=6+446|os=7+442]",
+  "off": "[Phi=0+593|iota=1+173|oxia=1@-167,-76+0|lambda=3+334|iota=4+173|pi=5+446|pi=6+446|omicron=7+291|sigma.final=8+279]",
+  "lig_glyphs": [
+   "os"
+  ]
+ },
+ {
+  "word": "Χριστοῦ",
+  "on": "[Chi=0+538|rho=1+338|iota=2+173|st=3+667|ou=5+476|perispomeni=5@-420,-86+0]",
+  "off": "[Chi=0+538|rho=1+338|iota=2+173|sigma=3+465|tau=4+306|omicron=5+291|upsilon=6+347|perispomeni=6@-254,-86+0]",
+  "lig_glyphs": [
+   "st",
+   "ou"
+  ]
+ },
+ {
+  "word": "Χριστός).",
+  "on": "[Chi=0+538|rho=1+338|iota=2+173|st=3+667|os=5+442|oxia=5@-372,-76+0|.notdef=8+600|.notdef=9+600]",
+  "off": "[Chi=0+538|rho=1+338|iota=2+173|sigma=3+465|tau=4+306|omicron=5+291|oxia=5@-225,-76+0|sigma.final=7+279|.notdef=8+600|.notdef=9+600]",
+  "lig_glyphs": [
+   "st",
+   "os"
+  ]
+ },
+ {
+  "word": "αἱμάτων",
+  "on": "[alpha=0+438|iota=1+173|dasia=1@-157,-88+0|mu=3+490|alpha=4+438|oxia=4@-299,-76+0|twn=6+728]",
+  "off": "[alpha=0+438|iota=1+173|dasia=1@-157,-88+0|mu=3+490|alpha=4+438|oxia=4@-299,-76+0|tau=6+306|omega=7+416|nu=8+183]",
+  "lig_glyphs": [
+   "twn"
+  ]
+ },
+ {
+  "word": "αὐτοὺς",
+  "on": "[au=0+620|psili=0@-476,-88+0|tau=3+306|ous=4+558|varia=4@-362,-76+0]",
+  "off": "[alpha=0+438|upsilon=1+347|psili=1@-244,-88+0|tau=3+306|omicron=4+291|upsilon=5+347|varia=5@-272,-76+0|sigma.final=7+279]",
+  "lig_glyphs": [
+   "au",
+   "ous"
+  ]
+ },
+ {
+  "word": "αὐτοῖς",
+  "on": "[au=0+620|psili=0@-476,-88+0|tau=3+306|omicron=4+291|iota=5+173|perispomeni=5@-167,-86+0|sigma.final=7+279]",
+  "off": "[alpha=0+438|upsilon=1+347|psili=1@-244,-88+0|tau=3+306|omicron=4+291|iota=5+173|perispomeni=5@-167,-86+0|sigma.final=7+279]",
+  "lig_glyphs": [
+   "au"
+  ]
+ },
+ {
+  "word": "αὐτοῦ",
+  "on": "[au=0+620|psili=0@-476,-88+0|tau=3+306|ou=4+476|perispomeni=4@-420,-86+0]",
+  "off": "[alpha=0+438|upsilon=1+347|psili=1@-244,-88+0|tau=3+306|omicron=4+291|upsilon=5+347|perispomeni=5@-254,-86+0]",
+  "lig_glyphs": [
+   "au",
+   "ou"
+  ]
+ },
+ {
+  "word": "αὐτοῦ,",
+  "on": "[au=0+620|psili=0@-476,-88+0|tau=3+306|ou=4+476|perispomeni=4@-420,-86+0|.notdef=7+600]",
+  "off": "[alpha=0+438|upsilon=1+347|psili=1@-244,-88+0|tau=3+306|omicron=4+291|upsilon=5+347|perispomeni=5@-254,-86+0|.notdef=7+600]",
+  "lig_glyphs": [
+   "au",
+   "ou"
+  ]
+ },
+ {
+  "word": "αὐτοῦ.",
+  "on": "[au=0+620|psili=0@-476,-88+0|tau=3+306|ou=4+476|perispomeni=4@-420,-86+0|.notdef=7+600]",
+  "off": "[alpha=0+438|upsilon=1+347|psili=1@-244,-88+0|tau=3+306|omicron=4+291|upsilon=5+347|perispomeni=5@-254,-86+0|.notdef=7+600]",
+  "lig_glyphs": [
+   "au",
+   "ou"
+  ]
+ },
+ {
+  "word": "αὐτόν",
+  "on": "[au=0+620|psili=0@-476,-88+0|ton=3+728|oxia=3@-423,-76+0]",
+  "off": "[alpha=0+438|upsilon=1+347|psili=1@-244,-88+0|tau=3+306|omicron=4+291|oxia=4@-225,-76+0|nu=6+183]",
+  "lig_glyphs": [
+   "au",
+   "ton"
+  ]
+ },
+ {
+  "word": "αὐτόν,",
+  "on": "[au=0+620|psili=0@-476,-88+0|ton=3+728|oxia=3@-423,-76+0|.notdef=7+600]",
+  "off": "[alpha=0+438|upsilon=1+347|psili=1@-244,-88+0|tau=3+306|omicron=4+291|oxia=4@-225,-76+0|nu=6+183|.notdef=7+600]",
+  "lig_glyphs": [
+   "au",
+   "ton"
+  ]
+ },
+ {
+  "word": "αὐτόν·",
+  "on": "[au=0+620|psili=0@-476,-88+0|ton=3+728|oxia=3@-423,-76+0|.notdef=7+600]",
+  "off": "[alpha=0+438|upsilon=1+347|psili=1@-244,-88+0|tau=3+306|omicron=4+291|oxia=4@-225,-76+0|nu=6+183|.notdef=7+600]",
+  "lig_glyphs": [
+   "au",
+   "ton"
+  ]
+ },
+ {
+  "word": "αὐτὸ",
+  "on": "[au=0+620|psili=0@-476,-88+0|tau=3+306|omicron=4+291|varia=4@-243,-76+0]",
+  "off": "[alpha=0+438|upsilon=1+347|psili=1@-244,-88+0|tau=3+306|omicron=4+291|varia=4@-243,-76+0]",
+  "lig_glyphs": [
+   "au"
+  ]
+ },
+ {
+  "word": "αὐτὸν",
+  "on": "[au=0+620|psili=0@-476,-88+0|ton=3+728|varia=3@-441,-76+0]",
+  "off": "[alpha=0+438|upsilon=1+347|psili=1@-244,-88+0|tau=3+306|omicron=4+291|varia=4@-243,-76+0|nu=6+183]",
+  "lig_glyphs": [
+   "au",
+   "ton"
+  ]
+ },
+ {
+  "word": "αὐτῷ",
+  "on": "[au=0+620|psili=0@-476,-88+0|tau=3+306|omega=4+416|perispomeni=4@-288,-86+0|iota.sub=4@-253,-10+0]",
+  "off": "[alpha=0+438|upsilon=1+347|psili=1@-244,-88+0|tau=3+306|omega=4+416|perispomeni=4@-288,-86+0|iota.sub=4@-253,-10+0]",
+  "lig_glyphs": [
+   "au"
+  ]
+ },
+ {
+  "word": "αὐτῷ·",
+  "on": "[au=0+620|psili=0@-476,-88+0|tau=3+306|omega=4+416|perispomeni=4@-288,-86+0|iota.sub=4@-253,-10+0|.notdef=7+600]",
+  "off": "[alpha=0+438|upsilon=1+347|psili=1@-244,-88+0|tau=3+306|omega=4+416|perispomeni=4@-288,-86+0|iota.sub=4@-253,-10+0|.notdef=7+600]",
+  "lig_glyphs": [
+   "au"
+  ]
+ },
+ {
+  "word": "αὕτη",
+  "on": "[au=0+620|dasia=0@-476,-88+0|oxia=0@-466,12+0|th=4+497]",
+  "off": "[alpha=0+438|upsilon=1+347|dasia=1@-244,-88+0|oxia=1@-234,12+0|tau=4+306|eta=5+307]",
+  "lig_glyphs": [
+   "au",
+   "th"
+  ]
+ },
+ {
+  "word": "βαπτίζειν",
+  "on": "[beta=0+538|alpha=1+438|pi=2+446|tau=3+306|iota=4+173|oxia=4@-167,-76+0|zeta=6+334|ei=7+320|nu=9+183]",
+  "off": "[beta=0+538|alpha=1+438|pi=2+446|tau=3+306|iota=4+173|oxia=4@-167,-76+0|zeta=6+334|epsilon=7+289|iota=8+173|nu=9+183]",
+  "lig_glyphs": [
+   "ei"
+  ]
+ },
+ {
+  "word": "βαπτίζεις",
+  "on": "[beta=0+538|alpha=1+438|pi=2+446|tau=3+306|iota=4+173|oxia=4@-167,-76+0|zeta=6+334|eis=7+450]",
+  "off": "[beta=0+538|alpha=1+438|pi=2+446|tau=3+306|iota=4+173|oxia=4@-167,-76+0|zeta=6+334|epsilon=7+289|iota=8+173|sigma.final=9+279]",
+  "lig_glyphs": [
+   "eis"
+  ]
+ },
+ {
+  "word": "βασιλεὺς",
+  "on": "[beta=0+538|alpha=1+438|sigma=2+465|iota=3+173|lambda=4+334|eu=5+503|varia=5@-453,-76+0|sigma.final=8+279]",
+  "off": "[beta=0+538|alpha=1+438|sigma=2+465|iota=3+173|lambda=4+334|epsilon=5+289|upsilon=6+347|varia=6@-272,-76+0|sigma.final=8+279]",
+  "lig_glyphs": [
+   "eu"
+  ]
+ },
+ {
+  "word": "βλέπει",
+  "on": "[beta=0+538|lambda=1+334|epsilon=2+289|oxia=2@-224,-76+0|pi=4+446|ei=5+320]",
+  "off": "[beta=0+538|lambda=1+334|epsilon=2+289|oxia=2@-224,-76+0|pi=4+446|epsilon=5+289|iota=6+173]",
+  "lig_glyphs": [
+   "ei"
+  ]
+ },
+ {
+  "word": "βοῶντος",
+  "on": "[beta=0+538|omicron=1+291|omega=2+416|perispomeni=2@-288,-86+0|nu=4+183|tau=5+306|os=6+442]",
+  "off": "[beta=0+538|omicron=1+291|omega=2+416|perispomeni=2@-288,-86+0|nu=4+183|tau=5+306|omicron=6+291|sigma.final=7+279]",
+  "lig_glyphs": [
+   "os"
+  ]
+ },
+ {
+  "word": "γέγονεν",
+  "on": "[ge=0+327|oxia=0@-195,-76+0|gamma=3+313|on=4+333|epsilon=6+289|nu=7+183]",
+  "off": "[gamma=0+313|epsilon=1+289|oxia=1@-224,-76+0|gamma=3+313|omicron=4+291|nu=5+183|epsilon=6+289|nu=7+183]",
+  "lig_glyphs": [
+   "ge",
+   "on"
+  ]
+ },
+ {
+  "word": "γέγονεν,",
+  "on": "[ge=0+327|oxia=0@-195,-76+0|gamma=3+313|on=4+333|epsilon=6+289|nu=7+183|.notdef=8+600]",
+  "off": "[gamma=0+313|epsilon=1+289|oxia=1@-224,-76+0|gamma=3+313|omicron=4+291|nu=5+183|epsilon=6+289|nu=7+183|.notdef=8+600]",
+  "lig_glyphs": [
+   "ge",
+   "on"
+  ]
+ },
+ {
+  "word": "γενέσθαι,",
+  "on": "[ge=0+327|nu=2+183|epsilon=3+289|oxia=3@-224,-76+0|sigma=5+465|theta=6+381|alpha=7+438|iota=8+173|.notdef=9+600]",
+  "off": "[gamma=0+313|epsilon=1+289|nu=2+183|epsilon=3+289|oxia=3@-224,-76+0|sigma=5+465|theta=6+381|alpha=7+438|iota=8+173|.notdef=9+600]",
+  "lig_glyphs": [
+   "ge"
+  ]
+ },
+ {
+  "word": "γινώσκεις;",
+  "on": "[gamma=0+313|iota=1+173|nu=2+183|omega=3+416|oxia=3@-288,-76+0|sigma=5+465|kappa=6+310|eis=7+450|.notdef=10+600]",
+  "off": "[gamma=0+313|iota=1+173|nu=2+183|omega=3+416|oxia=3@-288,-76+0|sigma=5+465|kappa=6+310|epsilon=7+289|iota=8+173|sigma.final=9+279|.notdef=10+600]",
+  "lig_glyphs": [
+   "eis"
+  ]
+ },
+ {
+  "word": "δεκάτη.",
+  "on": "[de=0+334|kappa=2+310|alpha=3+438|oxia=3@-299,-76+0|th=5+497|.notdef=7+600]",
+  "off": "[delta=0+279|epsilon=1+289|kappa=2+310|alpha=3+438|oxia=3@-299,-76+0|tau=5+306|eta=6+307|.notdef=7+600]",
+  "lig_glyphs": [
+   "de",
+   "th"
+  ]
+ },
+ {
+  "word": "δόλος",
+  "on": "[delta=0+279|omicron=1+291|oxia=1@-225,-76+0|lambda=3+334|os=4+442]",
+  "off": "[delta=0+279|omicron=1+291|oxia=1@-225,-76+0|lambda=3+334|omicron=4+291|sigma.final=5+279]",
+  "lig_glyphs": [
+   "os"
+  ]
+ },
+ {
+  "word": "δὲ",
+  "on": "[de=0+334|varia=0@-197,-76+0]",
+  "off": "[delta=0+279|epsilon=1+289|varia=1@-242,-76+0]",
+  "lig_glyphs": [
+   "de"
+  ]
+ },
+ {
+  "word": "δῶμεν",
+  "on": "[delta=0+279|omega=1+416|perispomeni=1@-288,-86+0|men=3+422]",
+  "off": "[delta=0+279|omega=1+416|perispomeni=1@-288,-86+0|mu=3+490|epsilon=4+289|nu=5+183]",
+  "lig_glyphs": [
+   "men"
+  ]
+ },
+ {
+  "word": "εἰ",
+  "on": "[ei=0+320|psili=0@-279,-88+0]",
+  "off": "[epsilon=0+289|iota=1+173|psili=1@-157,-88+0]",
+  "lig_glyphs": [
+   "ei"
+  ]
+ },
+ {
+  "word": "εἰμί.",
+  "on": "[ei=0+320|psili=0@-279,-88+0|mu=3+490|iota=4+173|oxia=4@-167,-76+0|.notdef=6+600]",
+  "off": "[epsilon=0+289|iota=1+173|psili=1@-157,-88+0|mu=3+490|iota=4+173|oxia=4@-167,-76+0|.notdef=6+600]",
+  "lig_glyphs": [
+   "ei"
+  ]
+ },
+ {
+  "word": "εἰμὶ",
+  "on": "[ei=0+320|psili=0@-279,-88+0|mu=3+490|iota=4+173|varia=4@-185,-76+0]",
+  "off": "[epsilon=0+289|iota=1+173|psili=1@-157,-88+0|mu=3+490|iota=4+173|varia=4@-185,-76+0]",
+  "lig_glyphs": [
+   "ei"
+  ]
+ },
+ {
+  "word": "εἰπών",
+  "on": "[ei=0+320|psili=0@-279,-88+0|pi=3+446|omega=4+416|oxia=4@-288,-76+0|nu=6+183]",
+  "off": "[epsilon=0+289|iota=1+173|psili=1@-157,-88+0|pi=3+446|omega=4+416|oxia=4@-288,-76+0|nu=6+183]",
+  "lig_glyphs": [
+   "ei"
+  ]
+ },
+ {
+  "word": "εἰς",
+  "on": "[eis=0+450|psili=0@-415,-88+0]",
+  "off": "[epsilon=0+289|iota=1+173|psili=1@-157,-88+0|sigma.final=3+279]",
+  "lig_glyphs": [
+   "eis"
+  ]
+ },
+ {
+  "word": "εἶ",
+  "on": "[ei=0+320|psili=0@-279,-88+0|perispomeni=0@-249,2+0]",
+  "off": "[epsilon=0+289|iota=1+173|psili=1@-157,-88+0|perispomeni=1@-127,2+0]",
+  "lig_glyphs": [
+   "ei"
+  ]
+ },
+ {
+  "word": "εἶ;",
+  "on": "[ei=0+320|psili=0@-279,-88+0|perispomeni=0@-249,2+0|.notdef=4+600]",
+  "off": "[epsilon=0+289|iota=1+173|psili=1@-157,-88+0|perispomeni=1@-127,2+0|.notdef=4+600]",
+  "lig_glyphs": [
+   "ei"
+  ]
+ },
+ {
+  "word": "εἶδαν",
+  "on": "[ei=0+320|psili=0@-279,-88+0|perispomeni=0@-249,2+0|delta=4+279|alpha=5+438|nu=6+183]",
+  "off": "[epsilon=0+289|iota=1+173|psili=1@-157,-88+0|perispomeni=1@-127,2+0|delta=4+279|alpha=5+438|nu=6+183]",
+  "lig_glyphs": [
+   "ei"
+  ]
+ },
+ {
+  "word": "εἶδεν",
+  "on": "[ei=0+320|psili=0@-279,-88+0|perispomeni=0@-249,2+0|de=4+334|nu=6+183]",
+  "off": "[epsilon=0+289|iota=1+173|psili=1@-157,-88+0|perispomeni=1@-127,2+0|delta=4+279|epsilon=5+289|nu=6+183]",
+  "lig_glyphs": [
+   "ei",
+   "de"
+  ]
+ },
+ {
+  "word": "εἶδόν",
+  "on": "[ei=0+320|psili=0@-279,-88+0|perispomeni=0@-249,2+0|delta=4+279|on=5+333|oxia=5@-293,-76+0]",
+  "off": "[epsilon=0+289|iota=1+173|psili=1@-157,-88+0|perispomeni=1@-127,2+0|delta=4+279|omicron=5+291|oxia=5@-225,-76+0|nu=7+183]",
+  "lig_glyphs": [
+   "ei",
+   "on"
+  ]
+ },
+ {
+  "word": "εἶναι;",
+  "on": "[ei=0+320|psili=0@-279,-88+0|perispomeni=0@-249,2+0|nu=4+183|alpha=5+438|iota=6+173|.notdef=7+600]",
+  "off": "[epsilon=0+289|iota=1+173|psili=1@-157,-88+0|perispomeni=1@-127,2+0|nu=4+183|alpha=5+438|iota=6+173|.notdef=7+600]",
+  "lig_glyphs": [
+   "ei"
+  ]
+ },
+ {
+  "word": "εἶπαν",
+  "on": "[ei=0+320|psili=0@-279,-88+0|perispomeni=0@-249,2+0|pi=4+446|alpha=5+438|nu=6+183]",
+  "off": "[epsilon=0+289|iota=1+173|psili=1@-157,-88+0|perispomeni=1@-127,2+0|pi=4+446|alpha=5+438|nu=6+183]",
+  "lig_glyphs": [
+   "ei"
+  ]
+ },
+ {
+  "word": "εἶπεν",
+  "on": "[ei=0+320|psili=0@-279,-88+0|perispomeni=0@-249,2+0|pi=4+446|epsilon=5+289|nu=6+183]",
+  "off": "[epsilon=0+289|iota=1+173|psili=1@-157,-88+0|perispomeni=1@-127,2+0|pi=4+446|epsilon=5+289|nu=6+183]",
+  "lig_glyphs": [
+   "ei"
+  ]
+ },
+ {
+  "word": "εἶπον",
+  "on": "[ei=0+320|psili=0@-279,-88+0|perispomeni=0@-249,2+0|pi=4+446|on=5+333]",
+  "off": "[epsilon=0+289|iota=1+173|psili=1@-157,-88+0|perispomeni=1@-127,2+0|pi=4+446|omicron=5+291|nu=6+183]",
+  "lig_glyphs": [
+   "ei",
+   "on"
+  ]
+ },
+ {
+  "word": "εἶπόν",
+  "on": "[ei=0+320|psili=0@-279,-88+0|perispomeni=0@-249,2+0|pi=4+446|on=5+333|oxia=5@-293,-76+0]",
+  "off": "[epsilon=0+289|iota=1+173|psili=1@-157,-88+0|perispomeni=1@-127,2+0|pi=4+446|omicron=5+291|oxia=5@-225,-76+0|nu=7+183]",
+  "lig_glyphs": [
+   "ei",
+   "on"
+  ]
+ },
+ {
+  "word": "εἷς",
+  "on": "[eis=0+450|dasia=0@-415,-88+0|perispomeni=0@-405,2+0]",
+  "off": "[epsilon=0+289|iota=1+173|dasia=1@-157,-88+0|perispomeni=1@-147,2+0|sigma.final=4+279]",
+  "lig_glyphs": [
+   "eis"
+  ]
+ },
+ {
+  "word": "εὑρήκαμεν,",
+  "on": "[eu=0+503|dasia=0@-425,-88+0|rho=3+338|eta=4+307|oxia=4@-234,-76+0|kappa=6+310|alpha=7+438|men=8+422|.notdef=11+600]",
+  "off": "[epsilon=0+289|upsilon=1+347|dasia=1@-244,-88+0|rho=3+338|eta=4+307|oxia=4@-234,-76+0|kappa=6+310|alpha=7+438|mu=8+490|epsilon=9+289|nu=10+183|.notdef=11+600]",
+  "lig_glyphs": [
+   "eu",
+   "men"
+  ]
+ },
+ {
+  "word": "εὑρίσκει",
+  "on": "[eu=0+503|dasia=0@-425,-88+0|rho=3+338|iota=4+173|oxia=4@-167,-76+0|sigma=6+465|kappa=7+310|ei=8+320]",
+  "off": "[epsilon=0+289|upsilon=1+347|dasia=1@-244,-88+0|rho=3+338|iota=4+173|oxia=4@-167,-76+0|sigma=6+465|kappa=7+310|epsilon=8+289|iota=9+173]",
+  "lig_glyphs": [
+   "eu",
+   "ei"
+  ]
+ },
+ {
+  "word": "ζητεῖτε;",
+  "on": "[zeta=0+334|eta=1+307|tau=2+306|ei=3+320|perispomeni=3@-289,-86+0|tau=6+306|epsilon=7+289|.notdef=8+600]",
+  "off": "[zeta=0+334|eta=1+307|tau=2+306|epsilon=3+289|iota=4+173|perispomeni=4@-167,-86+0|tau=6+306|epsilon=7+289|.notdef=8+600]",
+  "lig_glyphs": [
+   "ei"
+  ]
+ },
+ {
+  "word": "θεασάμενος",
+  "on": "[theta=0+381|epsilon=1+289|alpha=2+438|sigma=3+465|alpha=4+438|oxia=4@-299,-76+0|men=6+422|os=9+442]",
+  "off": "[theta=0+381|epsilon=1+289|alpha=2+438|sigma=3+465|alpha=4+438|oxia=4@-299,-76+0|mu=6+490|epsilon=7+289|nu=8+183|omicron=9+291|sigma.final=10+279]",
+  "lig_glyphs": [
+   "men",
+   "os"
+  ]
+ },
+ {
+  "word": "θελήματος",
+  "on": "[theta=0+381|epsilon=1+289|lambda=2+334|eta=3+307|oxia=3@-234,-76+0|mu=5+490|alpha=6+438|tau=7+306|os=8+442]",
+  "off": "[theta=0+381|epsilon=1+289|lambda=2+334|eta=3+307|oxia=3@-234,-76+0|mu=5+490|alpha=6+438|tau=7+306|omicron=8+291|sigma.final=9+279]",
+  "lig_glyphs": [
+   "os"
+  ]
+ },
+ {
+  "word": "θεοῦ",
+  "on": "[theta=0+381|epsilon=1+289|ou=2+476|perispomeni=2@-420,-86+0]",
+  "off": "[theta=0+381|epsilon=1+289|omicron=2+291|upsilon=3+347|perispomeni=3@-254,-86+0]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "θεοῦ,",
+  "on": "[theta=0+381|epsilon=1+289|ou=2+476|perispomeni=2@-420,-86+0|.notdef=5+600]",
+  "off": "[theta=0+381|epsilon=1+289|omicron=2+291|upsilon=3+347|perispomeni=3@-254,-86+0|.notdef=5+600]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "θεοῦ.",
+  "on": "[theta=0+381|epsilon=1+289|ou=2+476|perispomeni=2@-420,-86+0|.notdef=5+600]",
+  "off": "[theta=0+381|epsilon=1+289|omicron=2+291|upsilon=3+347|perispomeni=3@-254,-86+0|.notdef=5+600]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "θεόν,",
+  "on": "[theta=0+381|epsilon=1+289|on=2+333|oxia=2@-293,-76+0|.notdef=5+600]",
+  "off": "[theta=0+381|epsilon=1+289|omicron=2+291|oxia=2@-225,-76+0|nu=4+183|.notdef=5+600]",
+  "lig_glyphs": [
+   "on"
+  ]
+ },
+ {
+  "word": "θεόν.",
+  "on": "[theta=0+381|epsilon=1+289|on=2+333|oxia=2@-293,-76+0|.notdef=5+600]",
+  "off": "[theta=0+381|epsilon=1+289|omicron=2+291|oxia=2@-225,-76+0|nu=4+183|.notdef=5+600]",
+  "lig_glyphs": [
+   "on"
+  ]
+ },
+ {
+  "word": "θεὸν",
+  "on": "[theta=0+381|epsilon=1+289|on=2+333|varia=2@-311,-76+0]",
+  "off": "[theta=0+381|epsilon=1+289|omicron=2+291|varia=2@-243,-76+0|nu=4+183]",
+  "lig_glyphs": [
+   "on"
+  ]
+ },
+ {
+  "word": "θεὸς",
+  "on": "[theta=0+381|epsilon=1+289|os=2+442|varia=2@-390,-76+0]",
+  "off": "[theta=0+381|epsilon=1+289|omicron=2+291|varia=2@-243,-76+0|sigma.final=4+279]",
+  "lig_glyphs": [
+   "os"
+  ]
+ },
+ {
+  "word": "κέκραγεν",
+  "on": "[kappa=0+310|epsilon=1+289|oxia=1@-224,-76+0|kappa=3+310|rho=4+338|alpha=5+438|ge=6+327|nu=8+183]",
+  "off": "[kappa=0+310|epsilon=1+289|oxia=1@-224,-76+0|kappa=3+310|rho=4+338|alpha=5+438|gamma=6+313|epsilon=7+289|nu=8+183]",
+  "lig_glyphs": [
+   "ge"
+  ]
+ },
+ {
+  "word": "καταβαίνοντας",
+  "on": "[kappa=0+310|alpha=1+438|tau=2+306|alpha=3+438|beta=4+538|alpha=5+438|iota=6+173|oxia=6@-167,-76+0|nu=8+183|on=9+333|tau=11+306|alpha=12+438|sigma.final=13+279]",
+  "off": "[kappa=0+310|alpha=1+438|tau=2+306|alpha=3+438|beta=4+538|alpha=5+438|iota=6+173|oxia=6@-167,-76+0|nu=8+183|omicron=9+291|nu=10+183|tau=11+306|alpha=12+438|sigma.final=13+279]",
+  "lig_glyphs": [
+   "on"
+  ]
+ },
+ {
+  "word": "καταβαῖνον",
+  "on": "[kappa=0+310|alpha=1+438|tau=2+306|alpha=3+438|beta=4+538|alpha=5+438|iota=6+173|perispomeni=6@-167,-86+0|nu=8+183|on=9+333]",
+  "off": "[kappa=0+310|alpha=1+438|tau=2+306|alpha=3+438|beta=4+538|alpha=5+438|iota=6+173|perispomeni=6@-167,-86+0|nu=8+183|omicron=9+291|nu=10+183]",
+  "lig_glyphs": [
+   "on"
+  ]
+ },
+ {
+  "word": "καὶ",
+  "on": "[kai=0+755|varia=0@-277,-76+0]",
+  "off": "[kappa=0+310|alpha=1+438|iota=2+173|varia=2@-185,-76+0]",
+  "lig_glyphs": [
+   "kai"
+  ]
+ },
+ {
+  "word": "κόλπον",
+  "on": "[kappa=0+310|omicron=1+291|oxia=1@-225,-76+0|lambda=3+334|pi=4+446|on=5+333]",
+  "off": "[kappa=0+310|omicron=1+291|oxia=1@-225,-76+0|lambda=3+334|pi=4+446|omicron=5+291|nu=6+183]",
+  "lig_glyphs": [
+   "on"
+  ]
+ },
+ {
+  "word": "κόσμον.",
+  "on": "[kappa=0+310|omicron=1+291|oxia=1@-225,-76+0|sigma=3+465|mu=4+490|on=5+333|.notdef=7+600]",
+  "off": "[kappa=0+310|omicron=1+291|oxia=1@-225,-76+0|sigma=3+465|mu=4+490|omicron=5+291|nu=6+183|.notdef=7+600]",
+  "lig_glyphs": [
+   "on"
+  ]
+ },
+ {
+  "word": "κόσμος",
+  "on": "[kappa=0+310|omicron=1+291|oxia=1@-225,-76+0|sigma=3+465|mu=4+490|os=5+442]",
+  "off": "[kappa=0+310|omicron=1+291|oxia=1@-225,-76+0|sigma=3+465|mu=4+490|omicron=5+291|sigma.final=6+279]",
+  "lig_glyphs": [
+   "os"
+  ]
+ },
+ {
+  "word": "κόσμου.",
+  "on": "[kappa=0+310|omicron=1+291|oxia=1@-225,-76+0|sigma=3+465|mu=4+490|ou=5+476|.notdef=7+600]",
+  "off": "[kappa=0+310|omicron=1+291|oxia=1@-225,-76+0|sigma=3+465|mu=4+490|omicron=5+291|upsilon=6+347|.notdef=7+600]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "λέγει",
+  "on": "[lambda=0+334|epsilon=1+289|oxia=1@-224,-76+0|ge=3+327|iota=5+173]",
+  "off": "[lambda=0+334|epsilon=1+289|oxia=1@-224,-76+0|gamma=3+313|epsilon=4+289|iota=5+173]",
+  "lig_glyphs": [
+   "ge"
+  ]
+ },
+ {
+  "word": "λέγεις",
+  "on": "[lambda=0+334|epsilon=1+289|oxia=1@-224,-76+0|gamma=3+313|eis=4+450]",
+  "off": "[lambda=0+334|epsilon=1+289|oxia=1@-224,-76+0|gamma=3+313|epsilon=4+289|iota=5+173|sigma.final=6+279]",
+  "lig_glyphs": [
+   "eis"
+  ]
+ },
+ {
+  "word": "λέγεται",
+  "on": "[lambda=0+334|epsilon=1+289|oxia=1@-224,-76+0|ge=3+327|tau=5+306|alpha=6+438|iota=7+173]",
+  "off": "[lambda=0+334|epsilon=1+289|oxia=1@-224,-76+0|gamma=3+313|epsilon=4+289|tau=5+306|alpha=6+438|iota=7+173]",
+  "lig_glyphs": [
+   "ge"
+  ]
+ },
+ {
+  "word": "λαλοῦντος",
+  "on": "[lambda=0+334|alpha=1+438|lambda=2+334|ou=3+476|perispomeni=3@-420,-86+0|nu=6+183|tau=7+306|os=8+442]",
+  "off": "[lambda=0+334|alpha=1+438|lambda=2+334|omicron=3+291|upsilon=4+347|perispomeni=4@-254,-86+0|nu=6+183|tau=7+306|omicron=8+291|sigma.final=9+279]",
+  "lig_glyphs": [
+   "ou",
+   "os"
+  ]
+ },
+ {
+  "word": "λόγος",
+  "on": "[lambda=0+334|omicron=1+291|oxia=1@-225,-76+0|gamma=3+313|os=4+442]",
+  "off": "[lambda=0+334|omicron=1+291|oxia=1@-225,-76+0|gamma=3+313|omicron=4+291|sigma.final=5+279]",
+  "lig_glyphs": [
+   "os"
+  ]
+ },
+ {
+  "word": "λόγος,",
+  "on": "[lambda=0+334|omicron=1+291|oxia=1@-225,-76+0|gamma=3+313|os=4+442|.notdef=6+600]",
+  "off": "[lambda=0+334|omicron=1+291|oxia=1@-225,-76+0|gamma=3+313|omicron=4+291|sigma.final=5+279|.notdef=6+600]",
+  "lig_glyphs": [
+   "os"
+  ]
+ },
+ {
+  "word": "λόγος.",
+  "on": "[lambda=0+334|omicron=1+291|oxia=1@-225,-76+0|gamma=3+313|os=4+442|.notdef=6+600]",
+  "off": "[lambda=0+334|omicron=1+291|oxia=1@-225,-76+0|gamma=3+313|omicron=4+291|sigma.final=5+279|.notdef=6+600]",
+  "lig_glyphs": [
+   "os"
+  ]
+ },
+ {
+  "word": "μένει,",
+  "on": "[men=0+422|oxia=0@-276,-76+0|ei=4+320|.notdef=6+600]",
+  "off": "[mu=0+490|epsilon=1+289|oxia=1@-224,-76+0|nu=3+183|epsilon=4+289|iota=5+173|.notdef=6+600]",
+  "lig_glyphs": [
+   "men",
+   "ei"
+  ]
+ },
+ {
+  "word": "μένεις;",
+  "on": "[men=0+422|oxia=0@-276,-76+0|eis=4+450|.notdef=7+600]",
+  "off": "[mu=0+490|epsilon=1+289|oxia=1@-224,-76+0|nu=3+183|epsilon=4+289|iota=5+173|sigma.final=6+279|.notdef=7+600]",
+  "lig_glyphs": [
+   "men",
+   "eis"
+  ]
+ },
+ {
+  "word": "μένον",
+  "on": "[men=0+422|oxia=0@-276,-76+0|on=4+333]",
+  "off": "[mu=0+490|epsilon=1+289|oxia=1@-224,-76+0|nu=3+183|omicron=4+291|nu=5+183]",
+  "lig_glyphs": [
+   "men",
+   "on"
+  ]
+ },
+ {
+  "word": "μέσος",
+  "on": "[mu=0+490|epsilon=1+289|oxia=1@-224,-76+0|sigma=3+465|os=4+442]",
+  "off": "[mu=0+490|epsilon=1+289|oxia=1@-224,-76+0|sigma=3+465|omicron=4+291|sigma.final=5+279]",
+  "lig_glyphs": [
+   "os"
+  ]
+ },
+ {
+  "word": "μαθητῶν",
+  "on": "[mu=0+490|alpha=1+438|theta=2+381|eta=3+307|twn=4+728|perispomeni=4@-383,-86+0]",
+  "off": "[mu=0+490|alpha=1+438|theta=2+381|eta=3+307|tau=4+306|omega=5+416|perispomeni=5@-288,-86+0|nu=7+183]",
+  "lig_glyphs": [
+   "twn"
+  ]
+ },
+ {
+  "word": "μαρτυρεῖ",
+  "on": "[mu=0+490|alpha=1+438|rho=2+338|tau=3+306|upsilon=4+347|rho=5+338|ei=6+320|perispomeni=6@-289,-86+0]",
+  "off": "[mu=0+490|alpha=1+438|rho=2+338|tau=3+306|upsilon=4+347|rho=5+338|epsilon=6+289|iota=7+173|perispomeni=7@-167,-86+0]",
+  "lig_glyphs": [
+   "ei"
+  ]
+ },
+ {
+  "word": "μείζω",
+  "on": "[mu=0+490|ei=1+320|oxia=1@-289,-76+0|zeta=4+334|omega=5+416]",
+  "off": "[mu=0+490|epsilon=1+289|iota=2+173|oxia=2@-167,-76+0|zeta=4+334|omega=5+416]",
+  "lig_glyphs": [
+   "ei"
+  ]
+ },
+ {
+  "word": "μεθερμηνευόμενον",
+  "on": "[mu=0+490|epsilon=1+289|theta=2+381|epsilon=3+289|rho=4+338|mu=5+490|hn=6+245|eu=8+503|omicron=10+291|oxia=10@-225,-76+0|men=12+422|on=15+333]",
+  "off": "[mu=0+490|epsilon=1+289|theta=2+381|epsilon=3+289|rho=4+338|mu=5+490|eta=6+307|nu=7+183|epsilon=8+289|upsilon=9+347|omicron=10+291|oxia=10@-225,-76+0|mu=12+490|epsilon=13+289|nu=14+183|omicron=15+291|nu=16+183]",
+  "lig_glyphs": [
+   "hn",
+   "eu",
+   "men",
+   "on"
+  ]
+ },
+ {
+  "word": "μονογενοῦς",
+  "on": "[mu=0+490|on=1+333|omicron=3+291|ge=4+327|nu=6+183|ous=7+558|perispomeni=7@-344,-86+0]",
+  "off": "[mu=0+490|omicron=1+291|nu=2+183|omicron=3+291|gamma=4+313|epsilon=5+289|nu=6+183|omicron=7+291|upsilon=8+347|perispomeni=8@-254,-86+0|sigma.final=10+279]",
+  "lig_glyphs": [
+   "on",
+   "ge",
+   "ous"
+  ]
+ },
+ {
+  "word": "μονογενὴς",
+  "on": "[mu=0+490|on=1+333|omicron=3+291|ge=4+327|nu=6+183|eta=7+307|varia=7@-252,-76+0|sigma.final=9+279]",
+  "off": "[mu=0+490|omicron=1+291|nu=2+183|omicron=3+291|gamma=4+313|epsilon=5+289|nu=6+183|eta=7+307|varia=7@-252,-76+0|sigma.final=9+279]",
+  "lig_glyphs": [
+   "on",
+   "ge"
+  ]
+ },
+ {
+  "word": "μου",
+  "on": "[mu=0+490|ou=1+476]",
+  "off": "[mu=0+490|omicron=1+291|upsilon=2+347]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "νόμος",
+  "on": "[nu=0+183|omicron=1+291|oxia=1@-225,-76+0|mu=3+490|os=4+442]",
+  "off": "[nu=0+183|omicron=1+291|oxia=1@-225,-76+0|mu=3+490|omicron=4+291|sigma.final=5+279]",
+  "lig_glyphs": [
+   "os"
+  ]
+ },
+ {
+  "word": "οὐ",
+  "on": "[ou=0+476|psili=0@-410,-88+0]",
+  "off": "[omicron=0+291|upsilon=1+347|psili=1@-244,-88+0]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "οὐδεὶς",
+  "on": "[ou=0+476|psili=0@-410,-88+0|delta=3+279|eis=4+450|varia=4@-443,-76+0]",
+  "off": "[omicron=0+291|upsilon=1+347|psili=1@-244,-88+0|delta=3+279|epsilon=4+289|iota=5+173|varia=5@-185,-76+0|sigma.final=7+279]",
+  "lig_glyphs": [
+   "ou",
+   "eis"
+  ]
+ },
+ {
+  "word": "οὐδὲ",
+  "on": "[ou=0+476|psili=0@-410,-88+0|de=3+334|varia=3@-197,-76+0]",
+  "off": "[omicron=0+291|upsilon=1+347|psili=1@-244,-88+0|delta=3+279|epsilon=4+289|varia=4@-242,-76+0]",
+  "lig_glyphs": [
+   "ou",
+   "de"
+  ]
+ },
+ {
+  "word": "οὐκ",
+  "on": "[ou=0+476|psili=0@-410,-88+0|kappa=3+310]",
+  "off": "[omicron=0+291|upsilon=1+347|psili=1@-244,-88+0|kappa=3+310]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "οὐρανοῦ,",
+  "on": "[ou=0+476|psili=0@-410,-88+0|rho=3+338|alpha=4+438|nu=5+183|ou=6+476|perispomeni=6@-420,-86+0|.notdef=9+600]",
+  "off": "[omicron=0+291|upsilon=1+347|psili=1@-244,-88+0|rho=3+338|alpha=4+438|nu=5+183|omicron=6+291|upsilon=7+347|perispomeni=7@-254,-86+0|.notdef=9+600]",
+  "lig_glyphs": [
+   "ou",
+   "ou"
+  ]
+ },
+ {
+  "word": "οὐρανὸν",
+  "on": "[ou=0+476|psili=0@-410,-88+0|rho=3+338|alpha=4+438|nu=5+183|on=6+333|varia=6@-311,-76+0]",
+  "off": "[omicron=0+291|upsilon=1+347|psili=1@-244,-88+0|rho=3+338|alpha=4+438|nu=5+183|omicron=6+291|varia=6@-243,-76+0|nu=8+183]",
+  "lig_glyphs": [
+   "ou",
+   "on"
+  ]
+ },
+ {
+  "word": "οὖν",
+  "on": "[ou=0+476|psili=0@-410,-88+0|perispomeni=0@-380,2+0|nu=4+183]",
+  "off": "[omicron=0+291|upsilon=1+347|psili=1@-244,-88+0|perispomeni=1@-214,2+0|nu=4+183]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "οὖν;",
+  "on": "[ou=0+476|psili=0@-410,-88+0|perispomeni=0@-380,2+0|nu=4+183|.notdef=5+600]",
+  "off": "[omicron=0+291|upsilon=1+347|psili=1@-244,-88+0|perispomeni=1@-214,2+0|nu=4+183|.notdef=5+600]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "οὗ",
+  "on": "[ou=0+476|dasia=0@-410,-88+0|perispomeni=0@-400,2+0]",
+  "off": "[omicron=0+291|upsilon=1+347|dasia=1@-244,-88+0|perispomeni=1@-234,2+0]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "οὗτος",
+  "on": "[ou=0+476|dasia=0@-410,-88+0|perispomeni=0@-400,2+0|tau=4+306|os=5+442]",
+  "off": "[omicron=0+291|upsilon=1+347|dasia=1@-244,-88+0|perispomeni=1@-234,2+0|tau=4+306|omicron=5+291|sigma.final=6+279]",
+  "lig_glyphs": [
+   "ou",
+   "os"
+  ]
+ },
+ {
+  "word": "οὗτός",
+  "on": "[ou=0+476|dasia=0@-410,-88+0|perispomeni=0@-400,2+0|tau=4+306|os=5+442|oxia=5@-372,-76+0]",
+  "off": "[omicron=0+291|upsilon=1+347|dasia=1@-244,-88+0|perispomeni=1@-234,2+0|tau=4+306|omicron=5+291|oxia=5@-225,-76+0|sigma.final=7+279]",
+  "lig_glyphs": [
+   "ou",
+   "os"
+  ]
+ },
+ {
+  "word": "παρέλαβον.",
+  "on": "[pi=0+446|alpha=1+438|rho=2+338|epsilon=3+289|oxia=3@-224,-76+0|lambda=5+334|alpha=6+438|beta=7+538|on=8+333|.notdef=10+600]",
+  "off": "[pi=0+446|alpha=1+438|rho=2+338|epsilon=3+289|oxia=3@-224,-76+0|lambda=5+334|alpha=6+438|beta=7+538|omicron=8+291|nu=9+183|.notdef=10+600]",
+  "lig_glyphs": [
+   "on"
+  ]
+ },
+ {
+  "word": "πατρός,",
+  "on": "[pi=0+446|alpha=1+438|tau=2+306|rho=3+338|os=4+442|oxia=4@-372,-76+0|.notdef=7+600]",
+  "off": "[pi=0+446|alpha=1+438|tau=2+306|rho=3+338|omicron=4+291|oxia=4@-225,-76+0|sigma.final=6+279|.notdef=7+600]",
+  "lig_glyphs": [
+   "os"
+  ]
+ },
+ {
+  "word": "πατρὸς",
+  "on": "[pi=0+446|alpha=1+438|tau=2+306|rho=3+338|os=4+442|varia=4@-390,-76+0]",
+  "off": "[pi=0+446|alpha=1+438|tau=2+306|rho=3+338|omicron=4+291|varia=4@-243,-76+0|sigma.final=6+279]",
+  "lig_glyphs": [
+   "os"
+  ]
+ },
+ {
+  "word": "περιπατοῦντι",
+  "on": "[peri=0+1293|pi=4+446|alpha=5+438|tau=6+306|ou=7+476|perispomeni=7@-420,-86+0|nu=10+183|tau=11+306|iota=12+173]",
+  "off": "[pi=0+446|epsilon=1+289|rho=2+338|iota=3+173|pi=4+446|alpha=5+438|tau=6+306|omicron=7+291|upsilon=8+347|perispomeni=8@-254,-86+0|nu=10+183|tau=11+306|iota=12+173]",
+  "lig_glyphs": [
+   "peri",
+   "ou"
+  ]
+ },
+ {
+  "word": "περιστερὰν",
+  "on": "[peri=0+1293|st=4+667|epsilon=6+289|rho=7+338|alpha=8+438|varia=8@-317,-76+0|nu=10+183]",
+  "off": "[pi=0+446|epsilon=1+289|rho=2+338|iota=3+173|sigma=4+465|tau=5+306|epsilon=6+289|rho=7+338|alpha=8+438|varia=8@-317,-76+0|nu=10+183]",
+  "lig_glyphs": [
+   "peri",
+   "st"
+  ]
+ },
+ {
+  "word": "περὶ",
+  "on": "[peri=0+1293|varia=0@-293,-76+0]",
+  "off": "[pi=0+446|epsilon=1+289|rho=2+338|iota=3+173|varia=3@-185,-76+0]",
+  "lig_glyphs": [
+   "peri"
+  ]
+ },
+ {
+  "word": "πιστεύεις;",
+  "on": "[pi=0+446|iota=1+173|st=2+667|eu=4+503|oxia=4@-435,-76+0|eis=7+450|.notdef=10+600]",
+  "off": "[pi=0+446|iota=1+173|sigma=2+465|tau=3+306|epsilon=4+289|upsilon=5+347|oxia=5@-254,-76+0|epsilon=7+289|iota=8+173|sigma.final=9+279|.notdef=10+600]",
+  "lig_glyphs": [
+   "st",
+   "eu",
+   "eis"
+  ]
+ },
+ {
+  "word": "πιστεύουσιν",
+  "on": "[pi=0+446|iota=1+173|st=2+667|eu=4+503|oxia=4@-435,-76+0|ou=7+476|sigma=9+465|iota=10+173|nu=11+183]",
+  "off": "[pi=0+446|iota=1+173|sigma=2+465|tau=3+306|epsilon=4+289|upsilon=5+347|oxia=5@-254,-76+0|omicron=7+291|upsilon=8+347|sigma=9+465|iota=10+173|nu=11+183]",
+  "lig_glyphs": [
+   "st",
+   "eu",
+   "ou"
+  ]
+ },
+ {
+  "word": "πιστεύσωσιν",
+  "on": "[pi=0+446|iota=1+173|st=2+667|eu=4+503|oxia=4@-435,-76+0|sigma=7+465|omega=8+416|sigma=9+465|iota=10+173|nu=11+183]",
+  "off": "[pi=0+446|iota=1+173|sigma=2+465|tau=3+306|epsilon=4+289|upsilon=5+347|oxia=5@-254,-76+0|sigma=7+465|omega=8+416|sigma=9+465|iota=10+173|nu=11+183]",
+  "lig_glyphs": [
+   "st",
+   "eu"
+  ]
+ },
+ {
+  "word": "πληρώματος",
+  "on": "[pi=0+446|lambda=1+334|eta=2+307|rho=3+338|omega=4+416|oxia=4@-288,-76+0|mu=6+490|alpha=7+438|tau=8+306|os=9+442]",
+  "off": "[pi=0+446|lambda=1+334|eta=2+307|rho=3+338|omega=4+416|oxia=4@-288,-76+0|mu=6+490|alpha=7+438|tau=8+306|omicron=9+291|sigma.final=10+279]",
+  "lig_glyphs": [
+   "os"
+  ]
+ },
+ {
+  "word": "πνεύματι",
+  "on": "[pi=0+446|nu=1+183|eu=2+503|oxia=2@-435,-76+0|mu=5+490|alpha=6+438|tau=7+306|iota=8+173]",
+  "off": "[pi=0+446|nu=1+183|epsilon=2+289|upsilon=3+347|oxia=3@-254,-76+0|mu=5+490|alpha=6+438|tau=7+306|iota=8+173]",
+  "lig_glyphs": [
+   "eu"
+  ]
+ },
+ {
+  "word": "πνεῦμα",
+  "on": "[pi=0+446|nu=1+183|eu=2+503|perispomeni=2@-435,-86+0|mu=5+490|alpha=6+438]",
+  "off": "[pi=0+446|nu=1+183|epsilon=2+289|upsilon=3+347|perispomeni=3@-254,-86+0|mu=5+490|alpha=6+438]",
+  "lig_glyphs": [
+   "eu"
+  ]
+ },
+ {
+  "word": "ποῦ",
+  "on": "[pi=0+446|ou=1+476|perispomeni=1@-420,-86+0]",
+  "off": "[pi=0+446|omicron=1+291|upsilon=2+347|perispomeni=2@-254,-86+0]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "προφήτης",
+  "on": "[pr=0+708|omicron=2+291|phi=3+558|eta=4+307|oxia=4@-234,-76+0|tes=6+531]",
+  "off": "[pi=0+446|rho=1+338|omicron=2+291|phi=3+558|eta=4+307|oxia=4@-234,-76+0|tau=6+306|eta=7+307|sigma.final=8+279]",
+  "lig_glyphs": [
+   "pr",
+   "tes"
+  ]
+ },
+ {
+  "word": "προφήτης.",
+  "on": "[pr=0+708|omicron=2+291|phi=3+558|eta=4+307|oxia=4@-234,-76+0|tes=6+531|.notdef=9+600]",
+  "off": "[pi=0+446|rho=1+338|omicron=2+291|phi=3+558|eta=4+307|oxia=4@-234,-76+0|tau=6+306|eta=7+307|sigma.final=8+279|.notdef=9+600]",
+  "lig_glyphs": [
+   "pr",
+   "tes"
+  ]
+ },
+ {
+  "word": "προφήτης;",
+  "on": "[pr=0+708|omicron=2+291|phi=3+558|eta=4+307|oxia=4@-234,-76+0|tes=6+531|.notdef=9+600]",
+  "off": "[pi=0+446|rho=1+338|omicron=2+291|phi=3+558|eta=4+307|oxia=4@-234,-76+0|tau=6+306|eta=7+307|sigma.final=8+279|.notdef=9+600]",
+  "lig_glyphs": [
+   "pr",
+   "tes"
+  ]
+ },
+ {
+  "word": "προφῆται",
+  "on": "[pr=0+708|omicron=2+291|phi=3+558|eta=4+307|perispomeni=4@-234,-86+0|tau=6+306|alpha=7+438|iota=8+173]",
+  "off": "[pi=0+446|rho=1+338|omicron=2+291|phi=3+558|eta=4+307|perispomeni=4@-234,-86+0|tau=6+306|alpha=7+438|iota=8+173]",
+  "lig_glyphs": [
+   "pr"
+  ]
+ },
+ {
+  "word": "πρὸς",
+  "on": "[pr=0+708|os=2+442|varia=2@-390,-76+0]",
+  "off": "[pi=0+446|rho=1+338|omicron=2+291|varia=2@-243,-76+0|sigma.final=4+279]",
+  "lig_glyphs": [
+   "pr",
+   "os"
+  ]
+ },
+ {
+  "word": "πρῶτον",
+  "on": "[pr=0+708|omega=2+416|perispomeni=2@-288,-86+0|ton=4+728]",
+  "off": "[pi=0+446|rho=1+338|omega=2+416|perispomeni=2@-288,-86+0|tau=4+306|omicron=5+291|nu=6+183]",
+  "lig_glyphs": [
+   "pr",
+   "ton"
+  ]
+ },
+ {
+  "word": "πρῶτός",
+  "on": "[pr=0+708|omega=2+416|perispomeni=2@-288,-86+0|tau=4+306|os=5+442|oxia=5@-372,-76+0]",
+  "off": "[pi=0+446|rho=1+338|omega=2+416|perispomeni=2@-288,-86+0|tau=4+306|omicron=5+291|oxia=5@-225,-76+0|sigma.final=7+279]",
+  "lig_glyphs": [
+   "pr",
+   "os"
+  ]
+ },
+ {
+  "word": "σαρκὸς",
+  "on": "[sigma=0+465|alpha=1+438|rho=2+338|kappa=3+310|os=4+442|varia=4@-390,-76+0]",
+  "off": "[sigma=0+465|alpha=1+438|rho=2+338|kappa=3+310|omicron=4+291|varia=4@-243,-76+0|sigma.final=6+279]",
+  "lig_glyphs": [
+   "os"
+  ]
+ },
+ {
+  "word": "σεαυτοῦ;",
+  "on": "[sigma=0+465|epsilon=1+289|au=2+620|tau=4+306|ou=5+476|perispomeni=5@-420,-86+0|.notdef=8+600]",
+  "off": "[sigma=0+465|epsilon=1+289|alpha=2+438|upsilon=3+347|tau=4+306|omicron=5+291|upsilon=6+347|perispomeni=6@-254,-86+0|.notdef=8+600]",
+  "lig_glyphs": [
+   "au",
+   "ou"
+  ]
+ },
+ {
+  "word": "στήκει",
+  "on": "[sigma=0+465|th=1+497|oxia=1@-221,-76+0|kappa=4+310|ei=5+320]",
+  "off": "[sigma=0+465|tau=1+306|eta=2+307|oxia=2@-234,-76+0|kappa=4+310|epsilon=5+289|iota=6+173]",
+  "lig_glyphs": [
+   "th",
+   "ei"
+  ]
+ },
+ {
+  "word": "στραφεὶς",
+  "on": "[st=0+667|rho=2+338|alpha=3+438|phi=4+558|eis=5+450|varia=5@-443,-76+0]",
+  "off": "[sigma=0+465|tau=1+306|rho=2+338|alpha=3+438|phi=4+558|epsilon=5+289|iota=6+173|varia=6@-185,-76+0|sigma.final=8+279]",
+  "lig_glyphs": [
+   "st",
+   "eis"
+  ]
+ },
+ {
+  "word": "συκῆν",
+  "on": "[sigma=0+465|upsilon=1+347|kappa=2+310|hn=3+245|perispomeni=3@-235,-86+0]",
+  "off": "[sigma=0+465|upsilon=1+347|kappa=2+310|eta=3+307|perispomeni=3@-234,-86+0|nu=5+183]",
+  "lig_glyphs": [
+   "hn"
+  ]
+ },
+ {
+  "word": "τούτων",
+  "on": "[tau=0+306|ou=1+476|oxia=1@-420,-76+0|twn=4+728]",
+  "off": "[tau=0+306|omicron=1+291|upsilon=2+347|oxia=2@-254,-76+0|tau=4+306|omega=5+416|nu=6+183]",
+  "lig_glyphs": [
+   "ou",
+   "twn"
+  ]
+ },
+ {
+  "word": "τοὺς",
+  "on": "[tau=0+306|ous=1+558|varia=1@-362,-76+0]",
+  "off": "[tau=0+306|omicron=1+291|upsilon=2+347|varia=2@-272,-76+0|sigma.final=4+279]",
+  "lig_glyphs": [
+   "ous"
+  ]
+ },
+ {
+  "word": "τοῦ",
+  "on": "[tau=0+306|ou=1+476|perispomeni=1@-420,-86+0]",
+  "off": "[tau=0+306|omicron=1+291|upsilon=2+347|perispomeni=2@-254,-86+0]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "τοῦτο",
+  "on": "[tau=0+306|ou=1+476|perispomeni=1@-420,-86+0|tau=4+306|omicron=5+291]",
+  "off": "[tau=0+306|omicron=1+291|upsilon=2+347|perispomeni=2@-254,-86+0|tau=4+306|omicron=5+291]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "τὴν",
+  "on": "[th=0+497|varia=0@-239,-76+0|nu=3+183]",
+  "off": "[tau=0+306|eta=1+307|varia=1@-252,-76+0|nu=3+183]",
+  "lig_glyphs": [
+   "th"
+  ]
+ },
+ {
+  "word": "τὸν",
+  "on": "[ton=0+728|varia=0@-441,-76+0]",
+  "off": "[tau=0+306|omicron=1+291|varia=1@-243,-76+0|nu=3+183]",
+  "lig_glyphs": [
+   "ton"
+  ]
+ },
+ {
+  "word": "τῆς",
+  "on": "[tes=0+531|perispomeni=0@-356,-86+0]",
+  "off": "[tau=0+306|eta=1+307|perispomeni=1@-234,-86+0|sigma.final=3+279]",
+  "lig_glyphs": [
+   "tes"
+  ]
+ },
+ {
+  "word": "τῇ",
+  "on": "[th=0+497|perispomeni=0@-221,-86+0|iota.sub=0+0]",
+  "off": "[tau=0+306|eta=1+307|perispomeni=1@-234,-86+0|iota.sub=1@-204,-10+0]",
+  "lig_glyphs": [
+   "th"
+  ]
+ },
+ {
+  "word": "τῶν",
+  "on": "[twn=0+728|perispomeni=0@-383,-86+0]",
+  "off": "[tau=0+306|omega=1+416|perispomeni=1@-288,-86+0|nu=3+183]",
+  "lig_glyphs": [
+   "twn"
+  ]
+ },
+ {
+  "word": "υἱὸν",
+  "on": "[upsilon=0+347|iota=1+173|dasia=1@-157,-88+0|on=3+333|varia=3@-311,-76+0]",
+  "off": "[upsilon=0+347|iota=1+173|dasia=1@-157,-88+0|omicron=3+291|varia=3@-243,-76+0|nu=5+183]",
+  "lig_glyphs": [
+   "on"
+  ]
+ },
+ {
+  "word": "υἱὸς",
+  "on": "[upsilon=0+347|iota=1+173|dasia=1@-157,-88+0|os=3+442|varia=3@-390,-76+0]",
+  "off": "[upsilon=0+347|iota=1+173|dasia=1@-157,-88+0|omicron=3+291|varia=3@-243,-76+0|sigma.final=5+279]",
+  "lig_glyphs": [
+   "os"
+  ]
+ },
+ {
+  "word": "φαίνει,",
+  "on": "[phi=0+558|alpha=1+438|iota=2+173|oxia=2@-167,-76+0|nu=4+183|ei=5+320|.notdef=7+600]",
+  "off": "[phi=0+558|alpha=1+438|iota=2+173|oxia=2@-167,-76+0|nu=4+183|epsilon=5+289|iota=6+173|.notdef=7+600]",
+  "lig_glyphs": [
+   "ei"
+  ]
+ },
+ {
+  "word": "φωτίζει",
+  "on": "[phi=0+558|omega=1+416|tau=2+306|iota=3+173|oxia=3@-167,-76+0|zeta=5+334|ei=6+320]",
+  "off": "[phi=0+558|omega=1+416|tau=2+306|iota=3+173|oxia=3@-167,-76+0|zeta=5+334|epsilon=6+289|iota=7+173]",
+  "lig_glyphs": [
+   "ei"
+  ]
+ },
+ {
+  "word": "φωτός,",
+  "on": "[phi=0+558|omega=1+416|tau=2+306|os=3+442|oxia=3@-372,-76+0|.notdef=6+600]",
+  "off": "[phi=0+558|omega=1+416|tau=2+306|omicron=3+291|oxia=3@-225,-76+0|sigma.final=5+279|.notdef=6+600]",
+  "lig_glyphs": [
+   "os"
+  ]
+ },
+ {
+  "word": "φωτός.",
+  "on": "[phi=0+558|omega=1+416|tau=2+306|os=3+442|oxia=3@-372,-76+0|.notdef=6+600]",
+  "off": "[phi=0+558|omega=1+416|tau=2+306|omicron=3+291|oxia=3@-225,-76+0|sigma.final=5+279|.notdef=6+600]",
+  "lig_glyphs": [
+   "os"
+  ]
+ },
+ {
+  "word": "χάριτος",
+  "on": "[chi=0+470|alpha=1+438|oxia=1@-299,-76+0|rho=3+338|iota=4+173|tau=5+306|os=6+442]",
+  "off": "[chi=0+470|alpha=1+438|oxia=1@-299,-76+0|rho=3+338|iota=4+173|tau=5+306|omicron=6+291|sigma.final=7+279]",
+  "lig_glyphs": [
+   "os"
+  ]
+ },
+ {
+  "word": "χάριτος·",
+  "on": "[chi=0+470|alpha=1+438|oxia=1@-299,-76+0|rho=3+338|iota=4+173|tau=5+306|os=6+442|.notdef=8+600]",
+  "off": "[chi=0+470|alpha=1+438|oxia=1@-299,-76+0|rho=3+338|iota=4+173|tau=5+306|omicron=6+291|sigma.final=7+279|.notdef=8+600]",
+  "lig_glyphs": [
+   "os"
+  ]
+ },
+ {
+  "word": "χριστός.",
+  "on": "[chi=0+470|rho=1+338|iota=2+173|st=3+667|os=5+442|oxia=5@-372,-76+0|.notdef=8+600]",
+  "off": "[chi=0+470|rho=1+338|iota=2+173|sigma=3+465|tau=4+306|omicron=5+291|oxia=5@-225,-76+0|sigma.final=7+279|.notdef=8+600]",
+  "lig_glyphs": [
+   "st",
+   "os"
+  ]
+ },
+ {
+  "word": "χριστὸς",
+  "on": "[chi=0+470|rho=1+338|iota=2+173|st=3+667|os=5+442|varia=5@-390,-76+0]",
+  "off": "[chi=0+470|rho=1+338|iota=2+173|sigma=3+465|tau=4+306|omicron=5+291|varia=5@-243,-76+0|sigma.final=7+279]",
+  "lig_glyphs": [
+   "st",
+   "os"
+  ]
+ },
+ {
+  "word": "ἀγαθὸν",
+  "on": "[alpha=0+438|psili=0@-289,-88+0|gamma=2+313|alpha=3+438|theta=4+381|on=5+333|varia=5@-311,-76+0]",
+  "off": "[alpha=0+438|psili=0@-289,-88+0|gamma=2+313|alpha=3+438|theta=4+381|omicron=5+291|varia=5@-243,-76+0|nu=7+183]",
+  "lig_glyphs": [
+   "on"
+  ]
+ },
+ {
+  "word": "ἀγγέλους",
+  "on": "[alpha=0+438|psili=0@-289,-88+0|gamma=2+313|ge=3+327|oxia=3@-195,-76+0|lambda=6+334|ous=7+558]",
+  "off": "[alpha=0+438|psili=0@-289,-88+0|gamma=2+313|gamma=3+313|epsilon=4+289|oxia=4@-224,-76+0|lambda=6+334|omicron=7+291|upsilon=8+347|sigma.final=9+279]",
+  "lig_glyphs": [
+   "ge",
+   "ous"
+  ]
+ },
+ {
+  "word": "ἀδελφὸν",
+  "on": "[alpha=0+438|psili=0@-289,-88+0|de=2+334|lambda=4+334|phi=5+558|on=6+333|varia=6@-311,-76+0]",
+  "off": "[alpha=0+438|psili=0@-289,-88+0|delta=2+279|epsilon=3+289|lambda=4+334|phi=5+558|omicron=6+291|varia=6@-243,-76+0|nu=8+183]",
+  "lig_glyphs": [
+   "de",
+   "on"
+  ]
+ },
+ {
+  "word": "ἀδελφὸς",
+  "on": "[alpha=0+438|psili=0@-289,-88+0|de=2+334|lambda=4+334|phi=5+558|os=6+442|varia=6@-390,-76+0]",
+  "off": "[alpha=0+438|psili=0@-289,-88+0|delta=2+279|epsilon=3+289|lambda=4+334|phi=5+558|omicron=6+291|varia=6@-243,-76+0|sigma.final=8+279]",
+  "lig_glyphs": [
+   "de",
+   "os"
+  ]
+ },
+ {
+  "word": "ἀκολουθησάντων",
+  "on": "[alpha=0+438|psili=0@-289,-88+0|kappa=2+310|omicron=3+291|lambda=4+334|ou=5+476|theta=7+381|eta=8+307|sigma=9+465|alpha=10+438|oxia=10@-299,-76+0|nu=12+183|twn=13+728]",
+  "off": "[alpha=0+438|psili=0@-289,-88+0|kappa=2+310|omicron=3+291|lambda=4+334|omicron=5+291|upsilon=6+347|theta=7+381|eta=8+307|sigma=9+465|alpha=10+438|oxia=10@-299,-76+0|nu=12+183|tau=13+306|omega=14+416|nu=15+183]",
+  "lig_glyphs": [
+   "ou",
+   "twn"
+  ]
+ },
+ {
+  "word": "ἀκολουθοῦντας",
+  "on": "[alpha=0+438|psili=0@-289,-88+0|kappa=2+310|omicron=3+291|lambda=4+334|ou=5+476|theta=7+381|ou=8+476|perispomeni=8@-420,-86+0|nu=11+183|tau=12+306|alpha=13+438|sigma.final=14+279]",
+  "off": "[alpha=0+438|psili=0@-289,-88+0|kappa=2+310|omicron=3+291|lambda=4+334|omicron=5+291|upsilon=6+347|theta=7+381|omicron=8+291|upsilon=9+347|perispomeni=9@-254,-86+0|nu=11+183|tau=12+306|alpha=13+438|sigma.final=14+279]",
+  "lig_glyphs": [
+   "ou",
+   "ou"
+  ]
+ },
+ {
+  "word": "ἀκουσάντων",
+  "on": "[alpha=0+438|psili=0@-289,-88+0|kappa=2+310|ou=3+476|sigma=5+465|alpha=6+438|oxia=6@-299,-76+0|nu=8+183|twn=9+728]",
+  "off": "[alpha=0+438|psili=0@-289,-88+0|kappa=2+310|omicron=3+291|upsilon=4+347|sigma=5+465|alpha=6+438|oxia=6@-299,-76+0|nu=8+183|tau=9+306|omega=10+416|nu=11+183]",
+  "lig_glyphs": [
+   "ou",
+   "twn"
+  ]
+ },
+ {
+  "word": "ἀλήθεια",
+  "on": "[alpha=0+438|psili=0@-289,-88+0|lambda=2+334|eta=3+307|oxia=3@-234,-76+0|theta=5+381|ei=6+320|alpha=8+438]",
+  "off": "[alpha=0+438|psili=0@-289,-88+0|lambda=2+334|eta=3+307|oxia=3@-234,-76+0|theta=5+381|epsilon=6+289|iota=7+173|alpha=8+438]",
+  "lig_glyphs": [
+   "ei"
+  ]
+ },
+ {
+  "word": "ἀληθείας·",
+  "on": "[alpha=0+438|psili=0@-289,-88+0|lambda=2+334|eta=3+307|theta=4+381|ei=5+320|oxia=5@-289,-76+0|alpha=8+438|sigma.final=9+279|.notdef=10+600]",
+  "off": "[alpha=0+438|psili=0@-289,-88+0|lambda=2+334|eta=3+307|theta=4+381|epsilon=5+289|iota=6+173|oxia=6@-167,-76+0|alpha=8+438|sigma.final=9+279|.notdef=10+600]",
+  "lig_glyphs": [
+   "ei"
+  ]
+ },
+ {
+  "word": "ἀληθινὸν",
+  "on": "[alpha=0+438|psili=0@-289,-88+0|lambda=2+334|eta=3+307|theta=4+381|iota=5+173|nu=6+183|on=7+333|varia=7@-311,-76+0]",
+  "off": "[alpha=0+438|psili=0@-289,-88+0|lambda=2+334|eta=3+307|theta=4+381|iota=5+173|nu=6+183|omicron=7+291|varia=7@-243,-76+0|nu=9+183]",
+  "lig_glyphs": [
+   "on"
+  ]
+ },
+ {
+  "word": "ἀμνὸς",
+  "on": "[alpha=0+438|psili=0@-289,-88+0|mu=2+490|nu=3+183|os=4+442|varia=4@-390,-76+0]",
+  "off": "[alpha=0+438|psili=0@-289,-88+0|mu=2+490|nu=3+183|omicron=4+291|varia=4@-243,-76+0|sigma.final=6+279]",
+  "lig_glyphs": [
+   "os"
+  ]
+ },
+ {
+  "word": "ἀμὴν",
+  "on": "[alpha=0+438|psili=0@-289,-88+0|mu=2+490|hn=3+245|varia=3@-253,-76+0]",
+  "off": "[alpha=0+438|psili=0@-289,-88+0|mu=2+490|eta=3+307|varia=3@-252,-76+0|nu=5+183]",
+  "lig_glyphs": [
+   "hn"
+  ]
+ },
+ {
+  "word": "ἀναβαίνοντας",
+  "on": "[alpha=0+438|psili=0@-289,-88+0|nu=2+183|alpha=3+438|beta=4+538|alpha=5+438|iota=6+173|oxia=6@-167,-76+0|nu=8+183|on=9+333|tau=11+306|alpha=12+438|sigma.final=13+279]",
+  "off": "[alpha=0+438|psili=0@-289,-88+0|nu=2+183|alpha=3+438|beta=4+538|alpha=5+438|iota=6+173|oxia=6@-167,-76+0|nu=8+183|omicron=9+291|nu=10+183|tau=11+306|alpha=12+438|sigma.final=13+279]",
+  "lig_glyphs": [
+   "on"
+  ]
+ },
+ {
+  "word": "ἀνδρὸς",
+  "on": "[alpha=0+438|psili=0@-289,-88+0|nu=2+183|delta=3+279|rho=4+338|os=5+442|varia=5@-390,-76+0]",
+  "off": "[alpha=0+438|psili=0@-289,-88+0|nu=2+183|delta=3+279|rho=4+338|omicron=5+291|varia=5@-243,-76+0|sigma.final=7+279]",
+  "lig_glyphs": [
+   "os"
+  ]
+ },
+ {
+  "word": "ἀνθρώπου.",
+  "on": "[alpha=0+438|psili=0@-289,-88+0|nu=2+183|theta=3+381|rho=4+338|omega=5+416|oxia=5@-288,-76+0|pi=7+446|ou=8+476|.notdef=10+600]",
+  "off": "[alpha=0+438|psili=0@-289,-88+0|nu=2+183|theta=3+381|rho=4+338|omega=5+416|oxia=5@-288,-76+0|pi=7+446|omicron=8+291|upsilon=9+347|.notdef=10+600]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "ἀπέστειλαν",
+  "on": "[alpha=0+438|psili=0@-289,-88+0|pi=2+446|epsilon=3+289|oxia=3@-224,-76+0|st=5+667|ei=7+320|lambda=9+334|alpha=10+438|nu=11+183]",
+  "off": "[alpha=0+438|psili=0@-289,-88+0|pi=2+446|epsilon=3+289|oxia=3@-224,-76+0|sigma=5+465|tau=6+306|epsilon=7+289|iota=8+173|lambda=9+334|alpha=10+438|nu=11+183]",
+  "lig_glyphs": [
+   "st",
+   "ei"
+  ]
+ },
+ {
+  "word": "ἀπεσταλμένοι",
+  "on": "[alpha=0+438|psili=0@-289,-88+0|pi=2+446|epsilon=3+289|st=4+667|alpha=6+438|lambda=7+334|men=8+422|oxia=8@-276,-76+0|omicron=12+291|iota=13+173]",
+  "off": "[alpha=0+438|psili=0@-289,-88+0|pi=2+446|epsilon=3+289|sigma=4+465|tau=5+306|alpha=6+438|lambda=7+334|mu=8+490|epsilon=9+289|oxia=9@-224,-76+0|nu=11+183|omicron=12+291|iota=13+173]",
+  "lig_glyphs": [
+   "st",
+   "men"
+  ]
+ },
+ {
+  "word": "ἀπεσταλμένος",
+  "on": "[alpha=0+438|psili=0@-289,-88+0|pi=2+446|epsilon=3+289|st=4+667|alpha=6+438|lambda=7+334|men=8+422|oxia=8@-276,-76+0|os=12+442]",
+  "off": "[alpha=0+438|psili=0@-289,-88+0|pi=2+446|epsilon=3+289|sigma=4+465|tau=5+306|alpha=6+438|lambda=7+334|mu=8+490|epsilon=9+289|oxia=9@-224,-76+0|nu=11+183|omicron=12+291|sigma.final=13+279]",
+  "lig_glyphs": [
+   "st",
+   "men",
+   "os"
+  ]
+ },
+ {
+  "word": "ἄνθρωπον",
+  "on": "[alpha=0+438|psili=0@-289,-88+0|oxia=0@-259,12+0|nu=3+183|theta=4+381|rho=5+338|omega=6+416|pi=7+446|on=8+333]",
+  "off": "[alpha=0+438|psili=0@-289,-88+0|oxia=0@-259,12+0|nu=3+183|theta=4+381|rho=5+338|omega=6+416|pi=7+446|omicron=8+291|nu=9+183]",
+  "lig_glyphs": [
+   "on"
+  ]
+ },
+ {
+  "word": "ἄνθρωπος",
+  "on": "[alpha=0+438|psili=0@-289,-88+0|oxia=0@-259,12+0|nu=3+183|theta=4+381|rho=5+338|omega=6+416|pi=7+446|os=8+442]",
+  "off": "[alpha=0+438|psili=0@-289,-88+0|oxia=0@-259,12+0|nu=3+183|theta=4+381|rho=5+338|omega=6+416|pi=7+446|omicron=8+291|sigma.final=9+279]",
+  "lig_glyphs": [
+   "os"
+  ]
+ },
+ {
+  "word": "ἄξιος",
+  "on": "[alpha=0+438|psili=0@-289,-88+0|oxia=0@-259,12+0|xi=3+450|iota=4+173|os=5+442]",
+  "off": "[alpha=0+438|psili=0@-289,-88+0|oxia=0@-259,12+0|xi=3+450|iota=4+173|omicron=5+291|sigma.final=6+279]",
+  "lig_glyphs": [
+   "os"
+  ]
+ },
+ {
+  "word": "Ἀκολούθει",
+  "on": "[Alpha=0+564|psili=0@-246,66+0|kappa=2+310|omicron=3+291|lambda=4+334|ou=5+476|oxia=5@-420,-76+0|theta=8+381|ei=9+320]",
+  "off": "[Alpha=0+564|psili=0@-246,66+0|kappa=2+310|omicron=3+291|lambda=4+334|omicron=5+291|upsilon=6+347|oxia=6@-254,-76+0|theta=8+381|epsilon=9+289|iota=10+173]",
+  "lig_glyphs": [
+   "ou",
+   "ei"
+  ]
+ },
+ {
+  "word": "Ἀμὴν",
+  "on": "[Alpha=0+564|psili=0@-246,66+0|mu=2+490|hn=3+245|varia=3@-253,-76+0]",
+  "off": "[Alpha=0+564|psili=0@-246,66+0|mu=2+490|eta=3+307|varia=3@-252,-76+0|nu=5+183]",
+  "lig_glyphs": [
+   "hn"
+  ]
+ },
+ {
+  "word": "Ἀνδρέου",
+  "on": "[Alpha=0+564|psili=0@-246,66+0|nu=2+183|delta=3+279|rho=4+338|epsilon=5+289|oxia=5@-224,-76+0|ou=7+476]",
+  "off": "[Alpha=0+564|psili=0@-246,66+0|nu=2+183|delta=3+279|rho=4+338|epsilon=5+289|oxia=5@-224,-76+0|omicron=7+291|upsilon=8+347]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "ἐγένετο",
+  "on": "[epsilon=0+289|psili=0@-214,-88+0|ge=2+327|oxia=2@-195,-76+0|nu=5+183|epsilon=6+289|tau=7+306|omicron=8+291]",
+  "off": "[epsilon=0+289|psili=0@-214,-88+0|gamma=2+313|epsilon=3+289|oxia=3@-224,-76+0|nu=5+183|epsilon=6+289|tau=7+306|omicron=8+291]",
+  "lig_glyphs": [
+   "ge"
+  ]
+ },
+ {
+  "word": "ἐγένετο,",
+  "on": "[epsilon=0+289|psili=0@-214,-88+0|ge=2+327|oxia=2@-195,-76+0|nu=5+183|epsilon=6+289|tau=7+306|omicron=8+291|.notdef=9+600]",
+  "off": "[epsilon=0+289|psili=0@-214,-88+0|gamma=2+313|epsilon=3+289|oxia=3@-224,-76+0|nu=5+183|epsilon=6+289|tau=7+306|omicron=8+291|.notdef=9+600]",
+  "lig_glyphs": [
+   "ge"
+  ]
+ },
+ {
+  "word": "ἐγένετο.",
+  "on": "[epsilon=0+289|psili=0@-214,-88+0|ge=2+327|oxia=2@-195,-76+0|nu=5+183|epsilon=6+289|tau=7+306|omicron=8+291|.notdef=9+600]",
+  "off": "[epsilon=0+289|psili=0@-214,-88+0|gamma=2+313|epsilon=3+289|oxia=3@-224,-76+0|nu=5+183|epsilon=6+289|tau=7+306|omicron=8+291|.notdef=9+600]",
+  "lig_glyphs": [
+   "ge"
+  ]
+ },
+ {
+  "word": "ἐγεννήθησαν.",
+  "on": "[epsilon=0+289|psili=0@-214,-88+0|ge=2+327|nu=4+183|nu=5+183|eta=6+307|oxia=6@-234,-76+0|theta=8+381|eta=9+307|sigma=10+465|alpha=11+438|nu=12+183|.notdef=13+600]",
+  "off": "[epsilon=0+289|psili=0@-214,-88+0|gamma=2+313|epsilon=3+289|nu=4+183|nu=5+183|eta=6+307|oxia=6@-234,-76+0|theta=8+381|eta=9+307|sigma=10+465|alpha=11+438|nu=12+183|.notdef=13+600]",
+  "lig_glyphs": [
+   "ge"
+  ]
+ },
+ {
+  "word": "ἐκείνην·",
+  "on": "[epsilon=0+289|psili=0@-214,-88+0|kappa=2+310|ei=3+320|oxia=3@-289,-76+0|nu=6+183|hn=7+245|.notdef=9+600]",
+  "off": "[epsilon=0+289|psili=0@-214,-88+0|kappa=2+310|epsilon=3+289|iota=4+173|oxia=4@-167,-76+0|nu=6+183|eta=7+307|nu=8+183|.notdef=9+600]",
+  "lig_glyphs": [
+   "ei",
+   "hn"
+  ]
+ },
+ {
+  "word": "ἐκεῖνος",
+  "on": "[epsilon=0+289|psili=0@-214,-88+0|kappa=2+310|ei=3+320|perispomeni=3@-289,-86+0|nu=6+183|os=7+442]",
+  "off": "[epsilon=0+289|psili=0@-214,-88+0|kappa=2+310|epsilon=3+289|iota=4+173|perispomeni=4@-167,-86+0|nu=6+183|omicron=7+291|sigma.final=8+279]",
+  "lig_glyphs": [
+   "ei",
+   "os"
+  ]
+ },
+ {
+  "word": "ἐκεῖνός",
+  "on": "[epsilon=0+289|psili=0@-214,-88+0|kappa=2+310|ei=3+320|perispomeni=3@-289,-86+0|nu=6+183|os=7+442|oxia=7@-372,-76+0]",
+  "off": "[epsilon=0+289|psili=0@-214,-88+0|kappa=2+310|epsilon=3+289|iota=4+173|perispomeni=4@-167,-86+0|nu=6+183|omicron=7+291|oxia=7@-225,-76+0|sigma.final=9+279]",
+  "lig_glyphs": [
+   "ei",
+   "os"
+  ]
+ },
+ {
+  "word": "ἐλάβομεν,",
+  "on": "[epsilon=0+289|psili=0@-214,-88+0|lambda=2+334|alpha=3+438|oxia=3@-299,-76+0|beta=5+538|omicron=6+291|men=7+422|.notdef=10+600]",
+  "off": "[epsilon=0+289|psili=0@-214,-88+0|lambda=2+334|alpha=3+438|oxia=3@-299,-76+0|beta=5+538|omicron=6+291|mu=7+490|epsilon=8+289|nu=9+183|.notdef=10+600]",
+  "lig_glyphs": [
+   "men"
+  ]
+ },
+ {
+  "word": "ἐξελθεῖν",
+  "on": "[epsilon=0+289|psili=0@-214,-88+0|xi=2+450|epsilon=3+289|lambda=4+334|theta=5+381|ei=6+320|perispomeni=6@-289,-86+0|nu=9+183]",
+  "off": "[epsilon=0+289|psili=0@-214,-88+0|xi=2+450|epsilon=3+289|lambda=4+334|theta=5+381|epsilon=6+289|iota=7+173|perispomeni=7@-167,-86+0|nu=9+183]",
+  "lig_glyphs": [
+   "ei"
+  ]
+ },
+ {
+  "word": "ἐξουσίαν",
+  "on": "[epsilon=0+289|psili=0@-214,-88+0|xi=2+450|ou=3+476|sigma=5+465|iota=6+173|oxia=6@-167,-76+0|alpha=8+438|nu=9+183]",
+  "off": "[epsilon=0+289|psili=0@-214,-88+0|xi=2+450|omicron=3+291|upsilon=4+347|sigma=5+465|iota=6+173|oxia=6@-167,-76+0|alpha=8+438|nu=9+183]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "ἐπαύριον",
+  "on": "[epsilon=0+289|psili=0@-214,-88+0|pi=2+446|au=3+620|oxia=3@-486,-76+0|rho=6+338|iota=7+173|on=8+333]",
+  "off": "[epsilon=0+289|psili=0@-214,-88+0|pi=2+446|alpha=3+438|upsilon=4+347|oxia=4@-254,-76+0|rho=6+338|iota=7+173|omicron=8+291|nu=9+183]",
+  "lig_glyphs": [
+   "au",
+   "on"
+  ]
+ },
+ {
+  "word": "ἐρχόμενον",
+  "on": "[epsilon=0+289|psili=0@-214,-88+0|rho=2+338|chi=3+470|omicron=4+291|oxia=4@-225,-76+0|men=6+422|on=9+333]",
+  "off": "[epsilon=0+289|psili=0@-214,-88+0|rho=2+338|chi=3+470|omicron=4+291|oxia=4@-225,-76+0|mu=6+490|epsilon=7+289|nu=8+183|omicron=9+291|nu=10+183]",
+  "lig_glyphs": [
+   "men",
+   "on"
+  ]
+ },
+ {
+  "word": "ἐρχόμενος",
+  "on": "[epsilon=0+289|psili=0@-214,-88+0|rho=2+338|chi=3+470|omicron=4+291|oxia=4@-225,-76+0|men=6+422|os=9+442]",
+  "off": "[epsilon=0+289|psili=0@-214,-88+0|rho=2+338|chi=3+470|omicron=4+291|oxia=4@-225,-76+0|mu=6+490|epsilon=7+289|nu=8+183|omicron=9+291|sigma.final=10+279]",
+  "lig_glyphs": [
+   "men",
+   "os"
+  ]
+ },
+ {
+  "word": "ἐρχόμενος,",
+  "on": "[epsilon=0+289|psili=0@-214,-88+0|rho=2+338|chi=3+470|omicron=4+291|oxia=4@-225,-76+0|men=6+422|os=9+442|.notdef=11+600]",
+  "off": "[epsilon=0+289|psili=0@-214,-88+0|rho=2+338|chi=3+470|omicron=4+291|oxia=4@-225,-76+0|mu=6+490|epsilon=7+289|nu=8+183|omicron=9+291|sigma.final=10+279|.notdef=11+600]",
+  "lig_glyphs": [
+   "men",
+   "os"
+  ]
+ },
+ {
+  "word": "ἐρωτήσωσιν",
+  "on": "[epsilon=0+289|psili=0@-214,-88+0|rho=2+338|omega=3+416|th=4+497|oxia=4@-221,-76+0|sigma=7+465|omega=8+416|sigma=9+465|iota=10+173|nu=11+183]",
+  "off": "[epsilon=0+289|psili=0@-214,-88+0|rho=2+338|omega=3+416|tau=4+306|eta=5+307|oxia=5@-234,-76+0|sigma=7+465|omega=8+416|sigma=9+465|iota=10+173|nu=11+183]",
+  "lig_glyphs": [
+   "th"
+  ]
+ },
+ {
+  "word": "ἐσκήνωσεν",
+  "on": "[epsilon=0+289|psili=0@-214,-88+0|sigma=2+465|kappa=3+310|hn=4+245|oxia=4@-235,-76+0|omega=7+416|sigma=8+465|epsilon=9+289|nu=10+183]",
+  "off": "[epsilon=0+289|psili=0@-214,-88+0|sigma=2+465|kappa=3+310|eta=4+307|oxia=4@-234,-76+0|nu=6+183|omega=7+416|sigma=8+465|epsilon=9+289|nu=10+183]",
+  "lig_glyphs": [
+   "hn"
+  ]
+ },
+ {
+  "word": "ἐστιν",
+  "on": "[epsilon=0+289|psili=0@-214,-88+0|st=2+667|iota=4+173|nu=5+183]",
+  "off": "[epsilon=0+289|psili=0@-214,-88+0|sigma=2+465|tau=3+306|iota=4+173|nu=5+183]",
+  "lig_glyphs": [
+   "st"
+  ]
+ },
+ {
+  "word": "ἐστὶν",
+  "on": "[epsilon=0+289|psili=0@-214,-88+0|st=2+667|iota=4+173|varia=4@-185,-76+0|nu=6+183]",
+  "off": "[epsilon=0+289|psili=0@-214,-88+0|sigma=2+465|tau=3+306|iota=4+173|varia=4@-185,-76+0|nu=6+183]",
+  "lig_glyphs": [
+   "st"
+  ]
+ },
+ {
+  "word": "ἑρμηνεύεται",
+  "on": "[epsilon=0+289|dasia=0@-214,-88+0|rho=2+338|mu=3+490|hn=4+245|eu=6+503|oxia=6@-435,-76+0|epsilon=9+289|tau=10+306|alpha=11+438|iota=12+173]",
+  "off": "[epsilon=0+289|dasia=0@-214,-88+0|rho=2+338|mu=3+490|eta=4+307|nu=5+183|epsilon=6+289|upsilon=7+347|oxia=7@-254,-76+0|epsilon=9+289|tau=10+306|alpha=11+438|iota=12+173]",
+  "lig_glyphs": [
+   "hn",
+   "eu"
+  ]
+ },
+ {
+  "word": "ἔλαβον",
+  "on": "[epsilon=0+289|psili=0@-214,-88+0|oxia=0@-184,12+0|lambda=3+334|alpha=4+438|beta=5+538|on=6+333]",
+  "off": "[epsilon=0+289|psili=0@-214,-88+0|oxia=0@-184,12+0|lambda=3+334|alpha=4+438|beta=5+538|omicron=6+291|nu=7+183]",
+  "lig_glyphs": [
+   "on"
+  ]
+ },
+ {
+  "word": "ἔμειναν",
+  "on": "[epsilon=0+289|psili=0@-214,-88+0|oxia=0@-184,12+0|mu=3+490|ei=4+320|nu=6+183|alpha=7+438|nu=8+183]",
+  "off": "[epsilon=0+289|psili=0@-214,-88+0|oxia=0@-184,12+0|mu=3+490|epsilon=4+289|iota=5+173|nu=6+183|alpha=7+438|nu=8+183]",
+  "lig_glyphs": [
+   "ei"
+  ]
+ },
+ {
+  "word": "ἔμεινεν",
+  "on": "[epsilon=0+289|psili=0@-214,-88+0|oxia=0@-184,12+0|mu=3+490|ei=4+320|nu=6+183|epsilon=7+289|nu=8+183]",
+  "off": "[epsilon=0+289|psili=0@-214,-88+0|oxia=0@-184,12+0|mu=3+490|epsilon=4+289|iota=5+173|nu=6+183|epsilon=7+289|nu=8+183]",
+  "lig_glyphs": [
+   "ei"
+  ]
+ },
+ {
+  "word": "ἔμπροσθέν",
+  "on": "[epsilon=0+289|psili=0@-214,-88+0|oxia=0@-184,12+0|mu=3+490|pr=4+708|omicron=6+291|sigma=7+465|theta=8+381|epsilon=9+289|oxia=9@-224,-76+0|nu=11+183]",
+  "off": "[epsilon=0+289|psili=0@-214,-88+0|oxia=0@-184,12+0|mu=3+490|pi=4+446|rho=5+338|omicron=6+291|sigma=7+465|theta=8+381|epsilon=9+289|oxia=9@-224,-76+0|nu=11+183]",
+  "lig_glyphs": [
+   "pr"
+  ]
+ },
+ {
+  "word": "ἔστιν.",
+  "on": "[epsilon=0+289|psili=0@-214,-88+0|oxia=0@-184,12+0|st=3+667|iota=5+173|nu=6+183|.notdef=7+600]",
+  "off": "[epsilon=0+289|psili=0@-214,-88+0|oxia=0@-184,12+0|sigma=3+465|tau=4+306|iota=5+173|nu=6+183|.notdef=7+600]",
+  "lig_glyphs": [
+   "st"
+  ]
+ },
+ {
+  "word": "Ἐγένετο",
+  "on": "[Epsilon=0+422|psili=0@-206,39+0|ge=2+327|oxia=2@-195,-76+0|nu=5+183|epsilon=6+289|tau=7+306|omicron=8+291]",
+  "off": "[Epsilon=0+422|psili=0@-206,39+0|gamma=2+313|epsilon=3+289|oxia=3@-224,-76+0|nu=5+183|epsilon=6+289|tau=7+306|omicron=8+291]",
+  "lig_glyphs": [
+   "ge"
+  ]
+ },
+ {
+  "word": "Ἔρχου",
+  "on": "[Epsilon=0+422|psili=0@-206,39+0|oxia=0@-176,139+0|rho=3+338|chi=4+470|ou=5+476]",
+  "off": "[Epsilon=0+422|psili=0@-206,39+0|oxia=0@-176,139+0|rho=3+338|chi=4+470|omicron=5+291|upsilon=6+347]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "ἠκολούθησαν",
+  "on": "[eta=0+307|psili=0@-224,-88+0|kappa=2+310|omicron=3+291|lambda=4+334|ou=5+476|oxia=5@-420,-76+0|theta=8+381|eta=9+307|sigma=10+465|alpha=11+438|nu=12+183]",
+  "off": "[eta=0+307|psili=0@-224,-88+0|kappa=2+310|omicron=3+291|lambda=4+334|omicron=5+291|upsilon=6+347|oxia=6@-254,-76+0|theta=8+381|eta=9+307|sigma=10+465|alpha=11+438|nu=12+183]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "ἠρώτησαν",
+  "on": "[eta=0+307|psili=0@-224,-88+0|rho=2+338|omega=3+416|oxia=3@-288,-76+0|th=5+497|sigma=7+465|alpha=8+438|nu=9+183]",
+  "off": "[eta=0+307|psili=0@-224,-88+0|rho=2+338|omega=3+416|oxia=3@-288,-76+0|tau=5+306|eta=6+307|sigma=7+465|alpha=8+438|nu=9+183]",
+  "lig_glyphs": [
+   "th"
+  ]
+ },
+ {
+  "word": "ἡμεῖς",
+  "on": "[eta=0+307|dasia=0@-224,-88+0|mu=2+490|eis=3+450|perispomeni=3@-425,-86+0]",
+  "off": "[eta=0+307|dasia=0@-224,-88+0|mu=2+490|epsilon=3+289|iota=4+173|perispomeni=4@-167,-86+0|sigma.final=6+279]",
+  "lig_glyphs": [
+   "eis"
+  ]
+ },
+ {
+  "word": "ἤγαγεν",
+  "on": "[eta=0+307|psili=0@-224,-88+0|oxia=0@-194,12+0|gamma=3+313|alpha=4+438|ge=5+327|nu=7+183]",
+  "off": "[eta=0+307|psili=0@-224,-88+0|oxia=0@-194,12+0|gamma=3+313|alpha=4+438|gamma=5+313|epsilon=6+289|nu=7+183]",
+  "lig_glyphs": [
+   "ge"
+  ]
+ },
+ {
+  "word": "ἤκουσαν",
+  "on": "[eta=0+307|psili=0@-224,-88+0|oxia=0@-194,12+0|kappa=3+310|ou=4+476|sigma=6+465|alpha=7+438|nu=8+183]",
+  "off": "[eta=0+307|psili=0@-224,-88+0|oxia=0@-194,12+0|kappa=3+310|omicron=4+291|upsilon=5+347|sigma=6+465|alpha=7+438|nu=8+183]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "ἦλθον",
+  "on": "[eta=0+307|psili=0@-224,-88+0|perispomeni=0@-194,2+0|lambda=3+334|theta=4+381|on=5+333]",
+  "off": "[eta=0+307|psili=0@-224,-88+0|perispomeni=0@-194,2+0|lambda=3+334|theta=4+381|omicron=5+291|nu=6+183]",
+  "lig_glyphs": [
+   "on"
+  ]
+ },
+ {
+  "word": "ἦν",
+  "on": "[hn=0+245|psili=0@-225,-88+0|perispomeni=0@-195,2+0]",
+  "off": "[eta=0+307|psili=0@-224,-88+0|perispomeni=0@-194,2+0|nu=3+183]",
+  "lig_glyphs": [
+   "hn"
+  ]
+ },
+ {
+  "word": "ἦν)·",
+  "on": "[hn=0+245|psili=0@-225,-88+0|perispomeni=0@-195,2+0|.notdef=4+600|.notdef=5+600]",
+  "off": "[eta=0+307|psili=0@-224,-88+0|perispomeni=0@-194,2+0|nu=3+183|.notdef=4+600|.notdef=5+600]",
+  "lig_glyphs": [
+   "hn"
+  ]
+ },
+ {
+  "word": "ἦν,",
+  "on": "[hn=0+245|psili=0@-225,-88+0|perispomeni=0@-195,2+0|.notdef=4+600]",
+  "off": "[eta=0+307|psili=0@-224,-88+0|perispomeni=0@-194,2+0|nu=3+183|.notdef=4+600]",
+  "lig_glyphs": [
+   "hn"
+  ]
+ },
+ {
+  "word": "ἦν·",
+  "on": "[hn=0+245|psili=0@-225,-88+0|perispomeni=0@-195,2+0|.notdef=4+600]",
+  "off": "[eta=0+307|psili=0@-224,-88+0|perispomeni=0@-194,2+0|nu=3+183|.notdef=4+600]",
+  "lig_glyphs": [
+   "hn"
+  ]
+ },
+ {
+  "word": "Ἠλείας",
+  "on": "[Eta=0+619|psili=0@-261,72+0|lambda=2+334|ei=3+320|oxia=3@-289,-76+0|alpha=6+438|sigma.final=7+279]",
+  "off": "[Eta=0+619|psili=0@-261,72+0|lambda=2+334|epsilon=3+289|iota=4+173|oxia=4@-167,-76+0|alpha=6+438|sigma.final=7+279]",
+  "lig_glyphs": [
+   "ei"
+  ]
+ },
+ {
+  "word": "ἱερεῖς",
+  "on": "[iota=0+173|dasia=0@-157,-88+0|epsilon=2+289|rho=3+338|eis=4+450|perispomeni=4@-425,-86+0]",
+  "off": "[iota=0+173|dasia=0@-157,-88+0|epsilon=2+289|rho=3+338|epsilon=4+289|iota=5+173|perispomeni=5@-167,-86+0|sigma.final=7+279]",
+  "lig_glyphs": [
+   "eis"
+  ]
+ },
+ {
+  "word": "ἱστήκει",
+  "on": "[iota=0+173|dasia=0@-157,-88+0|sigma=2+465|th=3+497|oxia=3@-221,-76+0|kappa=6+310|ei=7+320]",
+  "off": "[iota=0+173|dasia=0@-157,-88+0|sigma=2+465|tau=3+306|eta=4+307|oxia=4@-234,-76+0|kappa=6+310|epsilon=7+289|iota=8+173]",
+  "lig_glyphs": [
+   "th",
+   "ei"
+  ]
+ },
+ {
+  "word": "ἴδε.",
+  "on": "[iota=0+173|psili=0@-157,-88+0|oxia=0@-127,12+0|de=3+334|.notdef=5+600]",
+  "off": "[iota=0+173|psili=0@-157,-88+0|oxia=0@-127,12+0|delta=3+279|epsilon=4+289|.notdef=5+600]",
+  "lig_glyphs": [
+   "de"
+  ]
+ },
+ {
+  "word": "ἴδιον",
+  "on": "[iota=0+173|psili=0@-157,-88+0|oxia=0@-127,12+0|delta=3+279|iota=4+173|on=5+333]",
+  "off": "[iota=0+173|psili=0@-157,-88+0|oxia=0@-127,12+0|delta=3+279|iota=4+173|omicron=5+291|nu=6+183]",
+  "lig_glyphs": [
+   "on"
+  ]
+ },
+ {
+  "word": "Ἰησοῦ",
+  "on": "[Iota=0+225|psili=0@-151,39+0|eta=2+307|sigma=3+465|ou=4+476|perispomeni=4@-420,-86+0]",
+  "off": "[Iota=0+225|psili=0@-151,39+0|eta=2+307|sigma=3+465|omicron=4+291|upsilon=5+347|perispomeni=5@-254,-86+0]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "Ἰησοῦ.",
+  "on": "[Iota=0+225|psili=0@-151,39+0|eta=2+307|sigma=3+465|ou=4+476|perispomeni=4@-420,-86+0|.notdef=7+600]",
+  "off": "[Iota=0+225|psili=0@-151,39+0|eta=2+307|sigma=3+465|omicron=4+291|upsilon=5+347|perispomeni=5@-254,-86+0|.notdef=7+600]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "Ἰησοῦν",
+  "on": "[Iota=0+225|psili=0@-151,39+0|eta=2+307|sigma=3+465|ou=4+476|perispomeni=4@-420,-86+0|nu=7+183]",
+  "off": "[Iota=0+225|psili=0@-151,39+0|eta=2+307|sigma=3+465|omicron=4+291|upsilon=5+347|perispomeni=5@-254,-86+0|nu=7+183]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "Ἰησοῦν.",
+  "on": "[Iota=0+225|psili=0@-151,39+0|eta=2+307|sigma=3+465|ou=4+476|perispomeni=4@-420,-86+0|nu=7+183|.notdef=8+600]",
+  "off": "[Iota=0+225|psili=0@-151,39+0|eta=2+307|sigma=3+465|omicron=4+291|upsilon=5+347|perispomeni=5@-254,-86+0|nu=7+183|.notdef=8+600]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "Ἰησοῦς",
+  "on": "[Iota=0+225|psili=0@-151,39+0|eta=2+307|sigma=3+465|ous=4+558|perispomeni=4@-344,-86+0]",
+  "off": "[Iota=0+225|psili=0@-151,39+0|eta=2+307|sigma=3+465|omicron=4+291|upsilon=5+347|perispomeni=5@-254,-86+0|sigma.final=7+279]",
+  "lig_glyphs": [
+   "ous"
+  ]
+ },
+ {
+  "word": "Ἰορδάνου,",
+  "on": "[Iota=0+225|psili=0@-151,39+0|omicron=2+291|rho=3+338|delta=4+279|alpha=5+438|oxia=5@-299,-76+0|nu=7+183|ou=8+476|.notdef=10+600]",
+  "off": "[Iota=0+225|psili=0@-151,39+0|omicron=2+291|rho=3+338|delta=4+279|alpha=5+438|oxia=5@-299,-76+0|nu=7+183|omicron=8+291|upsilon=9+347|.notdef=10+600]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "Ἰουδαῖοι",
+  "on": "[Iota=0+225|psili=0@-151,39+0|ou=2+476|delta=4+279|alpha=5+438|iota=6+173|perispomeni=6@-167,-86+0|omicron=8+291|iota=9+173]",
+  "off": "[Iota=0+225|psili=0@-151,39+0|omicron=2+291|upsilon=3+347|delta=4+279|alpha=5+438|iota=6+173|perispomeni=6@-167,-86+0|omicron=8+291|iota=9+173]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "Ἰσραηλείτης",
+  "on": "[Iota=0+225|psili=0@-151,39+0|sigma=2+465|rho=3+338|alpha=4+438|eta=5+307|lambda=6+334|ei=7+320|oxia=7@-289,-76+0|tes=10+531]",
+  "off": "[Iota=0+225|psili=0@-151,39+0|sigma=2+465|rho=3+338|alpha=4+438|eta=5+307|lambda=6+334|epsilon=7+289|iota=8+173|oxia=8@-167,-76+0|tau=10+306|eta=11+307|sigma.final=12+279]",
+  "lig_glyphs": [
+   "ei",
+   "tes"
+  ]
+ },
+ {
+  "word": "Ἰωάνου",
+  "on": "[Iota=0+225|psili=0@-151,39+0|omega=2+416|alpha=3+438|oxia=3@-299,-76+0|nu=5+183|ou=6+476]",
+  "off": "[Iota=0+225|psili=0@-151,39+0|omega=2+416|alpha=3+438|oxia=3@-299,-76+0|nu=5+183|omicron=6+291|upsilon=7+347]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "Ἰωάνου,",
+  "on": "[Iota=0+225|psili=0@-151,39+0|omega=2+416|alpha=3+438|oxia=3@-299,-76+0|nu=5+183|ou=6+476|.notdef=8+600]",
+  "off": "[Iota=0+225|psili=0@-151,39+0|omega=2+416|alpha=3+438|oxia=3@-299,-76+0|nu=5+183|omicron=6+291|upsilon=7+347|.notdef=8+600]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "Ἴδε",
+  "on": "[Iota=0+225|psili=0@-151,39+0|oxia=0@-121,139+0|de=3+334]",
+  "off": "[Iota=0+225|psili=0@-151,39+0|oxia=0@-121,139+0|delta=3+279|epsilon=4+289]",
+  "lig_glyphs": [
+   "de"
+  ]
+ },
+ {
+  "word": "ὁδὸν",
+  "on": "[omicron=0+291|dasia=0@-215,-88+0|delta=2+279|on=3+333|varia=3@-311,-76+0]",
+  "off": "[omicron=0+291|dasia=0@-215,-88+0|delta=2+279|omicron=3+291|varia=3@-243,-76+0|nu=5+183]",
+  "lig_glyphs": [
+   "on"
+  ]
+ },
+ {
+  "word": "ὃν",
+  "on": "[on=0+333|dasia=0@-283,-88+0|varia=0@-291,12+0]",
+  "off": "[omicron=0+291|dasia=0@-215,-88+0|varia=0@-223,12+0|nu=3+183]",
+  "lig_glyphs": [
+   "on"
+  ]
+ },
+ {
+  "word": "ὃς",
+  "on": "[os=0+442|dasia=0@-362,-88+0|varia=0@-370,12+0]",
+  "off": "[omicron=0+291|dasia=0@-215,-88+0|varia=0@-223,12+0|sigma.final=3+279]",
+  "lig_glyphs": [
+   "os"
+  ]
+ },
+ {
+  "word": "ὄνομα",
+  "on": "[on=0+333|psili=0@-283,-88+0|oxia=0@-253,12+0|omicron=4+291|mu=5+490|alpha=6+438]",
+  "off": "[omicron=0+291|psili=0@-215,-88+0|oxia=0@-185,12+0|nu=3+183|omicron=4+291|mu=5+490|alpha=6+438]",
+  "lig_glyphs": [
+   "on"
+  ]
+ },
+ {
+  "word": "ὄντα",
+  "on": "[on=0+333|psili=0@-283,-88+0|oxia=0@-253,12+0|tau=4+306|alpha=5+438]",
+  "off": "[omicron=0+291|psili=0@-215,-88+0|oxia=0@-185,12+0|nu=3+183|tau=4+306|alpha=5+438]",
+  "lig_glyphs": [
+   "on"
+  ]
+ },
+ {
+  "word": "ὅπου",
+  "on": "[omicron=0+291|dasia=0@-215,-88+0|oxia=0@-205,12+0|pi=3+446|ou=4+476]",
+  "off": "[omicron=0+291|dasia=0@-215,-88+0|oxia=0@-205,12+0|pi=3+446|omicron=4+291|upsilon=5+347]",
+  "lig_glyphs": [
+   "ou"
+  ]
+ },
+ {
+  "word": "ὑμεῖς",
+  "on": "[upsilon=0+347|dasia=0@-244,-88+0|mu=2+490|eis=3+450|perispomeni=3@-425,-86+0]",
+  "off": "[upsilon=0+347|dasia=0@-244,-88+0|mu=2+490|epsilon=3+289|iota=4+173|perispomeni=4@-167,-86+0|sigma.final=6+279]",
+  "lig_glyphs": [
+   "eis"
+  ]
+ },
+ {
+  "word": "ὑποδήματος.",
+  "on": "[upsilon=0+347|dasia=0@-244,-88+0|pi=2+446|omicron=3+291|delta=4+279|eta=5+307|oxia=5@-234,-76+0|mu=7+490|alpha=8+438|tau=9+306|os=10+442|.notdef=12+600]",
+  "off": "[upsilon=0+347|dasia=0@-244,-88+0|pi=2+446|omicron=3+291|delta=4+279|eta=5+307|oxia=5@-234,-76+0|mu=7+490|alpha=8+438|tau=9+306|omicron=10+291|sigma.final=11+279|.notdef=12+600]",
+  "lig_glyphs": [
+   "os"
+  ]
+ },
+ {
+  "word": "ᾔδειν",
+  "on": "[eta=0+307|psili=0@-224,-88+0|oxia=0@-194,12+0|iota.sub=0@-204,-10+0|de=4+334|iota=6+173|nu=7+183]",
+  "off": "[eta=0+307|psili=0@-224,-88+0|oxia=0@-194,12+0|iota.sub=0@-204,-10+0|delta=4+279|epsilon=5+289|iota=6+173|nu=7+183]",
+  "lig_glyphs": [
+   "de"
+  ]
+ },
+ {
+  "word": "Ῥαββεί,",
+  "on": "[.notdef=0+600|dasia=0+0|alpha=2+438|beta=3+538|beta=4+538|ei=5+320|oxia=5@-289,-76+0|.notdef=8+600]",
+  "off": "[.notdef=0+600|dasia=0+0|alpha=2+438|beta=3+538|beta=4+538|epsilon=5+289|iota=6+173|oxia=6@-167,-76+0|.notdef=8+600]",
+  "lig_glyphs": [
+   "ei"
+  ]
+ }
+]
