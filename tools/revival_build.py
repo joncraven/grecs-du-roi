@@ -105,13 +105,20 @@ def check(path: Path) -> int:
     # tables (acceptance mentions ttx -l)
     tt = TTFont(str(path))
     print("tables:", " ".join(tt.keys()))
-    if "GSUB" in tt:
-        print("FAIL: P4 OTF must have no GSUB yet (P5 owns ligatures)", file=sys.stderr)
-        return 1
+    # P5: GSUB carries the registered ligatures (liga/clig/dlig), GPOS the
+    # P4 marks. rlig must be ABSENT (WebKit cannot disable it once shipped).
     if "GPOS" not in tt:
-        print("FAIL: P4 OTF must carry GPOS mark anchors", file=sys.stderr)
+        print("FAIL: OTF must carry GPOS mark anchors", file=sys.stderr)
         return 1
-    print("OK: GPOS present, GSUB absent")
+    if "GSUB" not in tt:
+        print("FAIL: P5 OTF must carry GSUB ligatures", file=sys.stderr)
+        return 1
+    tags = {fr.FeatureTag
+            for fr in tt["GSUB"].table.FeatureList.FeatureRecord}
+    if "rlig" in tags or not {"liga", "clig", "dlig"} <= tags:
+        print(f"FAIL: GSUB feature tags wrong: {sorted(tags)}", file=sys.stderr)
+        return 1
+    print("OK: GPOS present; GSUB liga/clig/dlig present, no rlig")
     cmap = tt.getBestCmap()
     pua = [cp for cp in cmap if 0xE000 <= cp <= 0xF8FF or cp >= 0xF0000]
     if pua:

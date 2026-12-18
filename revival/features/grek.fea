@@ -50,26 +50,46 @@ lookup MK_BASE {
     pos base Upsilon <anchor 398 438> mark @MarksTop;
     pos base Upsilon.titling <anchor 189 304> mark @MarksTop;
     pos base alpha <anchor 219 304> mark @MarksTop <anchor 237 -80> mark @MarksSub;
+    pos base au <anchor 214 304> mark @MarksTop;
     pos base beta <anchor 369 499> mark @MarksTop <anchor 292 -80> mark @MarksSub;
     pos base chi <anchor 320 546> mark @MarksTop <anchor 254 -80> mark @MarksSub;
+    pos base de <anchor 235 304> mark @MarksTop;
     pos base delta <anchor 183 519> mark @MarksTop <anchor 149 -80> mark @MarksSub;
+    pos base ei <anchor 111 304> mark @MarksTop;
+    pos base eis <anchor 105 304> mark @MarksTop;
     pos base epsilon <anchor 145 304> mark @MarksTop <anchor 155 -80> mark @MarksSub;
     pos base eta <anchor 153 304> mark @MarksTop <anchor 165 -80> mark @MarksSub;
+    pos base eu <anchor 148 304> mark @MarksTop;
     pos base gamma <anchor 207 445> mark @MarksTop <anchor 168 -80> mark @MarksSub;
+    pos base ge <anchor 212 304> mark @MarksTop;
+    pos base hn <anchor 90 304> mark @MarksTop;
     pos base iota <anchor 86 304> mark @MarksTop <anchor 91 -80> mark @MarksSub;
+    pos base kai <anchor 576 304> mark @MarksTop;
     pos base kappa <anchor 155 304> mark @MarksTop <anchor 167 -80> mark @MarksSub;
     pos base lambda <anchor 167 351> mark @MarksTop <anchor 180 -80> mark @MarksSub;
+    pos base men <anchor 226 304> mark @MarksTop;
     pos base mu <anchor 245 304> mark @MarksTop <anchor 265 -80> mark @MarksSub;
     pos base nu <anchor 91 304> mark @MarksTop <anchor 96 -80> mark @MarksSub;
     pos base omega <anchor 208 304> mark @MarksTop <anchor 225 -80> mark @MarksSub;
     pos base omicron <anchor 146 304> mark @MarksTop <anchor 156 -80> mark @MarksSub;
+    pos base on <anchor 120 304> mark @MarksTop;
+    pos base os <anchor 150 304> mark @MarksTop;
+    pos base ou <anchor 136 304> mark @MarksTop;
+    pos base ous <anchor 294 304> mark @MarksTop;
+    pos base peri <anchor 1098 304> mark @MarksTop;
     pos base phi <anchor 384 417> mark @MarksTop <anchor 303 -80> mark @MarksSub;
     pos base pi <anchor 223 304> mark @MarksTop <anchor 241 -80> mark @MarksSub;
+    pos base pr <anchor 409 304> mark @MarksTop;
     pos base rho <anchor 169 304> mark @MarksTop <anchor 182 -80> mark @MarksSub;
     pos base sigma <anchor 233 304> mark @MarksTop <anchor 252 -80> mark @MarksSub;
     pos base sigma.final <anchor 140 351> mark @MarksTop <anchor 150 -80> mark @MarksSub;
+    pos base st <anchor 468 304> mark @MarksTop;
     pos base tau <anchor 202 574> mark @MarksTop <anchor 164 -80> mark @MarksSub;
+    pos base tes <anchor 255 304> mark @MarksTop;
+    pos base th <anchor 356 304> mark @MarksTop;
     pos base theta <anchor 190 304> mark @MarksTop <anchor 205 -80> mark @MarksSub;
+    pos base ton <anchor 385 304> mark @MarksTop;
+    pos base twn <anchor 425 304> mark @MarksTop;
     pos base upsilon <anchor 173 304> mark @MarksTop <anchor 186 -80> mark @MarksSub;
     pos base xi <anchor 306 620> mark @MarksTop <anchor 244 -80> mark @MarksSub;
     pos base zeta <anchor 222 492> mark @MarksTop <anchor 179 -80> mark @MarksSub;
@@ -84,6 +104,59 @@ lookup MK_MARK_TONE {
     pos mark dasia <anchor 90 480> mark @MarksTop;
     pos mark dialytika <anchor 100 464> mark @MarksTop;
 } MK_MARK_TONE;
+
+# 3. P5 ligatures: one rule per slot; lookupflag IgnoreMarks
+# lets each rule fire across INTERVENING combining marks
+# (measured: ο+U+0300+ν -> on|grave). The mark stays in the
+# buffer, rides GPOS onto the lig glyph's `top` anchor (rule
+# set 1 already lists every anchored base incl. ligatures),
+# and GSUB-reverse copy-paste reconstructs it exactly:
+# 0 PUA, 0 precomposed, no mark-fused variant glyphs needed.
+# Lookup order: CLIG (3-letter) before LIGA (2-letter) so the
+# longer contextual forms win across lookups; within a lookup
+# rules are longest-first (e.g. τες beats θη in context).
+lookup LIG_CLIG {
+    lookupflag IgnoreMarks;
+    sub epsilon iota sigma.final by eis;
+    sub omicron upsilon sigma.final by ous;
+    sub tau eta sigma.final by tes;
+    sub omicron sigma.final by os;
+} LIG_CLIG;
+lookup LIG_LIGA {
+    lookupflag IgnoreMarks;
+    sub kappa alpha iota by kai;
+    sub mu epsilon nu by men;
+    sub tau omicron nu by ton;
+    sub tau omega nu by twn;
+    sub alpha upsilon by au;
+    sub delta epsilon by de;
+    sub epsilon iota by ei;
+    sub epsilon upsilon by eu;
+    sub gamma epsilon by ge;
+    sub eta nu by hn;
+    sub omicron nu by on;
+    sub omicron upsilon by ou;
+    sub pi rho by pr;
+    sub tau eta by th;
+} LIG_LIGA;
+lookup LIG_DLIG {
+    lookupflag IgnoreMarks;
+    sub pi epsilon rho iota by peri;
+    sub sigma tau by st;
+} LIG_DLIG;
+
+feature clig {
+    script DFLT; language dflt; lookup LIG_CLIG;
+    script grek; language dflt; lookup LIG_CLIG;
+} clig;
+feature liga {
+    script DFLT; language dflt; lookup LIG_LIGA;
+    script grek; language dflt; lookup LIG_LIGA;
+} liga;
+feature dlig {
+    script DFLT; language dflt; lookup LIG_DLIG;
+    script grek; language dflt; lookup LIG_DLIG;
+} dlig;
 
 feature mark {
     script DFLT; language dflt;

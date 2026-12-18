@@ -40,6 +40,43 @@ MARKS = ["oxia", "varia", "perispomeni", "psili", "dasia",
 TONOS = ["oxia", "varia", "perispomeni"]
 BREATH = ["psili", "dasia"]
 DIA = ["dialytika"]
+
+# ---------------------------------------------------------------------------
+# P5 (t_f19e5e23): John 1 ligatures. glyph-name sequence -> output glyph.
+# Feature split (NO rlig anywhere -- WebKit cannot disable it):
+#   liga: word-internal/general fusions
+#   clig: word-final-sigma forms (final sigma never occurs word-internally,
+#         so the rules themselves are the word-final context)
+#   dlig: stigma-shaped στ sort + peri (thin evidence; default-off is honest)
+# One rule per slot: lookupflag IgnoreMarks makes each rule fire across
+# intervening combining marks (probe: ο+U+0300+ν -> on|grave), the mark
+# survives in the buffer, rides GPOS onto the lig glyph's top anchor, and
+# GSUB-reverse copy-paste reconstructs the original NFD -> NFC exact, 0 PUA.
+#   peri: drawn from only 4 ledger-validated fused crops (gap-cap 2); the
+#   body-h mode cluster kept the accent-baked variant (h med 80px) and the
+#   advance is wide (1293 = ~3xh). Honest default-OFF: dlig, like st.
+LIGATURES = {
+    "peri": (["pi", "epsilon", "rho", "iota"], "dlig"),
+    "kai": (["kappa", "alpha", "iota"], "liga"),
+    "ton": (["tau", "omicron", "nu"], "liga"),
+    "twn": (["tau", "omega", "nu"], "liga"),
+    "men": (["mu", "epsilon", "nu"], "liga"),
+    "eis": (["epsilon", "iota", "sigma.final"], "clig"),
+    "tes": (["tau", "eta", "sigma.final"], "clig"),
+    "ous": (["omicron", "upsilon", "sigma.final"], "clig"),
+    "ou": (["omicron", "upsilon"], "liga"),
+    "ei": (["epsilon", "iota"], "liga"),
+    "on": (["omicron", "nu"], "liga"),
+    "os": (["omicron", "sigma.final"], "clig"),
+    "au": (["alpha", "upsilon"], "liga"),
+    "eu": (["epsilon", "upsilon"], "liga"),
+    "ge": (["gamma", "epsilon"], "liga"),
+    "hn": (["eta", "nu"], "liga"),
+    "th": (["tau", "eta"], "liga"),
+    "de": (["delta", "epsilon"], "liga"),
+    "pr": (["pi", "rho"], "liga"),
+    "st": (["sigma", "tau"], "dlig"),
+}
 MACRA = ["macron.overline"]
 
 
@@ -118,6 +155,54 @@ def main() -> int:
     L += [
         "} MK_MARK_TONE;",
         "",
+    ]
+
+    # ---- P5: ligature GSUB (registered forms; rlig deliberately absent) ----
+    ligs = {g: v for g, v in LIGATURES.items() if g in names}
+    skipped = sorted(set(LIGATURES) - set(ligs))
+    if skipped:
+        print(f"note: ligature glyphs not in UFO, no rules emitted: {skipped}")
+    if ligs:
+        # Within one lookup feaLib assembles each first-glyph LigatureSet
+        # longest-first, but across lookups HarfBuzz applies the LOOKUP
+        # LIST in order — and once ε+ι -> ei has fired no 3-letter rule can
+        # match any more (verified by probe: liga defined first shaped
+        # 'εἰς' as [ei|psili|sigma.final]). So the contextual CLIG lookup
+        # (3-letter eis/tes/ous) is DEFINED before LIGA, even though the
+        # features stay separately toggleable.
+        ordered = sorted(ligs.items(), key=lambda kv: (-len(kv[1][0]), kv[0]))
+        L += [
+            "# 3. P5 ligatures: one rule per slot; lookupflag IgnoreMarks",
+            "# lets each rule fire across INTERVENING combining marks",
+            "# (measured: ο+U+0300+ν -> on|grave). The mark stays in the",
+            "# buffer, rides GPOS onto the lig glyph's `top` anchor (rule",
+            "# set 1 already lists every anchored base incl. ligatures),",
+            "# and GSUB-reverse copy-paste reconstructs it exactly:",
+            "# 0 PUA, 0 precomposed, no mark-fused variant glyphs needed.",
+            "# Lookup order: CLIG (3-letter) before LIGA (2-letter) so the",
+            "# longer contextual forms win across lookups; within a lookup",
+            "# rules are longest-first (e.g. τες beats θη in context).",
+        ]
+        for feat in ("clig", "liga", "dlig"):
+            members = [(g, seq) for g, (seq, f) in ordered if f == feat]
+            if not members:
+                continue
+            L.append(f"lookup LIG_{feat.upper()} {{")
+            L.append("    lookupflag IgnoreMarks;")
+            for g, seq in members:
+                L.append(f"    sub {' '.join(seq)} by {g};")
+            L.append(f"}} LIG_{feat.upper()};")
+        L += [""]
+        for feat in ("clig", "liga", "dlig"):
+            if not any(feat == f for _, (_, f) in ligs.items()):
+                continue
+            L += [f"feature {feat} {{",
+                  f"    script DFLT; language dflt; lookup LIG_{feat.upper()};",
+                  f"    script grek; language dflt; lookup LIG_{feat.upper()};",
+                  f"}} {feat};"]
+        L += [""]
+
+    L += [
         "feature mark {",
         "    script DFLT; language dflt;",
         "    lookup MK_BASE; lookup MK_MARK_TONE;",
