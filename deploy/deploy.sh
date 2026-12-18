@@ -112,6 +112,7 @@ GATE_PASS="${GATE_CREDS#*:}"
 [ -n "$GATE_USER" ] && [ -n "$GATE_PASS" ] || { echo "malformed creds in $SECRETS_FILE (want user:pw)"; exit 1; }
 ok=1
 for path in / /index.html /estienne-john1.html /fonts/grecs-roi-greek-cursive.woff2 \
+            /fonts/grecs-du-roi.woff2 \
             /fonts/cardo-polytonic.woff2 /fonts/LICENSES.json \
             /qa-evidence/estienne-scan.jpg; do
   # NOTE: read from a here-string, NOT process substitution: curl's -w output
