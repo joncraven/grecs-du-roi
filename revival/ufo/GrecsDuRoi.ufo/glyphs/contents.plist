@@ -74,6 +74,8 @@
     <string>chi.glif</string>
     <key>dasia</key>
     <string>dasia.glif</string>
+    <key>de</key>
+    <string>de.glif</string>
     <key>delta</key>
     <string>delta.glif</string>
     <key>dialytika</key>
@@ -84,8 +86,14 @@
     <string>epsilon.glif</string>
     <key>eta</key>
     <string>eta.glif</string>
+    <key>eu</key>
+    <string>eu.glif</string>
     <key>gamma</key>
     <string>gamma.glif</string>
+    <key>ge</key>
+    <string>ge.glif</string>
+    <key>hn</key>
+    <string>hn.glif</string>
     <key>iota</key>
     <string>iota.glif</string>
     <key>iota.sub</key>
@@ -116,6 +124,8 @@
     <string>phi.glif</string>
     <key>pi</key>
     <string>pi.glif</string>
+    <key>pr</key>
+    <string>pr.glif</string>
     <key>psili</key>
     <string>psili.glif</string>
     <key>rho</key>
@@ -126,6 +136,8 @@
     <string>sigma.final.glif</string>
     <key>tau</key>
     <string>tau.glif</string>
+    <key>th</key>
+    <string>th.glif</string>
     <key>theta</key>
     <string>theta.glif</string>
     <key>upsilon</key>
