@@ -14,5 +14,6 @@
  "total_transfer_bytes": 21981,
  "budget_bytes": 200000,
  "within_budget": true,
- "note": "CSS/JS are inline in the flagship HTML (no separate requests); Cardo Polytonic woff2 (56,872 B) is a @font-face fallback that fetches only for cps the subset lacks (none in John 1 \u2014 verified fonts.check)."
+ "note": "CSS/JS are inline in the flagship HTML (no separate requests). Cardo Polytonic woff2 (56,872 B) does fetch on default load for the cps the subset truly lacks (U+03DB stigma in the verse numerals, a few punctuation cps); total_transfer_bytes above counts the revival path only. WORST CASE incl. Cardo = 78,741 B gz-side / 92,369 B measured by Lighthouse on local http \u2014 both well under the 200 KB charter budget.",
+ "worst_case_bytes_incl_cardo": 78741
 }
