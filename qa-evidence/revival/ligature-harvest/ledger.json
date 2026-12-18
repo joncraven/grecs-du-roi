@@ -1,0 +1,4111 @@
+{
+ "au": [
+  {
+   "path": "revival/exemplars/au/lig001.png",
+   "line": "New_Testament_1550_v1_085_19",
+   "box": [
+    1110,
+    0,
+    1200,
+    151
+   ],
+   "bands": [
+    [
+     3,
+     53
+    ],
+    [
+     53,
+     87
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.987,
+   "stray_px": 0,
+   "score": 0.78
+  },
+  {
+   "path": "revival/exemplars/au/lig002.png",
+   "line": "New_Testament_1550_v1_056_12",
+   "box": [
+    1380,
+    0,
+    1470,
+    145
+   ],
+   "bands": [
+    [
+     3,
+     57
+    ],
+    [
+     57,
+     87
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.987,
+   "stray_px": 4,
+   "score": 0.98
+  },
+  {
+   "path": "revival/exemplars/au/lig003.png",
+   "line": "New_Testament_1550_v1_051_34",
+   "box": [
+    845,
+    0,
+    935,
+    151
+   ],
+   "bands": [
+    [
+     3,
+     65
+    ],
+    [
+     65,
+     87
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.987,
+   "stray_px": 8,
+   "score": 1.18
+  },
+  {
+   "path": "revival/exemplars/au/lig004.png",
+   "line": "New_Testament_1550_v1_072_19",
+   "box": [
+    1177,
+    0,
+    1267,
+    149
+   ],
+   "bands": [
+    [
+     3,
+     28
+    ],
+    [
+     28,
+     87
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.987,
+   "stray_px": 8,
+   "score": 1.18
+  },
+  {
+   "path": "revival/exemplars/au/lig005.png",
+   "line": "New_Testament_1550_v1_076_16",
+   "box": [
+    2070,
+    0,
+    2160,
+    143
+   ],
+   "bands": [
+    [
+     3,
+     65
+    ],
+    [
+     65,
+     87
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.987,
+   "stray_px": 8,
+   "score": 1.18
+  },
+  {
+   "path": "revival/exemplars/au/lig006.png",
+   "line": "New_Testament_1550_v1_081_28",
+   "box": [
+    355,
+    0,
+    447,
+    139
+   ],
+   "bands": [
+    [
+     3,
+     69
+    ],
+    [
+     69,
+     89
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.009,
+   "stray_px": 16,
+   "score": 1.34
+  },
+  {
+   "path": "revival/exemplars/au/lig007.png",
+   "line": "New_Testament_1550_v1_046_26",
+   "box": [
+    1751,
+    0,
+    1840,
+    127
+   ],
+   "bands": [
+    [
+     3,
+     46
+    ],
+    [
+     46,
+     86
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.976,
+   "stray_px": 0,
+   "score": 1.43
+  },
+  {
+   "path": "revival/exemplars/au/lig008.png",
+   "line": "New_Testament_1550_v1_049_23",
+   "box": [
+    1629,
+    0,
+    1719,
+    136
+   ],
+   "bands": [
+    [
+     3,
+     24
+    ],
+    [
+     24,
+     87
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.987,
+   "stray_px": 16,
+   "score": 1.58
+  }
+ ],
+ "st": [
+  {
+   "path": "revival/exemplars/st/lig001.png",
+   "line": "New_Testament_1550_v1_042_13",
+   "box": [
+    260,
+    0,
+    349,
+    150
+   ],
+   "bands": [
+    [
+     3,
+     53
+    ],
+    [
+     53,
+     86
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.997,
+   "stray_px": 0,
+   "score": 0.2
+  },
+  {
+   "path": "revival/exemplars/st/lig002.png",
+   "line": "New_Testament_1550_v1_085_35",
+   "box": [
+    1958,
+    0,
+    2047,
+    160
+   ],
+   "bands": [
+    [
+     3,
+     47
+    ],
+    [
+     47,
+     86
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.997,
+   "stray_px": 0,
+   "score": 0.2
+  },
+  {
+   "path": "revival/exemplars/st/lig003.png",
+   "line": "New_Testament_1550_v1_080_3",
+   "box": [
+    519,
+    0,
+    608,
+    153
+   ],
+   "bands": [
+    [
+     3,
+     36
+    ],
+    [
+     36,
+     86
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.997,
+   "stray_px": 4,
+   "score": 0.4
+  },
+  {
+   "path": "revival/exemplars/st/lig004.png",
+   "line": "New_Testament_1550_v1_081_28",
+   "box": [
+    441,
+    0,
+    530,
+    146
+   ],
+   "bands": [
+    [
+     3,
+     33
+    ],
+    [
+     33,
+     86
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.997,
+   "stray_px": 4,
+   "score": 0.4
+  },
+  {
+   "path": "revival/exemplars/st/lig005.png",
+   "line": "New_Testament_1550_v1_048_24",
+   "box": [
+    2171,
+    0,
+    2260,
+    151
+   ],
+   "bands": [
+    [
+     3,
+     32
+    ],
+    [
+     32,
+     86
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.997,
+   "stray_px": 5,
+   "score": 0.45
+  },
+  {
+   "path": "revival/exemplars/st/lig006.png",
+   "line": "New_Testament_1550_v1_057_21",
+   "box": [
+    83,
+    0,
+    173,
+    152
+   ],
+   "bands": [
+    [
+     3,
+     41
+    ],
+    [
+     41,
+     87
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.008,
+   "stray_px": 0,
+   "score": 0.48
+  },
+  {
+   "path": "revival/exemplars/st/lig007.png",
+   "line": "New_Testament_1550_v1_075_34",
+   "box": [
+    1624,
+    0,
+    1714,
+    151
+   ],
+   "bands": [
+    [
+     3,
+     66
+    ],
+    [
+     66,
+     87
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.008,
+   "stray_px": 0,
+   "score": 0.48
+  },
+  {
+   "path": "revival/exemplars/st/lig008.png",
+   "line": "New_Testament_1550_v1_058_8",
+   "box": [
+    571,
+    0,
+    660,
+    146
+   ],
+   "bands": [
+    [
+     3,
+     69
+    ],
+    [
+     69,
+     86
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.997,
+   "stray_px": 8,
+   "score": 0.6
+  }
+ ],
+ "eu": [
+  {
+   "path": "revival/exemplars/eu/lig001.png",
+   "line": "New_Testament_1550_v1_035_14",
+   "box": [
+    595,
+    0,
+    664,
+    180
+   ],
+   "bands": [
+    [
+     3,
+     32
+    ],
+    [
+     32,
+     66
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.995,
+   "stray_px": 0,
+   "score": 0.32
+  },
+  {
+   "path": "revival/exemplars/eu/lig002.png",
+   "line": "New_Testament_1550_v1_054_7",
+   "box": [
+    481,
+    0,
+    550,
+    148
+   ],
+   "bands": [
+    [
+     3,
+     41
+    ],
+    [
+     41,
+     66
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.995,
+   "stray_px": 0,
+   "score": 0.32
+  },
+  {
+   "path": "revival/exemplars/eu/lig003.png",
+   "line": "New_Testament_1550_v1_066_23",
+   "box": [
+    1372,
+    0,
+    1441,
+    135
+   ],
+   "bands": [
+    [
+     3,
+     32
+    ],
+    [
+     32,
+     66
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.995,
+   "stray_px": 0,
+   "score": 0.32
+  },
+  {
+   "path": "revival/exemplars/eu/lig004.png",
+   "line": "New_Testament_1550_v1_083_9",
+   "box": [
+    1715,
+    0,
+    1784,
+    137
+   ],
+   "bands": [
+    [
+     3,
+     28
+    ],
+    [
+     28,
+     66
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.995,
+   "stray_px": 0,
+   "score": 0.32
+  },
+  {
+   "path": "revival/exemplars/eu/lig005.png",
+   "line": "New_Testament_1550_v1_046_26",
+   "box": [
+    1559,
+    0,
+    1628,
+    127
+   ],
+   "bands": [
+    [
+     3,
+     53
+    ],
+    [
+     53,
+     66
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.995,
+   "stray_px": 8,
+   "score": 0.72
+  },
+  {
+   "path": "revival/exemplars/eu/lig006.png",
+   "line": "New_Testament_1550_v1_051_10",
+   "box": [
+    1022,
+    0,
+    1091,
+    154
+   ],
+   "bands": [
+    [
+     3,
+     28
+    ],
+    [
+     28,
+     66
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.995,
+   "stray_px": 9,
+   "score": 0.77
+  },
+  {
+   "path": "revival/exemplars/eu/lig007.png",
+   "line": "New_Testament_1550_v1_047_14",
+   "box": [
+    2130,
+    0,
+    2199,
+    136
+   ],
+   "bands": [
+    [
+     3,
+     37
+    ],
+    [
+     37,
+     66
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.995,
+   "stray_px": 13,
+   "score": 0.97
+  },
+  {
+   "path": "revival/exemplars/eu/lig008.png",
+   "line": "New_Testament_1550_v1_079_34",
+   "box": [
+    1398,
+    0,
+    1467,
+    145
+   ],
+   "bands": [
+    [
+     3,
+     25
+    ],
+    [
+     25,
+     66
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.995,
+   "stray_px": 16,
+   "score": 1.12
+  }
+ ],
+ "men": [
+  {
+   "path": "revival/exemplars/men/lig001.png",
+   "line": "New_Testament_1550_v1_074_35",
+   "box": [
+    1404,
+    0,
+    1510,
+    142
+   ],
+   "bands": [
+    [
+     3,
+     31
+    ],
+    [
+     31,
+     81
+    ],
+    [
+     81,
+     103
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.008,
+   "stray_px": 8,
+   "score": 0.87
+  },
+  {
+   "path": "revival/exemplars/men/lig002.png",
+   "line": "New_Testament_1550_v1_063_9",
+   "box": [
+    2005,
+    0,
+    2116,
+    146
+   ],
+   "bands": [
+    [
+     3,
+     37
+    ],
+    [
+     37,
+     71
+    ],
+    [
+     71,
+     108
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.055,
+   "stray_px": 0,
+   "score": 3.33
+  },
+  {
+   "path": "revival/exemplars/men/lig003.png",
+   "line": "New_Testament_1550_v1_043_17",
+   "box": [
+    168,
+    0,
+    283,
+    119
+   ],
+   "bands": [
+    [
+     3,
+     66
+    ],
+    [
+     66,
+     87
+    ],
+    [
+     87,
+     112
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.093,
+   "stray_px": 0,
+   "score": 5.61
+  },
+  {
+   "path": "revival/exemplars/men/lig004.png",
+   "line": "New_Testament_1550_v1_069_15",
+   "box": [
+    2146,
+    0,
+    2261,
+    132
+   ],
+   "bands": [
+    [
+     3,
+     70
+    ],
+    [
+     70,
+     94
+    ],
+    [
+     94,
+     112
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.093,
+   "stray_px": 0,
+   "score": 5.61
+  },
+  {
+   "path": "revival/exemplars/men/lig005.png",
+   "line": "New_Testament_1550_v1_071_33",
+   "box": [
+    646,
+    0,
+    743,
+    139
+   ],
+   "bands": [
+    [
+     3,
+     44
+    ],
+    [
+     44,
+     65
+    ],
+    [
+     65,
+     94
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.922,
+   "stray_px": 19,
+   "score": 5.61
+  },
+  {
+   "path": "revival/exemplars/men/lig006.png",
+   "line": "New_Testament_1550_v1_043_24",
+   "box": [
+    1583,
+    0,
+    1698,
+    143
+   ],
+   "bands": [
+    [
+     3,
+     45
+    ],
+    [
+     45,
+     78
+    ],
+    [
+     78,
+     112
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.093,
+   "stray_px": 30,
+   "score": 7.11
+  },
+  {
+   "path": "revival/exemplars/men/lig007.png",
+   "line": "New_Testament_1550_v1_050_21",
+   "box": [
+    1994,
+    0,
+    2113,
+    147
+   ],
+   "bands": [
+    [
+     3,
+     45
+    ],
+    [
+     45,
+     87
+    ],
+    [
+     87,
+     116
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.131,
+   "stray_px": 9,
+   "score": 8.34
+  },
+  {
+   "path": "revival/exemplars/men/lig008.png",
+   "line": "New_Testament_1550_v1_063_8",
+   "box": [
+    946,
+    0,
+    1036,
+    140
+   ],
+   "bands": [
+    [
+     3,
+     24
+    ],
+    [
+     24,
+     49
+    ],
+    [
+     49,
+     87
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.856,
+   "stray_px": 22,
+   "score": 9.75
+  }
+ ],
+ "ge": [
+  {
+   "path": "revival/exemplars/ge/lig001.png",
+   "line": "New_Testament_1550_v1_052_34",
+   "box": [
+    1280,
+    0,
+    1344,
+    131
+   ],
+   "bands": [
+    [
+     3,
+     36
+    ],
+    [
+     36,
+     61
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.993,
+   "stray_px": 2,
+   "score": 0.51
+  },
+  {
+   "path": "revival/exemplars/ge/lig002.png",
+   "line": "New_Testament_1550_v1_083_30",
+   "box": [
+    453,
+    0,
+    518,
+    133
+   ],
+   "bands": [
+    [
+     3,
+     28
+    ],
+    [
+     28,
+     62
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.009,
+   "stray_px": 0,
+   "score": 0.52
+  },
+  {
+   "path": "revival/exemplars/ge/lig003.png",
+   "line": "New_Testament_1550_v1_063_13",
+   "box": [
+    602,
+    0,
+    666,
+    143
+   ],
+   "bands": [
+    [
+     3,
+     28
+    ],
+    [
+     28,
+     61
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.993,
+   "stray_px": 12,
+   "score": 1.01
+  },
+  {
+   "path": "revival/exemplars/ge/lig004.png",
+   "line": "New_Testament_1550_v1_047_23",
+   "box": [
+    706,
+    0,
+    770,
+    173
+   ],
+   "bands": [
+    [
+     3,
+     41
+    ],
+    [
+     41,
+     61
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.993,
+   "stray_px": 20,
+   "score": 1.41
+  },
+  {
+   "path": "revival/exemplars/ge/lig005.png",
+   "line": "New_Testament_1550_v1_052_22",
+   "box": [
+    144,
+    0,
+    208,
+    150
+   ],
+   "bands": [
+    [
+     3,
+     24
+    ],
+    [
+     24,
+     61
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 13,
+   "width_ratio": 0.993,
+   "stray_px": 0,
+   "score": 3.01
+  },
+  {
+   "path": "revival/exemplars/ge/lig006.png",
+   "line": "New_Testament_1550_v1_035_27",
+   "box": [
+    614,
+    0,
+    682,
+    202
+   ],
+   "bands": [
+    [
+     3,
+     28
+    ],
+    [
+     28,
+     65
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.055,
+   "stray_px": 4,
+   "score": 3.51
+  },
+  {
+   "path": "revival/exemplars/ge/lig007.png",
+   "line": "New_Testament_1550_v1_049_12",
+   "box": [
+    512,
+    0,
+    580,
+    133
+   ],
+   "bands": [
+    [
+     3,
+     31
+    ],
+    [
+     31,
+     65
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.055,
+   "stray_px": 4,
+   "score": 3.51
+  },
+  {
+   "path": "revival/exemplars/ge/lig008.png",
+   "line": "New_Testament_1550_v1_069_24",
+   "box": [
+    872,
+    0,
+    940,
+    144
+   ],
+   "bands": [
+    [
+     3,
+     31
+    ],
+    [
+     31,
+     65
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.055,
+   "stray_px": 5,
+   "score": 3.56
+  }
+ ],
+ "on": [
+  {
+   "path": "revival/exemplars/on/lig001.png",
+   "line": "New_Testament_1550_v1_035_17",
+   "box": [
+    2084,
+    0,
+    2131,
+    149
+   ],
+   "bands": [
+    [
+     3,
+     24
+    ],
+    [
+     24,
+     44
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.032,
+   "stray_px": 4,
+   "score": 2.15
+  },
+  {
+   "path": "revival/exemplars/on/lig002.png",
+   "line": "New_Testament_1550_v1_087_21",
+   "box": [
+    1806,
+    0,
+    1853,
+    138
+   ],
+   "bands": [
+    [
+     3,
+     15
+    ],
+    [
+     15,
+     44
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.032,
+   "stray_px": 8,
+   "score": 2.35
+  },
+  {
+   "path": "revival/exemplars/on/lig003.png",
+   "line": "New_Testament_1550_v1_088_10",
+   "box": [
+    373,
+    0,
+    421,
+    132
+   ],
+   "bands": [
+    [
+     3,
+     32
+    ],
+    [
+     32,
+     45
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.054,
+   "stray_px": 0,
+   "score": 3.26
+  },
+  {
+   "path": "revival/exemplars/on/lig004.png",
+   "line": "New_Testament_1550_v1_089_7",
+   "box": [
+    1550,
+    0,
+    1598,
+    170
+   ],
+   "bands": [
+    [
+     3,
+     24
+    ],
+    [
+     24,
+     45
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.054,
+   "stray_px": 0,
+   "score": 3.26
+  },
+  {
+   "path": "revival/exemplars/on/lig005.png",
+   "line": "New_Testament_1550_v1_056_11",
+   "box": [
+    674,
+    0,
+    722,
+    153
+   ],
+   "bands": [
+    [
+     3,
+     16
+    ],
+    [
+     16,
+     45
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.054,
+   "stray_px": 16,
+   "score": 4.06
+  },
+  {
+   "path": "revival/exemplars/on/lig006.png",
+   "line": "New_Testament_1550_v1_048_3",
+   "box": [
+    200,
+    0,
+    249,
+    133
+   ],
+   "bands": [
+    [
+     3,
+     32
+    ],
+    [
+     32,
+     46
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.076,
+   "stray_px": 10,
+   "score": 5.08
+  },
+  {
+   "path": "revival/exemplars/on/lig007.png",
+   "line": "New_Testament_1550_v1_056_25",
+   "box": [
+    2345,
+    0,
+    2385,
+    139
+   ],
+   "bands": [
+    [
+     3,
+     24
+    ],
+    [
+     24,
+     37
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.879,
+   "stray_px": 0,
+   "score": 7.28
+  },
+  {
+   "path": "revival/exemplars/on/lig008.png",
+   "line": "New_Testament_1550_v1_085_3",
+   "box": [
+    743,
+    0,
+    783,
+    130
+   ],
+   "bands": [
+    [
+     3,
+     25
+    ],
+    [
+     25,
+     37
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.879,
+   "stray_px": 17,
+   "score": 8.13
+  }
+ ],
+ "ei": [
+  {
+   "path": "revival/exemplars/ei/lig001.png",
+   "line": "New_Testament_1550_v1_086_5",
+   "box": [
+    1829,
+    0,
+    1873,
+    140
+   ],
+   "bands": [
+    [
+     3,
+     23
+    ],
+    [
+     23,
+     41
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.004,
+   "stray_px": 0,
+   "score": 0.25
+  },
+  {
+   "path": "revival/exemplars/ei/lig002.png",
+   "line": "New_Testament_1550_v1_090_14",
+   "box": [
+    1240,
+    0,
+    1284,
+    141
+   ],
+   "bands": [
+    [
+     3,
+     24
+    ],
+    [
+     24,
+     41
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.004,
+   "stray_px": 0,
+   "score": 0.25
+  },
+  {
+   "path": "revival/exemplars/ei/lig003.png",
+   "line": "New_Testament_1550_v1_078_2",
+   "box": [
+    467,
+    0,
+    510,
+    145
+   ],
+   "bands": [
+    [
+     3,
+     19
+    ],
+    [
+     19,
+     40
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.981,
+   "stray_px": 0,
+   "score": 1.12
+  },
+  {
+   "path": "revival/exemplars/ei/lig004.png",
+   "line": "New_Testament_1550_v1_075_31",
+   "box": [
+    2033,
+    0,
+    2078,
+    140
+   ],
+   "bands": [
+    [
+     3,
+     24
+    ],
+    [
+     24,
+     42
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.027,
+   "stray_px": 0,
+   "score": 1.62
+  },
+  {
+   "path": "revival/exemplars/ei/lig005.png",
+   "line": "New_Testament_1550_v1_075_12",
+   "box": [
+    1966,
+    0,
+    2013,
+    137
+   ],
+   "bands": [
+    [
+     3,
+     19
+    ],
+    [
+     19,
+     44
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.073,
+   "stray_px": 4,
+   "score": 4.56
+  },
+  {
+   "path": "revival/exemplars/ei/lig006.png",
+   "line": "New_Testament_1550_v1_054_30",
+   "box": [
+    1550,
+    0,
+    1590,
+    143
+   ],
+   "bands": [
+    [
+     3,
+     24
+    ],
+    [
+     24,
+     37
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.913,
+   "stray_px": 10,
+   "score": 5.73
+  },
+  {
+   "path": "revival/exemplars/ei/lig007.png",
+   "line": "New_Testament_1550_v1_062_16",
+   "box": [
+    175,
+    0,
+    223,
+    129
+   ],
+   "bands": [
+    [
+     3,
+     19
+    ],
+    [
+     19,
+     45
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.095,
+   "stray_px": 4,
+   "score": 5.93
+  },
+  {
+   "path": "revival/exemplars/ei/lig008.png",
+   "line": "New_Testament_1550_v1_066_31",
+   "box": [
+    1102,
+    0,
+    1150,
+    136
+   ],
+   "bands": [
+    [
+     3,
+     25
+    ],
+    [
+     25,
+     45
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.095,
+   "stray_px": 4,
+   "score": 5.93
+  }
+ ],
+ "os": [
+  {
+   "path": "revival/exemplars/os/lig001.png",
+   "line": "New_Testament_1550_v1_046_29",
+   "box": [
+    1010,
+    0,
+    1070,
+    142
+   ],
+   "bands": [
+    [
+     3,
+     32
+    ],
+    [
+     32,
+     57
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.004,
+   "stray_px": 10,
+   "score": 0.74
+  },
+  {
+   "path": "revival/exemplars/os/lig002.png",
+   "line": "New_Testament_1550_v1_090_9",
+   "box": [
+    859,
+    0,
+    919,
+    145
+   ],
+   "bands": [
+    [
+     3,
+     32
+    ],
+    [
+     32,
+     57
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.004,
+   "stray_px": 18,
+   "score": 1.14
+  },
+  {
+   "path": "revival/exemplars/os/lig003.png",
+   "line": "New_Testament_1550_v1_037_29",
+   "box": [
+    889,
+    0,
+    946,
+    153
+   ],
+   "bands": [
+    [
+     3,
+     44
+    ],
+    [
+     44,
+     54
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.954,
+   "stray_px": 0,
+   "score": 2.77
+  },
+  {
+   "path": "revival/exemplars/os/lig004.png",
+   "line": "New_Testament_1550_v1_069_33",
+   "box": [
+    1382,
+    0,
+    1438,
+    138
+   ],
+   "bands": [
+    [
+     3,
+     32
+    ],
+    [
+     32,
+     53
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.937,
+   "stray_px": 4,
+   "score": 3.98
+  },
+  {
+   "path": "revival/exemplars/os/lig005.png",
+   "line": "New_Testament_1550_v1_061_17",
+   "box": [
+    1158,
+    0,
+    1222,
+    143
+   ],
+   "bands": [
+    [
+     3,
+     48
+    ],
+    [
+     48,
+     61
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.071,
+   "stray_px": 0,
+   "score": 4.26
+  },
+  {
+   "path": "revival/exemplars/os/lig006.png",
+   "line": "New_Testament_1550_v1_072_30",
+   "box": [
+    1035,
+    0,
+    1099,
+    144
+   ],
+   "bands": [
+    [
+     3,
+     25
+    ],
+    [
+     25,
+     61
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.071,
+   "stray_px": 0,
+   "score": 4.26
+  },
+  {
+   "path": "revival/exemplars/os/lig007.png",
+   "line": "New_Testament_1550_v1_081_12",
+   "box": [
+    270,
+    0,
+    334,
+    146
+   ],
+   "bands": [
+    [
+     3,
+     23
+    ],
+    [
+     23,
+     61
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.071,
+   "stray_px": 8,
+   "score": 4.66
+  },
+  {
+   "path": "revival/exemplars/os/lig008.png",
+   "line": "New_Testament_1550_v1_053_3",
+   "box": [
+    1830,
+    0,
+    1895,
+    151
+   ],
+   "bands": [
+    [
+     3,
+     44
+    ],
+    [
+     44,
+     62
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.088,
+   "stray_px": 4,
+   "score": 5.46
+  }
+ ],
+ "hn": [
+  {
+   "path": "revival/exemplars/hn/lig001.png",
+   "line": "New_Testament_1550_v1_075_6",
+   "box": [
+    1198,
+    0,
+    1245,
+    142
+   ],
+   "bands": [
+    [
+     3,
+     27
+    ],
+    [
+     27,
+     44
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.983,
+   "stray_px": 18,
+   "score": 1.94
+  },
+  {
+   "path": "revival/exemplars/hn/lig002.png",
+   "line": "New_Testament_1550_v1_041_8",
+   "box": [
+    1662,
+    0,
+    1707,
+    142
+   ],
+   "bands": [
+    [
+     3,
+     24
+    ],
+    [
+     24,
+     42
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.941,
+   "stray_px": 0,
+   "score": 3.55
+  },
+  {
+   "path": "revival/exemplars/hn/lig003.png",
+   "line": "New_Testament_1550_v1_037_15",
+   "box": [
+    2194,
+    0,
+    2246,
+    151
+   ],
+   "bands": [
+    [
+     3,
+     28
+    ],
+    [
+     28,
+     49
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.087,
+   "stray_px": 8,
+   "score": 5.63
+  },
+  {
+   "path": "revival/exemplars/hn/lig004.png",
+   "line": "New_Testament_1550_v1_043_7",
+   "box": [
+    1013,
+    0,
+    1065,
+    144
+   ],
+   "bands": [
+    [
+     3,
+     28
+    ],
+    [
+     28,
+     49
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.087,
+   "stray_px": 8,
+   "score": 5.63
+  },
+  {
+   "path": "revival/exemplars/hn/lig005.png",
+   "line": "New_Testament_1550_v1_052_2",
+   "box": [
+    1300,
+    0,
+    1352,
+    139
+   ],
+   "bands": [
+    [
+     3,
+     28
+    ],
+    [
+     28,
+     49
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.087,
+   "stray_px": 8,
+   "score": 5.63
+  },
+  {
+   "path": "revival/exemplars/hn/lig006.png",
+   "line": "New_Testament_1550_v1_062_12",
+   "box": [
+    311,
+    0,
+    363,
+    137
+   ],
+   "bands": [
+    [
+     3,
+     28
+    ],
+    [
+     28,
+     49
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.087,
+   "stray_px": 8,
+   "score": 5.63
+  },
+  {
+   "path": "revival/exemplars/hn/lig007.png",
+   "line": "New_Testament_1550_v1_080_16",
+   "box": [
+    2089,
+    0,
+    2141,
+    137
+   ],
+   "bands": [
+    [
+     3,
+     32
+    ],
+    [
+     32,
+     49
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.087,
+   "stray_px": 12,
+   "score": 5.83
+  },
+  {
+   "path": "revival/exemplars/hn/lig008.png",
+   "line": "New_Testament_1550_v1_072_9",
+   "box": [
+    1170,
+    0,
+    1222,
+    148
+   ],
+   "bands": [
+    [
+     3,
+     24
+    ],
+    [
+     24,
+     49
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.087,
+   "stray_px": 13,
+   "score": 5.88
+  }
+ ],
+ "ton": [
+  {
+   "path": "revival/exemplars/ton/lig001.png",
+   "line": "New_Testament_1550_v1_077_12",
+   "box": [
+    2130,
+    0,
+    2220,
+    140
+   ],
+   "bands": [
+    [
+     3,
+     24
+    ],
+    [
+     24,
+     62
+    ],
+    [
+     62,
+     87
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.147,
+   "stray_px": 0,
+   "score": 8.83
+  },
+  {
+   "path": "revival/exemplars/ton/lig002.png",
+   "line": "New_Testament_1550_v1_085_3",
+   "box": [
+    719,
+    0,
+    783,
+    130
+   ],
+   "bands": [
+    [
+     3,
+     27
+    ],
+    [
+     27,
+     49
+    ],
+    [
+     49,
+     61
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.816,
+   "stray_px": 0,
+   "score": 11.05
+  },
+  {
+   "path": "revival/exemplars/ton/lig003.png",
+   "line": "New_Testament_1550_v1_051_11",
+   "box": [
+    1854,
+    0,
+    1953,
+    148
+   ],
+   "bands": [
+    [
+     3,
+     41
+    ],
+    [
+     41,
+     75
+    ],
+    [
+     75,
+     96
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.262,
+   "stray_px": 18,
+   "score": 16.62
+  },
+  {
+   "path": "revival/exemplars/ton/lig004.png",
+   "line": "New_Testament_1550_v1_062_31",
+   "box": [
+    1104,
+    0,
+    1206,
+    132
+   ],
+   "bands": [
+    [
+     3,
+     40
+    ],
+    [
+     40,
+     86
+    ],
+    [
+     86,
+     99
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.3,
+   "stray_px": 0,
+   "score": 18.01
+  },
+  {
+   "path": "revival/exemplars/ton/lig005.png",
+   "line": "New_Testament_1550_v1_089_15",
+   "box": [
+    722,
+    0,
+    827,
+    138
+   ],
+   "bands": [
+    [
+     3,
+     49
+    ],
+    [
+     49,
+     78
+    ],
+    [
+     78,
+     102
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.338,
+   "stray_px": 0,
+   "score": 20.3
+  },
+  {
+   "path": "revival/exemplars/ton/lig006.png",
+   "line": "New_Testament_1550_v1_065_21",
+   "box": [
+    2223,
+    0,
+    2329,
+    160
+   ],
+   "bands": [
+    [
+     3,
+     15
+    ],
+    [
+     15,
+     86
+    ],
+    [
+     86,
+     103
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 42,
+   "width_ratio": 1.351,
+   "stray_px": 0,
+   "score": 25.87
+  },
+  {
+   "path": "revival/exemplars/ton/lig007.png",
+   "line": "New_Testament_1550_v1_037_19",
+   "box": [
+    1074,
+    0,
+    1169,
+    140
+   ],
+   "bands": [
+    [
+     3,
+     17
+    ],
+    [
+     29,
+     54
+    ],
+    [
+     67,
+     92
+    ]
+   ],
+   "internal_gap": 13,
+   "neigh_gap": 0,
+   "width_ratio": 1.211,
+   "stray_px": 8,
+   "score": 39.06
+  },
+  {
+   "path": "revival/exemplars/ton/lig008.png",
+   "line": "New_Testament_1550_v1_088_32",
+   "box": [
+    1997,
+    0,
+    2095,
+    151
+   ],
+   "bands": [
+    [
+     3,
+     20
+    ],
+    [
+     32,
+     57
+    ],
+    [
+     70,
+     95
+    ]
+   ],
+   "internal_gap": 13,
+   "neigh_gap": 0,
+   "width_ratio": 1.249,
+   "stray_px": 8,
+   "score": 41.35
+  }
+ ],
+ "tes": [
+  {
+   "path": "revival/exemplars/tes/lig001.png",
+   "line": "New_Testament_1550_v1_036_10",
+   "box": [
+    1227,
+    0,
+    1328,
+    159
+   ],
+   "bands": [
+    [
+     3,
+     28
+    ],
+    [
+     28,
+     74
+    ],
+    [
+     74,
+     98
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.063,
+   "stray_px": 0,
+   "score": 3.79
+  },
+  {
+   "path": "revival/exemplars/tes/lig002.png",
+   "line": "New_Testament_1550_v1_052_3",
+   "box": [
+    2193,
+    0,
+    2295,
+    153
+   ],
+   "bands": [
+    [
+     3,
+     33
+    ],
+    [
+     33,
+     74
+    ],
+    [
+     74,
+     99
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.074,
+   "stray_px": 0,
+   "score": 4.43
+  },
+  {
+   "path": "revival/exemplars/tes/lig003.png",
+   "line": "New_Testament_1550_v1_051_17",
+   "box": [
+    1509,
+    0,
+    1612,
+    146
+   ],
+   "bands": [
+    [
+     3,
+     24
+    ],
+    [
+     24,
+     66
+    ],
+    [
+     66,
+     100
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.084,
+   "stray_px": 20,
+   "score": 6.06
+  },
+  {
+   "path": "revival/exemplars/tes/lig004.png",
+   "line": "New_Testament_1550_v1_059_29",
+   "box": [
+    1904,
+    0,
+    1990,
+    129
+   ],
+   "bands": [
+    [
+     3,
+     24
+    ],
+    [
+     24,
+     45
+    ],
+    [
+     45,
+     83
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.905,
+   "stray_px": 8,
+   "score": 6.08
+  },
+  {
+   "path": "revival/exemplars/tes/lig005.png",
+   "line": "New_Testament_1550_v1_080_22",
+   "box": [
+    1146,
+    0,
+    1252,
+    134
+   ],
+   "bands": [
+    [
+     3,
+     44
+    ],
+    [
+     44,
+     65
+    ],
+    [
+     65,
+     103
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.116,
+   "stray_px": 0,
+   "score": 6.95
+  },
+  {
+   "path": "revival/exemplars/tes/lig006.png",
+   "line": "New_Testament_1550_v1_037_31",
+   "box": [
+    37,
+    0,
+    154,
+    154
+   ],
+   "bands": [
+    [
+     3,
+     32
+    ],
+    [
+     32,
+     73
+    ],
+    [
+     73,
+     114
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.232,
+   "stray_px": 0,
+   "score": 13.9
+  },
+  {
+   "path": "revival/exemplars/tes/lig007.png",
+   "line": "New_Testament_1550_v1_090_5",
+   "box": [
+    1052,
+    0,
+    1162,
+    141
+   ],
+   "bands": [
+    [
+     3,
+     14
+    ],
+    [
+     14,
+     74
+    ],
+    [
+     74,
+     107
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 25,
+   "width_ratio": 1.158,
+   "stray_px": 0,
+   "score": 14.28
+  },
+  {
+   "path": "revival/exemplars/tes/lig008.png",
+   "line": "New_Testament_1550_v1_037_27",
+   "box": [
+    292,
+    0,
+    410,
+    149
+   ],
+   "bands": [
+    [
+     3,
+     53
+    ],
+    [
+     53,
+     90
+    ],
+    [
+     90,
+     115
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.242,
+   "stray_px": 8,
+   "score": 14.93
+  }
+ ],
+ "eis": [
+  {
+   "path": "revival/exemplars/eis/lig001.png",
+   "line": "New_Testament_1550_v1_056_2",
+   "box": [
+    782,
+    0,
+    859,
+    161
+   ],
+   "bands": [
+    [
+     3,
+     15
+    ],
+    [
+     15,
+     53
+    ],
+    [
+     53,
+     74
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.057,
+   "stray_px": 0,
+   "score": 3.43
+  },
+  {
+   "path": "revival/exemplars/eis/lig002.png",
+   "line": "New_Testament_1550_v1_076_19",
+   "box": [
+    1702,
+    0,
+    1803,
+    128
+   ],
+   "bands": [
+    [
+     3,
+     48
+    ],
+    [
+     48,
+     69
+    ],
+    [
+     69,
+     98
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.387,
+   "stray_px": 8,
+   "score": 23.6
+  },
+  {
+   "path": "revival/exemplars/eis/lig003.png",
+   "line": "New_Testament_1550_v1_066_13",
+   "box": [
+    2250,
+    0,
+    2347,
+    147
+   ],
+   "bands": [
+    [
+     3,
+     35
+    ],
+    [
+     35,
+     57
+    ],
+    [
+     57,
+     94
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 30,
+   "width_ratio": 1.332,
+   "stray_px": 9,
+   "score": 25.16
+  },
+  {
+   "path": "revival/exemplars/eis/lig004.png",
+   "line": "New_Testament_1550_v1_083_22",
+   "box": [
+    1006,
+    0,
+    1083,
+    130
+   ],
+   "bands": [
+    [
+     3,
+     24
+    ],
+    [
+     24,
+     37
+    ],
+    [
+     49,
+     74
+    ]
+   ],
+   "internal_gap": 12,
+   "neigh_gap": 0,
+   "width_ratio": 1.057,
+   "stray_px": 30,
+   "score": 28.93
+  },
+  {
+   "path": "revival/exemplars/eis/lig005.png",
+   "line": "New_Testament_1550_v1_053_15",
+   "box": [
+    1647,
+    0,
+    1740,
+    147
+   ],
+   "bands": [
+    [
+     3,
+     24
+    ],
+    [
+     36,
+     49
+    ],
+    [
+     61,
+     90
+    ]
+   ],
+   "internal_gap": 12,
+   "neigh_gap": 17,
+   "width_ratio": 1.277,
+   "stray_px": 10,
+   "score": 44.51
+  }
+ ],
+ "ous": [
+  {
+   "path": "revival/exemplars/ous/lig001.png",
+   "line": "New_Testament_1550_v1_061_4",
+   "box": [
+    1337,
+    0,
+    1435,
+    141
+   ],
+   "bands": [
+    [
+     3,
+     32
+    ],
+    [
+     32,
+     74
+    ],
+    [
+     74,
+     95
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.993,
+   "stray_px": 5,
+   "score": 0.64
+  },
+  {
+   "path": "revival/exemplars/ous/lig002.png",
+   "line": "New_Testament_1550_v1_038_21",
+   "box": [
+    1971,
+    0,
+    2069,
+    128
+   ],
+   "bands": [
+    [
+     3,
+     25
+    ],
+    [
+     25,
+     66
+    ],
+    [
+     66,
+     95
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.993,
+   "stray_px": 6,
+   "score": 0.69
+  },
+  {
+   "path": "revival/exemplars/ous/lig003.png",
+   "line": "New_Testament_1550_v1_060_26",
+   "box": [
+    820,
+    0,
+    914,
+    172
+   ],
+   "bands": [
+    [
+     3,
+     29
+    ],
+    [
+     29,
+     65
+    ],
+    [
+     65,
+     91
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.953,
+   "stray_px": 0,
+   "score": 2.83
+  },
+  {
+   "path": "revival/exemplars/ous/lig004.png",
+   "line": "New_Testament_1550_v1_066_13",
+   "box": [
+    419,
+    0,
+    522,
+    141
+   ],
+   "bands": [
+    [
+     3,
+     41
+    ],
+    [
+     41,
+     79
+    ],
+    [
+     79,
+     100
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.044,
+   "stray_px": 5,
+   "score": 2.9
+  },
+  {
+   "path": "revival/exemplars/ous/lig005.png",
+   "line": "New_Testament_1550_v1_091_24",
+   "box": [
+    1165,
+    0,
+    1267,
+    129
+   ],
+   "bands": [
+    [
+     3,
+     28
+    ],
+    [
+     28,
+     65
+    ],
+    [
+     65,
+     99
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.034,
+   "stray_px": 25,
+   "score": 3.29
+  },
+  {
+   "path": "revival/exemplars/ous/lig006.png",
+   "line": "New_Testament_1550_v1_074_33",
+   "box": [
+    98,
+    0,
+    201,
+    145
+   ],
+   "bands": [
+    [
+     3,
+     41
+    ],
+    [
+     41,
+     70
+    ],
+    [
+     70,
+     100
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.044,
+   "stray_px": 18,
+   "score": 3.55
+  },
+  {
+   "path": "revival/exemplars/ous/lig007.png",
+   "line": "New_Testament_1550_v1_058_32",
+   "box": [
+    1426,
+    0,
+    1527,
+    140
+   ],
+   "bands": [
+    [
+     3,
+     52
+    ],
+    [
+     52,
+     81
+    ],
+    [
+     81,
+     98
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 13,
+   "width_ratio": 1.024,
+   "stray_px": 0,
+   "score": 4.03
+  },
+  {
+   "path": "revival/exemplars/ous/lig008.png",
+   "line": "New_Testament_1550_v1_036_33",
+   "box": [
+    313,
+    0,
+    418,
+    130
+   ],
+   "bands": [
+    [
+     3,
+     36
+    ],
+    [
+     36,
+     74
+    ],
+    [
+     74,
+     102
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.064,
+   "stray_px": 4,
+   "score": 4.06
+  }
+ ],
+ "peri": [
+  {
+   "path": "revival/exemplars/peri/lig001.png",
+   "line": "New_Testament_1550_v1_077_20",
+   "box": [
+    1589,
+    0,
+    1712,
+    158
+   ],
+   "bands": [
+    [
+     3,
+     35
+    ],
+    [
+     35,
+     60
+    ],
+    [
+     60,
+     86
+    ],
+    [
+     86,
+     120
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.912,
+   "stray_px": 9,
+   "score": 5.75
+  },
+  {
+   "path": "revival/exemplars/peri/lig002.png",
+   "line": "New_Testament_1550_v1_037_7",
+   "box": [
+    44,
+    0,
+    220,
+    150
+   ],
+   "bands": [
+    [
+     3,
+     14
+    ],
+    [
+     14,
+     77
+    ],
+    [
+     77,
+     139
+    ],
+    [
+     139,
+     173
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 25,
+   "width_ratio": 1.304,
+   "stray_px": 0,
+   "score": 23.06
+  },
+  {
+   "path": "revival/exemplars/peri/lig003.png",
+   "line": "New_Testament_1550_v1_065_30",
+   "box": [
+    2145,
+    0,
+    2326,
+    131
+   ],
+   "bands": [
+    [
+     3,
+     14
+    ],
+    [
+     14,
+     85
+    ],
+    [
+     85,
+     139
+    ],
+    [
+     139,
+     178
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 21,
+   "width_ratio": 1.341,
+   "stray_px": 0,
+   "score": 24.69
+  },
+  {
+   "path": "revival/exemplars/peri/lig004.png",
+   "line": "New_Testament_1550_v1_074_27",
+   "box": [
+    1112,
+    0,
+    1293,
+    135
+   ],
+   "bands": [
+    [
+     3,
+     15
+    ],
+    [
+     15,
+     116
+    ],
+    [
+     116,
+     137
+    ],
+    [
+     137,
+     178
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 25,
+   "width_ratio": 1.341,
+   "stray_px": 0,
+   "score": 25.29
+  }
+ ],
+ "ou": [
+  {
+   "path": "revival/exemplars/ou/lig001.png",
+   "line": "New_Testament_1550_v1_045_9",
+   "box": [
+    105,
+    0,
+    175,
+    152
+   ],
+   "bands": [
+    [
+     3,
+     28
+    ],
+    [
+     28,
+     67
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.005,
+   "stray_px": 0,
+   "score": 0.32
+  },
+  {
+   "path": "revival/exemplars/ou/lig002.png",
+   "line": "New_Testament_1550_v1_046_31",
+   "box": [
+    190,
+    0,
+    260,
+    129
+   ],
+   "bands": [
+    [
+     3,
+     29
+    ],
+    [
+     29,
+     67
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.005,
+   "stray_px": 0,
+   "score": 0.32
+  },
+  {
+   "path": "revival/exemplars/ou/lig003.png",
+   "line": "New_Testament_1550_v1_057_15",
+   "box": [
+    1348,
+    0,
+    1418,
+    150
+   ],
+   "bands": [
+    [
+     3,
+     41
+    ],
+    [
+     41,
+     67
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.005,
+   "stray_px": 0,
+   "score": 0.32
+  },
+  {
+   "path": "revival/exemplars/ou/lig004.png",
+   "line": "New_Testament_1550_v1_037_13",
+   "box": [
+    1343,
+    0,
+    1412,
+    151
+   ],
+   "bands": [
+    [
+     3,
+     32
+    ],
+    [
+     32,
+     66
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.991,
+   "stray_px": 0,
+   "score": 0.54
+  },
+  {
+   "path": "revival/exemplars/ou/lig005.png",
+   "line": "New_Testament_1550_v1_038_0",
+   "box": [
+    1223,
+    0,
+    1292,
+    110
+   ],
+   "bands": [
+    [
+     3,
+     23
+    ],
+    [
+     23,
+     66
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.991,
+   "stray_px": 0,
+   "score": 0.54
+  },
+  {
+   "path": "revival/exemplars/ou/lig006.png",
+   "line": "New_Testament_1550_v1_038_21",
+   "box": [
+    1971,
+    0,
+    2040,
+    128
+   ],
+   "bands": [
+    [
+     3,
+     25
+    ],
+    [
+     25,
+     66
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.991,
+   "stray_px": 0,
+   "score": 0.54
+  },
+  {
+   "path": "revival/exemplars/ou/lig007.png",
+   "line": "New_Testament_1550_v1_039_19",
+   "box": [
+    204,
+    0,
+    273,
+    152
+   ],
+   "bands": [
+    [
+     3,
+     49
+    ],
+    [
+     49,
+     66
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.991,
+   "stray_px": 0,
+   "score": 0.54
+  },
+  {
+   "path": "revival/exemplars/ou/lig008.png",
+   "line": "New_Testament_1550_v1_040_21",
+   "box": [
+    116,
+    0,
+    185,
+    136
+   ],
+   "bands": [
+    [
+     3,
+     32
+    ],
+    [
+     32,
+     66
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.991,
+   "stray_px": 0,
+   "score": 0.54
+  }
+ ],
+ "kai": [
+  {
+   "path": "revival/exemplars/kai/lig001.png",
+   "line": "New_Testament_1550_v1_038_9",
+   "box": [
+    1742,
+    0,
+    1839,
+    134
+   ],
+   "bands": [
+    [
+     3,
+     41
+    ],
+    [
+     41,
+     61
+    ],
+    [
+     61,
+     94
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.978,
+   "stray_px": 0,
+   "score": 1.33
+  },
+  {
+   "path": "revival/exemplars/kai/lig002.png",
+   "line": "New_Testament_1550_v1_068_7",
+   "box": [
+    854,
+    0,
+    956,
+    150
+   ],
+   "bands": [
+    [
+     3,
+     19
+    ],
+    [
+     19,
+     48
+    ],
+    [
+     48,
+     99
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.028,
+   "stray_px": 8,
+   "score": 2.1
+  },
+  {
+   "path": "revival/exemplars/kai/lig003.png",
+   "line": "New_Testament_1550_v1_079_16",
+   "box": [
+    1795,
+    0,
+    1897,
+    149
+   ],
+   "bands": [
+    [
+     3,
+     49
+    ],
+    [
+     49,
+     78
+    ],
+    [
+     78,
+     99
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.028,
+   "stray_px": 8,
+   "score": 2.1
+  },
+  {
+   "path": "revival/exemplars/kai/lig004.png",
+   "line": "New_Testament_1550_v1_061_15",
+   "box": [
+    1104,
+    0,
+    1199,
+    142
+   ],
+   "bands": [
+    [
+     3,
+     28
+    ],
+    [
+     28,
+     54
+    ],
+    [
+     54,
+     92
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.958,
+   "stray_px": 0,
+   "score": 2.54
+  },
+  {
+   "path": "revival/exemplars/kai/lig005.png",
+   "line": "New_Testament_1550_v1_075_31",
+   "box": [
+    1230,
+    0,
+    1327,
+    136
+   ],
+   "bands": [
+    [
+     3,
+     48
+    ],
+    [
+     48,
+     69
+    ],
+    [
+     69,
+     94
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.978,
+   "stray_px": 28,
+   "score": 2.73
+  },
+  {
+   "path": "revival/exemplars/kai/lig006.png",
+   "line": "New_Testament_1550_v1_048_31",
+   "box": [
+    2155,
+    0,
+    2249,
+    164
+   ],
+   "bands": [
+    [
+     3,
+     24
+    ],
+    [
+     24,
+     58
+    ],
+    [
+     58,
+     91
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.948,
+   "stray_px": 8,
+   "score": 3.54
+  },
+  {
+   "path": "revival/exemplars/kai/lig007.png",
+   "line": "New_Testament_1550_v1_063_22",
+   "box": [
+    163,
+    0,
+    269,
+    140
+   ],
+   "bands": [
+    [
+     3,
+     23
+    ],
+    [
+     23,
+     48
+    ],
+    [
+     48,
+     103
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.069,
+   "stray_px": 4,
+   "score": 4.32
+  },
+  {
+   "path": "revival/exemplars/kai/lig008.png",
+   "line": "New_Testament_1550_v1_085_13",
+   "box": [
+    710,
+    0,
+    816,
+    152
+   ],
+   "bands": [
+    [
+     3,
+     19
+    ],
+    [
+     19,
+     66
+    ],
+    [
+     66,
+     103
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.069,
+   "stray_px": 4,
+   "score": 4.32
+  }
+ ],
+ "th": [
+  {
+   "path": "revival/exemplars/th/lig001.png",
+   "line": "New_Testament_1550_v1_039_15",
+   "box": [
+    1172,
+    0,
+    1238,
+    133
+   ],
+   "bands": [
+    [
+     3,
+     42
+    ],
+    [
+     42,
+     63
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.0,
+   "stray_px": 4,
+   "score": 0.22
+  },
+  {
+   "path": "revival/exemplars/th/lig002.png",
+   "line": "New_Testament_1550_v1_087_35",
+   "box": [
+    1671,
+    0,
+    1736,
+    136
+   ],
+   "bands": [
+    [
+     3,
+     41
+    ],
+    [
+     41,
+     62
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.985,
+   "stray_px": 5,
+   "score": 1.14
+  },
+  {
+   "path": "revival/exemplars/th/lig003.png",
+   "line": "New_Testament_1550_v1_059_24",
+   "box": [
+    2045,
+    0,
+    2110,
+    153
+   ],
+   "bands": [
+    [
+     3,
+     41
+    ],
+    [
+     41,
+     62
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.985,
+   "stray_px": 10,
+   "score": 1.39
+  },
+  {
+   "path": "revival/exemplars/th/lig004.png",
+   "line": "New_Testament_1550_v1_047_7",
+   "box": [
+    1528,
+    0,
+    1593,
+    142
+   ],
+   "bands": [
+    [
+     3,
+     15
+    ],
+    [
+     15,
+     62
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.985,
+   "stray_px": 12,
+   "score": 1.49
+  },
+  {
+   "path": "revival/exemplars/th/lig005.png",
+   "line": "New_Testament_1550_v1_059_32",
+   "box": [
+    1280,
+    0,
+    1345,
+    156
+   ],
+   "bands": [
+    [
+     3,
+     24
+    ],
+    [
+     24,
+     62
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.985,
+   "stray_px": 16,
+   "score": 1.69
+  },
+  {
+   "path": "revival/exemplars/th/lig006.png",
+   "line": "New_Testament_1550_v1_083_34",
+   "box": [
+    462,
+    0,
+    527,
+    135
+   ],
+   "bands": [
+    [
+     3,
+     24
+    ],
+    [
+     24,
+     62
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.985,
+   "stray_px": 16,
+   "score": 1.69
+  },
+  {
+   "path": "revival/exemplars/th/lig007.png",
+   "line": "New_Testament_1550_v1_057_27",
+   "box": [
+    2226,
+    0,
+    2291,
+    144
+   ],
+   "bands": [
+    [
+     3,
+     37
+    ],
+    [
+     37,
+     62
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.985,
+   "stray_px": 18,
+   "score": 1.79
+  },
+  {
+   "path": "revival/exemplars/th/lig008.png",
+   "line": "New_Testament_1550_v1_049_18",
+   "box": [
+    518,
+    0,
+    582,
+    137
+   ],
+   "bands": [
+    [
+     3,
+     36
+    ],
+    [
+     36,
+     61
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.97,
+   "stray_px": 0,
+   "score": 1.8
+  }
+ ],
+ "de": [
+  {
+   "path": "revival/exemplars/de/lig001.png",
+   "line": "New_Testament_1550_v1_040_7",
+   "box": [
+    1901,
+    0,
+    1961,
+    140
+   ],
+   "bands": [
+    [
+     3,
+     36
+    ],
+    [
+     36,
+     57
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.01,
+   "stray_px": 0,
+   "score": 0.62
+  },
+  {
+   "path": "revival/exemplars/de/lig002.png",
+   "line": "New_Testament_1550_v1_070_27",
+   "box": [
+    1816,
+    0,
+    1876,
+    149
+   ],
+   "bands": [
+    [
+     3,
+     44
+    ],
+    [
+     44,
+     57
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.01,
+   "stray_px": 8,
+   "score": 1.02
+  },
+  {
+   "path": "revival/exemplars/de/lig003.png",
+   "line": "New_Testament_1550_v1_082_5",
+   "box": [
+    693,
+    0,
+    754,
+    161
+   ],
+   "bands": [
+    [
+     3,
+     37
+    ],
+    [
+     37,
+     58
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.027,
+   "stray_px": 8,
+   "score": 2.03
+  },
+  {
+   "path": "revival/exemplars/de/lig004.png",
+   "line": "New_Testament_1550_v1_083_8",
+   "box": [
+    1244,
+    0,
+    1300,
+    140
+   ],
+   "bands": [
+    [
+     3,
+     33
+    ],
+    [
+     33,
+     53
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.943,
+   "stray_px": 0,
+   "score": 3.42
+  },
+  {
+   "path": "revival/exemplars/de/lig005.png",
+   "line": "New_Testament_1550_v1_046_23",
+   "box": [
+    627,
+    0,
+    683,
+    141
+   ],
+   "bands": [
+    [
+     3,
+     16
+    ],
+    [
+     16,
+     53
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.943,
+   "stray_px": 9,
+   "score": 3.87
+  },
+  {
+   "path": "revival/exemplars/de/lig006.png",
+   "line": "New_Testament_1550_v1_056_23",
+   "box": [
+    710,
+    0,
+    766,
+    151
+   ],
+   "bands": [
+    [
+     3,
+     24
+    ],
+    [
+     24,
+     53
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.943,
+   "stray_px": 16,
+   "score": 4.22
+  },
+  {
+   "path": "revival/exemplars/de/lig007.png",
+   "line": "New_Testament_1550_v1_088_2",
+   "box": [
+    1648,
+    0,
+    1704,
+    141
+   ],
+   "bands": [
+    [
+     3,
+     28
+    ],
+    [
+     28,
+     53
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.943,
+   "stray_px": 23,
+   "score": 4.57
+  },
+  {
+   "path": "revival/exemplars/de/lig008.png",
+   "line": "New_Testament_1550_v1_053_5",
+   "box": [
+    1584,
+    0,
+    1648,
+    144
+   ],
+   "bands": [
+    [
+     3,
+     40
+    ],
+    [
+     40,
+     61
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.078,
+   "stray_px": 0,
+   "score": 4.66
+  }
+ ],
+ "pr": [
+  {
+   "path": "revival/exemplars/pr/lig001.png",
+   "line": "New_Testament_1550_v1_074_28",
+   "box": [
+    1958,
+    0,
+    2049,
+    131
+   ],
+   "bands": [
+    [
+     3,
+     50
+    ],
+    [
+     50,
+     88
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.999,
+   "stray_px": 10,
+   "score": 0.57
+  },
+  {
+   "path": "revival/exemplars/pr/lig002.png",
+   "line": "New_Testament_1550_v1_041_23",
+   "box": [
+    901,
+    0,
+    993,
+    144
+   ],
+   "bands": [
+    [
+     3,
+     19
+    ],
+    [
+     19,
+     89
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.01,
+   "stray_px": 4,
+   "score": 0.78
+  },
+  {
+   "path": "revival/exemplars/pr/lig003.png",
+   "line": "New_Testament_1550_v1_041_33",
+   "box": [
+    378,
+    0,
+    470,
+    142
+   ],
+   "bands": [
+    [
+     3,
+     19
+    ],
+    [
+     19,
+     89
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.01,
+   "stray_px": 4,
+   "score": 0.78
+  },
+  {
+   "path": "revival/exemplars/pr/lig004.png",
+   "line": "New_Testament_1550_v1_045_24",
+   "box": [
+    43,
+    0,
+    135,
+    142
+   ],
+   "bands": [
+    [
+     3,
+     69
+    ],
+    [
+     69,
+     89
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.01,
+   "stray_px": 4,
+   "score": 0.78
+  },
+  {
+   "path": "revival/exemplars/pr/lig005.png",
+   "line": "New_Testament_1550_v1_071_29",
+   "box": [
+    842,
+    0,
+    934,
+    130
+   ],
+   "bands": [
+    [
+     3,
+     64
+    ],
+    [
+     64,
+     89
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.01,
+   "stray_px": 4,
+   "score": 0.78
+  },
+  {
+   "path": "revival/exemplars/pr/lig006.png",
+   "line": "New_Testament_1550_v1_085_16",
+   "box": [
+    23,
+    0,
+    115,
+    137
+   ],
+   "bands": [
+    [
+     3,
+     18
+    ],
+    [
+     18,
+     89
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.01,
+   "stray_px": 4,
+   "score": 0.78
+  },
+  {
+   "path": "revival/exemplars/pr/lig007.png",
+   "line": "New_Testament_1550_v1_051_31",
+   "box": [
+    1986,
+    0,
+    2078,
+    154
+   ],
+   "bands": [
+    [
+     3,
+     15
+    ],
+    [
+     15,
+     89
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.01,
+   "stray_px": 6,
+   "score": 0.88
+  },
+  {
+   "path": "revival/exemplars/pr/lig008.png",
+   "line": "New_Testament_1550_v1_043_34",
+   "box": [
+    1557,
+    0,
+    1647,
+    153
+   ],
+   "bands": [
+    [
+     3,
+     19
+    ],
+    [
+     19,
+     87
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.988,
+   "stray_px": 4,
+   "score": 0.93
+  }
+ ],
+ "twn": [
+  {
+   "path": "revival/exemplars/twn/lig001.png",
+   "line": "New_Testament_1550_v1_044_29",
+   "box": [
+    1838,
+    0,
+    1937,
+    131
+   ],
+   "bands": [
+    [
+     3,
+     41
+    ],
+    [
+     41,
+     85
+    ],
+    [
+     85,
+     96
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.023,
+   "stray_px": 7,
+   "score": 1.73
+  },
+  {
+   "path": "revival/exemplars/twn/lig002.png",
+   "line": "New_Testament_1550_v1_087_12",
+   "box": [
+    630,
+    0,
+    723,
+    144
+   ],
+   "bands": [
+    [
+     3,
+     32
+    ],
+    [
+     32,
+     53
+    ],
+    [
+     53,
+     90
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.961,
+   "stray_px": 12,
+   "score": 2.94
+  },
+  {
+   "path": "revival/exemplars/twn/lig003.png",
+   "line": "New_Testament_1550_v1_044_24",
+   "box": [
+    1527,
+    0,
+    1629,
+    144
+   ],
+   "bands": [
+    [
+     3,
+     41
+    ],
+    [
+     41,
+     87
+    ],
+    [
+     87,
+     99
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.054,
+   "stray_px": 0,
+   "score": 3.24
+  },
+  {
+   "path": "revival/exemplars/twn/lig004.png",
+   "line": "New_Testament_1550_v1_079_15",
+   "box": [
+    744,
+    0,
+    846,
+    143
+   ],
+   "bands": [
+    [
+     3,
+     40
+    ],
+    [
+     40,
+     85
+    ],
+    [
+     85,
+     99
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.054,
+   "stray_px": 0,
+   "score": 3.24
+  },
+  {
+   "path": "revival/exemplars/twn/lig005.png",
+   "line": "New_Testament_1550_v1_065_31",
+   "box": [
+    1733,
+    0,
+    1836,
+    151
+   ],
+   "bands": [
+    [
+     3,
+     37
+    ],
+    [
+     37,
+     83
+    ],
+    [
+     83,
+     100
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.064,
+   "stray_px": 0,
+   "score": 3.86
+  },
+  {
+   "path": "revival/exemplars/twn/lig006.png",
+   "line": "New_Testament_1550_v1_051_28",
+   "box": [
+    1064,
+    0,
+    1169,
+    143
+   ],
+   "bands": [
+    [
+     3,
+     49
+    ],
+    [
+     49,
+     78
+    ],
+    [
+     78,
+     102
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.085,
+   "stray_px": 0,
+   "score": 5.1
+  },
+  {
+   "path": "revival/exemplars/twn/lig007.png",
+   "line": "New_Testament_1550_v1_083_10",
+   "box": [
+    1540,
+    0,
+    1629,
+    131
+   ],
+   "bands": [
+    [
+     3,
+     27
+    ],
+    [
+     27,
+     74
+    ],
+    [
+     74,
+     86
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 0.92,
+   "stray_px": 16,
+   "score": 5.62
+  },
+  {
+   "path": "revival/exemplars/twn/lig008.png",
+   "line": "New_Testament_1550_v1_083_20",
+   "box": [
+    1804,
+    0,
+    1911,
+    136
+   ],
+   "bands": [
+    [
+     3,
+     37
+    ],
+    [
+     37,
+     83
+    ],
+    [
+     83,
+     104
+    ]
+   ],
+   "internal_gap": 0,
+   "neigh_gap": 0,
+   "width_ratio": 1.106,
+   "stray_px": 0,
+   "score": 6.34
+  }
+ ]
+}

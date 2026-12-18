@@ -1,0 +1,1226 @@
+{
+ "au": [
+  {
+   "path": "revival/exemplars/au/lig001.png",
+   "line": "New_Testament_1550_v1_036_13",
+   "box": [
+    26,
+    0,
+    128,
+    141
+   ],
+   "bands": [
+    [
+     3,
+     53
+    ],
+    [
+     53,
+     99
+    ]
+   ],
+   "internal_gaps": [
+    0
+   ],
+   "width_ratio": 1.117,
+   "bands_match": [
+    {
+     "expect": "alpha",
+     "top": [
+      [
+       0.529,
+       "alpha"
+      ],
+      [
+       0.4,
+       "omega"
+      ],
+      [
+       0.362,
+       "mu"
+      ]
+     ]
+    },
+    {
+     "expect": "upsilon",
+     "top": [
+      [
+       0.418,
+       "mu"
+      ],
+      [
+       0.333,
+       "upsilon"
+      ],
+      [
+       0.325,
+       "alpha"
+      ]
+     ]
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "path": "revival/exemplars/au/lig002.png",
+   "line": "New_Testament_1550_v1_036_18",
+   "box": [
+    1411,
+    0,
+    1513,
+    144
+   ],
+   "bands": [
+    [
+     3,
+     53
+    ],
+    [
+     53,
+     99
+    ]
+   ],
+   "internal_gaps": [
+    0
+   ],
+   "width_ratio": 1.117,
+   "bands_match": [
+    {
+     "expect": "alpha",
+     "top": [
+      [
+       0.526,
+       "alpha"
+      ],
+      [
+       0.372,
+       "omega"
+      ],
+      [
+       0.358,
+       "mu"
+      ]
+     ]
+    },
+    {
+     "expect": "upsilon",
+     "top": [
+      [
+       0.453,
+       "mu"
+      ],
+      [
+       0.395,
+       "alpha"
+      ],
+      [
+       0.376,
+       "upsilon"
+      ]
+     ]
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "path": "revival/exemplars/au/lig003.png",
+   "line": "New_Testament_1550_v1_036_24",
+   "box": [
+    1913,
+    0,
+    2015,
+    147
+   ],
+   "bands": [
+    [
+     3,
+     78
+    ],
+    [
+     78,
+     99
+    ]
+   ],
+   "internal_gaps": [
+    0
+   ],
+   "width_ratio": 1.117,
+   "bands_match": [
+    {
+     "expect": "alpha",
+     "top": [
+      [
+       0.334,
+       "alpha"
+      ],
+      [
+       0.246,
+       "omega"
+      ],
+      [
+       0.244,
+       "rho"
+      ]
+     ]
+    },
+    {
+     "expect": "upsilon",
+     "top": [
+      [
+       0.345,
+       "iota"
+      ],
+      [
+       0.315,
+       "kappa"
+      ],
+      [
+       0.246,
+       "epsilon"
+      ]
+     ]
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "path": "revival/exemplars/au/lig004.png",
+   "line": "New_Testament_1550_v1_037_17",
+   "box": [
+    300,
+    0,
+    397,
+    151
+   ],
+   "bands": [
+    [
+     3,
+     44
+    ],
+    [
+     44,
+     94
+    ]
+   ],
+   "internal_gaps": [
+    0
+   ],
+   "width_ratio": 1.063,
+   "bands_match": [
+    {
+     "expect": "alpha",
+     "top": [
+      [
+       0.382,
+       "alpha"
+      ],
+      [
+       0.316,
+       "omega"
+      ],
+      [
+       0.277,
+       "rho"
+      ]
+     ]
+    },
+    {
+     "expect": "upsilon",
+     "top": [
+      [
+       0.331,
+       "pi"
+      ],
+      [
+       0.31,
+       "mu"
+      ],
+      [
+       0.237,
+       "rho"
+      ]
+     ]
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "path": "revival/exemplars/au/lig005.png",
+   "line": "New_Testament_1550_v1_037_20",
+   "box": [
+    2058,
+    0,
+    2134,
+    142
+   ],
+   "bands": [
+    [
+     3,
+     39
+    ],
+    [
+     39,
+     73
+    ]
+   ],
+   "internal_gaps": [
+    0
+   ],
+   "width_ratio": 0.833,
+   "bands_match": [
+    {
+     "expect": "alpha",
+     "top": [
+      [
+       0.446,
+       "pi"
+      ],
+      [
+       0.394,
+       "eta"
+      ],
+      [
+       0.349,
+       "gamma"
+      ]
+     ]
+    },
+    {
+     "expect": "upsilon",
+     "top": [
+      [
+       0.437,
+       "eta"
+      ],
+      [
+       0.435,
+       "omicron"
+      ],
+      [
+       0.404,
+       "epsilon"
+      ]
+     ]
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "path": "revival/exemplars/au/lig006.png",
+   "line": "New_Testament_1550_v1_037_6",
+   "box": [
+    28,
+    0,
+    125,
+    131
+   ],
+   "bands": [
+    [
+     3,
+     44
+    ],
+    [
+     44,
+     94
+    ]
+   ],
+   "internal_gaps": [
+    0
+   ],
+   "width_ratio": 1.063,
+   "bands_match": [
+    {
+     "expect": "alpha",
+     "top": [
+      [
+       0.407,
+       "alpha"
+      ],
+      [
+       0.299,
+       "eta"
+      ],
+      [
+       0.282,
+       "omega"
+      ]
+     ]
+    },
+    {
+     "expect": "upsilon",
+     "top": [
+      [
+       0.349,
+       "pi"
+      ],
+      [
+       0.328,
+       "mu"
+      ],
+      [
+       0.281,
+       "rho"
+      ]
+     ]
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "path": "revival/exemplars/au/lig007.png",
+   "line": "New_Testament_1550_v1_038_34",
+   "box": [
+    331,
+    0,
+    433,
+    141
+   ],
+   "bands": [
+    [
+     3,
+     57
+    ],
+    [
+     57,
+     99
+    ]
+   ],
+   "internal_gaps": [
+    0
+   ],
+   "width_ratio": 1.117,
+   "bands_match": [
+    {
+     "expect": "alpha",
+     "top": [
+      [
+       0.55,
+       "alpha"
+      ],
+      [
+       0.385,
+       "omega"
+      ],
+      [
+       0.348,
+       "mu"
+      ]
+     ]
+    },
+    {
+     "expect": "upsilon",
+     "top": [
+      [
+       0.542,
+       "upsilon"
+      ],
+      [
+       0.442,
+       "mu"
+      ],
+      [
+       0.427,
+       "omega"
+      ]
+     ]
+    }
+   ],
+   "verdict": "PASS"
+  },
+  {
+   "path": "revival/exemplars/au/lig008.png",
+   "line": "New_Testament_1550_v1_038_35",
+   "box": [
+    2092,
+    0,
+    2193,
+    141
+   ],
+   "bands": [
+    [
+     3,
+     56
+    ],
+    [
+     56,
+     98
+    ]
+   ],
+   "internal_gaps": [
+    0
+   ],
+   "width_ratio": 1.106,
+   "bands_match": [
+    {
+     "expect": "alpha",
+     "top": [
+      [
+       0.552,
+       "alpha"
+      ],
+      [
+       0.398,
+       "omega"
+      ],
+      [
+       0.338,
+       "mu"
+      ]
+     ]
+    },
+    {
+     "expect": "upsilon",
+     "top": [
+      [
+       0.558,
+       "upsilon"
+      ],
+      [
+       0.423,
+       "mu"
+      ],
+      [
+       0.397,
+       "omega"
+      ]
+     ]
+    }
+   ],
+   "verdict": "PASS"
+  },
+  {
+   "path": "revival/exemplars/au/lig009.png",
+   "line": "New_Testament_1550_v1_039_34",
+   "box": [
+    943,
+    0,
+    1045,
+    127
+   ],
+   "bands": [
+    [
+     3,
+     49
+    ],
+    [
+     49,
+     99
+    ]
+   ],
+   "internal_gaps": [
+    0
+   ],
+   "width_ratio": 1.117,
+   "bands_match": [
+    {
+     "expect": "alpha",
+     "top": [
+      [
+       0.59,
+       "alpha"
+      ],
+      [
+       0.403,
+       "omega"
+      ],
+      [
+       0.392,
+       "rho"
+      ]
+     ]
+    },
+    {
+     "expect": "upsilon",
+     "top": [
+      [
+       0.458,
+       "mu"
+      ],
+      [
+       0.403,
+       "pi"
+      ],
+      [
+       0.327,
+       "alpha"
+      ]
+     ]
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "path": "revival/exemplars/au/lig010.png",
+   "line": "New_Testament_1550_v1_039_6",
+   "box": [
+    149,
+    0,
+    247,
+    146
+   ],
+   "bands": [
+    [
+     3,
+     53
+    ],
+    [
+     53,
+     95
+    ]
+   ],
+   "internal_gaps": [
+    0
+   ],
+   "width_ratio": 1.074,
+   "bands_match": [
+    {
+     "expect": "alpha",
+     "top": [
+      [
+       0.493,
+       "alpha"
+      ],
+      [
+       0.355,
+       "omega"
+      ],
+      [
+       0.289,
+       "rho"
+      ]
+     ]
+    },
+    {
+     "expect": "upsilon",
+     "top": [
+      [
+       0.514,
+       "upsilon"
+      ],
+      [
+       0.352,
+       "omega"
+      ],
+      [
+       0.298,
+       "iota"
+      ]
+     ]
+    }
+   ],
+   "verdict": "PASS"
+  }
+ ],
+ "os": [
+  {
+   "path": "revival/exemplars/os/lig001.png",
+   "line": "New_Testament_1550_v1_045_6",
+   "box": [
+    1015,
+    0,
+    1092,
+    153
+   ],
+   "bands": [
+    [
+     3,
+     24
+    ],
+    [
+     24,
+     74
+    ]
+   ],
+   "internal_gaps": [
+    0
+   ],
+   "width_ratio": 1.29,
+   "bands_match": [
+    {
+     "expect": "omicron",
+     "top": [
+      [
+       0.351,
+       "sigma.final"
+      ],
+      [
+       0.313,
+       "omicron"
+      ],
+      [
+       0.31,
+       "iota"
+      ]
+     ]
+    },
+    {
+     "expect": "sigma.final",
+     "top": [
+      [
+       0.313,
+       "mu"
+      ],
+      [
+       0.29,
+       "pi"
+      ],
+      [
+       0.245,
+       "rho"
+      ]
+     ]
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "path": "revival/exemplars/os/lig002.png",
+   "line": "New_Testament_1550_v1_049_21",
+   "box": [
+    221,
+    0,
+    302,
+    139
+   ],
+   "bands": [
+    [
+     3,
+     45
+    ],
+    [
+     45,
+     78
+    ]
+   ],
+   "internal_gaps": [
+    0
+   ],
+   "width_ratio": 1.357,
+   "bands_match": [
+    {
+     "expect": "omicron",
+     "top": [
+      [
+       0.312,
+       "zeta"
+      ],
+      [
+       0.294,
+       "eta"
+      ],
+      [
+       0.265,
+       "epsilon"
+      ]
+     ]
+    },
+    {
+     "expect": "sigma.final",
+     "top": [
+      [
+       0.342,
+       "kappa"
+      ],
+      [
+       0.281,
+       "rho"
+      ],
+      [
+       0.269,
+       "alpha"
+      ]
+     ]
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "path": "revival/exemplars/os/lig003.png",
+   "line": "New_Testament_1550_v1_049_33",
+   "box": [
+    144,
+    0,
+    221,
+    137
+   ],
+   "bands": [
+    [
+     3,
+     53
+    ],
+    [
+     53,
+     74
+    ]
+   ],
+   "internal_gaps": [
+    0
+   ],
+   "width_ratio": 1.29,
+   "bands_match": [
+    {
+     "expect": "omicron",
+     "top": [
+      [
+       0.318,
+       "mu"
+      ],
+      [
+       0.282,
+       "upsilon"
+      ],
+      [
+       0.232,
+       "pi"
+      ]
+     ]
+    },
+    {
+     "expect": "sigma.final",
+     "top": [
+      [
+       0.374,
+       "iota"
+      ],
+      [
+       0.299,
+       "kappa"
+      ],
+      [
+       0.229,
+       "epsilon"
+      ]
+     ]
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "path": "revival/exemplars/os/lig004.png",
+   "line": "New_Testament_1550_v1_050_32",
+   "box": [
+    390,
+    0,
+    462,
+    148
+   ],
+   "bands": [
+    [
+     3,
+     48
+    ],
+    [
+     48,
+     69
+    ]
+   ],
+   "internal_gaps": [
+    0
+   ],
+   "width_ratio": 1.206,
+   "bands_match": [
+    {
+     "expect": "omicron",
+     "top": [
+      [
+       0.454,
+       "alpha"
+      ],
+      [
+       0.343,
+       "omega"
+      ],
+      [
+       0.314,
+       "eta"
+      ]
+     ]
+    },
+    {
+     "expect": "sigma.final",
+     "top": [
+      [
+       0.314,
+       "iota"
+      ],
+      [
+       0.257,
+       "theta"
+      ],
+      [
+       0.234,
+       "alpha"
+      ]
+     ]
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "path": "revival/exemplars/os/lig005.png",
+   "line": "New_Testament_1550_v1_052_35",
+   "box": [
+    1916,
+    0,
+    1998,
+    139
+   ],
+   "bands": [
+    [
+     3,
+     45
+    ],
+    [
+     45,
+     79
+    ]
+   ],
+   "internal_gaps": [
+    0
+   ],
+   "width_ratio": 1.374,
+   "bands_match": [
+    {
+     "expect": "omicron",
+     "top": [
+      [
+       0.407,
+       "omicron"
+      ],
+      [
+       0.361,
+       "epsilon"
+      ],
+      [
+       0.345,
+       "sigma.final"
+      ]
+     ]
+    },
+    {
+     "expect": "sigma.final",
+     "top": [
+      [
+       0.4,
+       "iota"
+      ],
+      [
+       0.373,
+       "alpha"
+      ],
+      [
+       0.369,
+       "eta"
+      ]
+     ]
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "path": "revival/exemplars/os/lig006.png",
+   "line": "New_Testament_1550_v1_064_14",
+   "box": [
+    1510,
+    0,
+    1578,
+    148
+   ],
+   "bands": [
+    [
+     3,
+     23
+    ],
+    [
+     23,
+     65
+    ]
+   ],
+   "internal_gaps": [
+    0
+   ],
+   "width_ratio": 1.139,
+   "bands_match": [
+    {
+     "expect": "omicron",
+     "top": [
+      [
+       0.383,
+       "iota"
+      ],
+      [
+       0.366,
+       "omicron"
+      ],
+      [
+       0.356,
+       "epsilon"
+      ]
+     ]
+    },
+    {
+     "expect": "sigma.final",
+     "top": [
+      [
+       0.413,
+       "eta"
+      ],
+      [
+       0.303,
+       "pi"
+      ],
+      [
+       0.276,
+       "gamma"
+      ]
+     ]
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "path": "revival/exemplars/os/lig007.png",
+   "line": "New_Testament_1550_v1_069_23",
+   "box": [
+    377,
+    0,
+    458,
+    149
+   ],
+   "bands": [
+    [
+     3,
+     41
+    ],
+    [
+     41,
+     78
+    ]
+   ],
+   "internal_gaps": [
+    0
+   ],
+   "width_ratio": 1.357,
+   "bands_match": [
+    {
+     "expect": "omicron",
+     "top": [
+      [
+       0.25,
+       "theta"
+      ],
+      [
+       0.249,
+       "omicron"
+      ],
+      [
+       0.237,
+       "eta"
+      ]
+     ]
+    },
+    {
+     "expect": "sigma.final",
+     "top": [
+      [
+       0.21,
+       "omega"
+      ],
+      [
+       0.195,
+       "upsilon"
+      ],
+      [
+       0.182,
+       "epsilon"
+      ]
+     ]
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "path": "revival/exemplars/os/lig008.png",
+   "line": "New_Testament_1550_v1_069_23",
+   "box": [
+    927,
+    0,
+    1004,
+    145
+   ],
+   "bands": [
+    [
+     3,
+     44
+    ],
+    [
+     44,
+     74
+    ]
+   ],
+   "internal_gaps": [
+    0
+   ],
+   "width_ratio": 1.29,
+   "bands_match": [
+    {
+     "expect": "omicron",
+     "top": [
+      [
+       0.347,
+       "iota"
+      ],
+      [
+       0.319,
+       "omega"
+      ],
+      [
+       0.316,
+       "epsilon"
+      ]
+     ]
+    },
+    {
+     "expect": "sigma.final",
+     "top": [
+      [
+       0.185,
+       "eta"
+      ],
+      [
+       0.157,
+       "omicron"
+      ],
+      [
+       0.145,
+       "gamma"
+      ]
+     ]
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "path": "revival/exemplars/os/lig009.png",
+   "line": "New_Testament_1550_v1_072_25",
+   "box": [
+    221,
+    0,
+    294,
+    145
+   ],
+   "bands": [
+    [
+     3,
+     27
+    ],
+    [
+     27,
+     70
+    ]
+   ],
+   "internal_gaps": [
+    0
+   ],
+   "width_ratio": 1.223,
+   "bands_match": [
+    {
+     "expect": "omicron",
+     "top": [
+      [
+       0.512,
+       "nu"
+      ],
+      [
+       0.424,
+       "upsilon"
+      ],
+      [
+       0.42,
+       "iota"
+      ]
+     ]
+    },
+    {
+     "expect": "sigma.final",
+     "top": [
+      [
+       0.274,
+       "omega"
+      ],
+      [
+       0.256,
+       "upsilon"
+      ],
+      [
+       0.231,
+       "mu"
+      ]
+     ]
+    }
+   ],
+   "verdict": "FAIL"
+  },
+  {
+   "path": "revival/exemplars/os/lig010.png",
+   "line": "New_Testament_1550_v1_073_24",
+   "box": [
+    2196,
+    0,
+    2268,
+    142
+   ],
+   "bands": [
+    [
+     3,
+     35
+    ],
+    [
+     35,
+     69
+    ]
+   ],
+   "internal_gaps": [
+    0
+   ],
+   "width_ratio": 1.206,
+   "bands_match": [
+    {
+     "expect": "omicron",
+     "top": [
+      [
+       0.455,
+       "nu"
+      ],
+      [
+       0.375,
+       "upsilon"
+      ],
+      [
+       0.37,
+       "iota"
+      ]
+     ]
+    },
+    {
+     "expect": "sigma.final",
+     "top": [
+      [
+       0.381,
+       "lambda"
+      ],
+      [
+       0.279,
+       "omega"
+      ],
+      [
+       0.26,
+       "eta"
+      ]
+     ]
+    }
+   ],
+   "verdict": "FAIL"
+  }
+ ]
+}
