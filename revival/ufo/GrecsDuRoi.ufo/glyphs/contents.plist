@@ -98,12 +98,16 @@
     <string>iota.glif</string>
     <key>iota.sub</key>
     <string>iota.sub.glif</string>
+    <key>kai</key>
+    <string>kai.glif</string>
     <key>kappa</key>
     <string>kappa.glif</string>
     <key>lambda</key>
     <string>lambda.glif</string>
     <key>macron.overline</key>
     <string>macron.overline.glif</string>
+    <key>men</key>
+    <string>men.glif</string>
     <key>mu</key>
     <string>mu.glif</string>
     <key>nu</key>
@@ -140,6 +144,10 @@
     <string>th.glif</string>
     <key>theta</key>
     <string>theta.glif</string>
+    <key>ton</key>
+    <string>ton.glif</string>
+    <key>twn</key>
+    <string>twn.glif</string>
     <key>upsilon</key>
     <string>upsilon.glif</string>
     <key>varia</key>
