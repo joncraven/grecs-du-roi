@@ -114,11 +114,21 @@ ok=1
 for path in / /index.html /estienne-john1.html /fonts/grecs-roi-greek-cursive.woff2 \
             /fonts/cardo-polytonic.woff2 /fonts/LICENSES.json \
             /qa-evidence/estienne-scan.jpg; do
-  read -r code size < <(curl -s -o /dev/null -w '%{http_code} %{size_download}' \
+  # NOTE: read from a here-string, NOT process substitution: curl's -w output
+  # has no trailing newline and bash 3.2 (macOS default) makes `read` return
+  # 1 on EOF-without-newline -> under `set -e` the smoke loop died before
+  # printing a single probe (t_a0cc572f, 2026-12-18).
+  read -r code size <<< "$(curl -sL -o /dev/null -w '%{http_code} %{size_download}' \
     --resolve "$SITE_HOST:443:$WEB01_HOST" -u "$GATE_USER:$GATE_PASS" \
-    "https://$SITE_HOST$path" || echo "000 0")
+    "https://$SITE_HOST$path" || echo "000 0")"
   echo "  https://$SITE_HOST$path → $code ($size B)"
-  [ "$code" = "401" ] && { echo "  gate rejected creds for $GATE_USER (401) — check $SECRETS_FILE matches web01 /root/.secrets"; ok=0; continue; }
+  # if-block, not `A && { … }`: a false && list returns 1 and set -e would
+  # abort the smoke on the first non-401 probe.
+  if [ "$code" = "401" ]; then
+    echo "  gate rejected creds for $GATE_USER (401) — check $SECRETS_FILE matches web01 /root/.secrets"
+    ok=0
+    continue
+  fi
   # content-type check: a 200 that serves 0 bytes is a misconfigured vhost
   { [ "$code" = "200" ] && [ "$size" -gt 0 ]; } || ok=0
 done
