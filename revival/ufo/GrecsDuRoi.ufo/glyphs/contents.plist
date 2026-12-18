@@ -1,8 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
-  <dict>
-    <key>.notdef</key>
+  <dict><key>.notdef</key>
     <string>_notdef.glif</string>
     <key>Alpha</key>
     <string>A_lpha.glif</string>
@@ -68,6 +66,8 @@
     <string>U_psilon.titling.glif</string>
     <key>alpha</key>
     <string>alpha.glif</string>
+    <key>au</key>
+    <string>au.glif</string>
     <key>beta</key>
     <string>beta.glif</string>
     <key>chi</key>
@@ -78,6 +78,8 @@
     <string>delta.glif</string>
     <key>dialytika</key>
     <string>dialytika.glif</string>
+    <key>ei</key>
+    <string>ei.glif</string>
     <key>epsilon</key>
     <string>epsilon.glif</string>
     <key>eta</key>
@@ -102,6 +104,10 @@
     <string>omega.glif</string>
     <key>omicron</key>
     <string>omicron.glif</string>
+    <key>on</key>
+    <string>on.glif</string>
+    <key>ou</key>
+    <string>ou.glif</string>
     <key>oxia</key>
     <string>oxia.glif</string>
     <key>perispomeni</key>
@@ -130,5 +136,4 @@
     <string>xi.glif</string>
     <key>zeta</key>
     <string>zeta.glif</string>
-  </dict>
-</plist>
+  </dict></plist>
