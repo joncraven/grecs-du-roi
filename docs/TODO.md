@@ -46,10 +46,21 @@ Do not treat this file as permission to costume Gazis or to deploy.
 
 ## Phase 5 — John 1 ligatures
 
-- [ ] Fused forms from exemplars, not overlap-glue of Gazis
-- [ ] `liga`/`clig`/`dlig` only (no `rlig`)
-- [ ] HarfBuzz on/off; copy-paste still plain Greek
-- [ ] Coverage % recorded, **not** a ship gate
+- [x] P5 DONE (t_f19e5e23): all 20 letter-sequence slots drawn from ledger-validated
+      fused exemplars (revival_lig_harvest.py global ranking + revival_lig_validate.py
+      base-char identity gate, 20/20 PASS; consensus-vote drawer tools/revival_ligatures.py);
+      20 GSUB rules via `lookupflag IgnoreMarks` (1 rule/slot covers every attested
+      mark position; mark-fused variant glyphs descoped by probe) — fused forms from
+      exemplars, not overlap-glue of Gazis
+- [x] `liga`/`clig`/`dlig` only (no `rlig`); grek+DFLT scripted; clig lookup ordered
+      BEFORE liga (cross-lookup longest-match, probe-verified); `peri`/`st` = dlig
+      (honest default-off, thin evidence); circ.article deferred (abbreviation sort,
+      not a letter sequence) — written deferral in card handoff
+- [x] HarfBuzz on/off dumps `qa-evidence/revival/ligatures/on_off_dumps.json`
+      (236 word-forms, 20/20 slots firing); copy-paste NFD-multiset diff exact
+      (175/175 mapped; 0 PUA) — tools/qa_ligatures.py PASS
+- [x] Coverage % recorded, **not** a ship gate: John 1 whole-book fusion coverage
+      17.9% pairs / 53.2% words (`qa-evidence/revival/ligatures/coverage.json`)
 
 ## Phase 6 — overlay PASS then live swap
 
