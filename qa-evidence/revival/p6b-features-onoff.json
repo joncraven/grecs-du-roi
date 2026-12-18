@@ -1,0 +1,188 @@
+{
+ "chromium": {
+  "\u03bc\u03b5\u03bd": {
+   "on": 25.328125,
+   "off_ffs": 57.734375,
+   "off_fvl": 25.328125,
+   "interior_mark": false
+  },
+  "\u03c4\u03c9\u03bd": {
+   "on": 43.6875,
+   "off_ffs": 54.3125,
+   "off_fvl": 43.6875,
+   "interior_mark": false
+  },
+  "\u03bf\u03c5": {
+   "on": 28.5625,
+   "off_ffs": 38.28125,
+   "off_fvl": 28.5625,
+   "interior_mark": false
+  },
+  "\u03b5\u03b9\u03c2": {
+   "on": 27,
+   "off_ffs": 44.46875,
+   "off_fvl": 27,
+   "interior_mark": false
+  },
+  "\u03bf\u03c5\u03c2": {
+   "on": 33.484375,
+   "off_ffs": 55.03125,
+   "off_fvl": 33.484375,
+   "interior_mark": false
+  },
+  "\u03b3\u03ad\u03b3\u03bf\u03bd\u03b5\u03bd": {
+   "on": 86.703125,
+   "off_ffs": 111.671875,
+   "off_fvl": 86.703125,
+   "interior_mark": false
+  },
+  "\u1f10\u03c3\u03c4\u03b9\u03bd": {
+   "on": 78.734375,
+   "off_ffs": 84.96875,
+   "off_fvl": 78.734375,
+   "interior_mark": false
+  },
+  "\u03c4\u03bf\u03bd": {
+   "on": 43.6875,
+   "off_ffs": 46.8125,
+   "off_fvl": 43.6875,
+   "interior_mark": false
+  },
+  "\u1f26\u03bd": {
+   "on": 14.703125,
+   "off_ffs": 29.40625,
+   "off_fvl": 14.703125,
+   "interior_mark": true
+  },
+  "\u03b1\u1f50\u03c4\u03bf\u1fe6": {
+   "on": 84.125,
+   "off_ffs": 103.75,
+   "off_fvl": 84.125,
+   "interior_mark": true
+  }
+ },
+ "firefox": {
+  "\u03bc\u03b5\u03bd": {
+   "on": 25.316665649414062,
+   "off_ffs": 57.71665954589844,
+   "off_fvl": 25.316665649414062,
+   "interior_mark": false
+  },
+  "\u03c4\u03c9\u03bd": {
+   "on": 43.68333435058594,
+   "off_ffs": 54.31666564941406,
+   "off_fvl": 43.68333435058594,
+   "interior_mark": false
+  },
+  "\u03bf\u03c5": {
+   "on": 28.566665649414062,
+   "off_ffs": 38.28334045410156,
+   "off_fvl": 28.566665649414062,
+   "interior_mark": false
+  },
+  "\u03b5\u03b9\u03c2": {
+   "on": 27,
+   "off_ffs": 44.44999694824219,
+   "off_fvl": 27,
+   "interior_mark": false
+  },
+  "\u03bf\u03c5\u03c2": {
+   "on": 33.48333740234375,
+   "off_ffs": 55.01666259765625,
+   "off_fvl": 33.48333740234375,
+   "interior_mark": false
+  },
+  "\u03b3\u03ad\u03b3\u03bf\u03bd\u03b5\u03bd": {
+   "on": 86.69999694824219,
+   "off_ffs": 111.66667175292969,
+   "off_fvl": 86.69999694824219,
+   "interior_mark": false
+  },
+  "\u1f10\u03c3\u03c4\u03b9\u03bd": {
+   "on": 78.71665954589844,
+   "off_ffs": 84.96665954589844,
+   "off_fvl": 78.71665954589844,
+   "interior_mark": false
+  },
+  "\u03c4\u03bf\u03bd": {
+   "on": 43.68333435058594,
+   "off_ffs": 46.81666564941406,
+   "off_fvl": 43.68333435058594,
+   "interior_mark": false
+  },
+  "\u1f26\u03bd": {
+   "on": 14.699996948242188,
+   "off_ffs": 29.399993896484375,
+   "off_fvl": 14.699996948242188,
+   "interior_mark": true
+  },
+  "\u03b1\u1f50\u03c4\u03bf\u1fe6": {
+   "on": 84.13333129882812,
+   "off_ffs": 103.75,
+   "off_fvl": 84.13333129882812,
+   "interior_mark": true
+  }
+ },
+ "webkit": {
+  "\u03bc\u03b5\u03bd": {
+   "on": 25.328125,
+   "off_ffs": 57.734375,
+   "off_fvl": 25.328125,
+   "interior_mark": false
+  },
+  "\u03c4\u03c9\u03bd": {
+   "on": 43.6875,
+   "off_ffs": 54.3125,
+   "off_fvl": 43.6875,
+   "interior_mark": false
+  },
+  "\u03bf\u03c5": {
+   "on": 28.5625,
+   "off_ffs": 38.28125,
+   "off_fvl": 28.5625,
+   "interior_mark": false
+  },
+  "\u03b5\u03b9\u03c2": {
+   "on": 27,
+   "off_ffs": 44.46875,
+   "off_fvl": 27,
+   "interior_mark": false
+  },
+  "\u03bf\u03c5\u03c2": {
+   "on": 33.484375,
+   "off_ffs": 55.03125,
+   "off_fvl": 33.484375,
+   "interior_mark": false
+  },
+  "\u03b3\u03ad\u03b3\u03bf\u03bd\u03b5\u03bd": {
+   "on": 86.703125,
+   "off_ffs": 111.671875,
+   "off_fvl": 86.703125,
+   "interior_mark": false
+  },
+  "\u1f10\u03c3\u03c4\u03b9\u03bd": {
+   "on": 78.734375,
+   "off_ffs": 84.96875,
+   "off_fvl": 78.734375,
+   "interior_mark": false
+  },
+  "\u03c4\u03bf\u03bd": {
+   "on": 43.6875,
+   "off_ffs": 46.8125,
+   "off_fvl": 43.6875,
+   "interior_mark": false
+  },
+  "\u1f26\u03bd": {
+   "on": 14.703125,
+   "off_ffs": 29.40625,
+   "off_fvl": 14.703125,
+   "interior_mark": true
+  },
+  "\u03b1\u1f50\u03c4\u03bf\u1fe6": {
+   "on": 84.125,
+   "off_ffs": 103.75,
+   "off_fvl": 84.125,
+   "interior_mark": true
+  }
+ }
+}

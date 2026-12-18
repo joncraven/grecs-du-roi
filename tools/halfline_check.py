@@ -13,8 +13,13 @@ Method (programmatic equivalent of the estienne-compare.html visual test):
 P6a (t_59485887) additions, defaults preserve the original flagship run:
   --page PATH   render another page (e.g. src/estienne-john1-lab.html)
   --out PATH    write the JSON report somewhere other than the tracked file
-  --legacy-seg  keep the original (over-merged) scan segmentation; default
-                remains legacy so the flagship gate keeps its numbers.
+  --legacy-seg  keep the original (over-merged) scan segmentation
+
+P6b (t_a0cc572f) touched the defaults ON PURPOSE (as P6a's docstring
+announced): the flagship is now continuous prose (scan-faithful), so the
+correct flagship extraction is --continuous + --seg peaks (the corrected
+27-line ground truth). --legacy-seg and --verse (per-verse rect merge, the
+pre-P6b flagship mode) keep the historical runs reproducible.
 """
 import argparse, glob, os, json, sys
 from pathlib import Path
@@ -25,11 +30,15 @@ from playwright.sync_api import sync_playwright
 ap = argparse.ArgumentParser()
 ap.add_argument("--page", default=None, help="html to render (default: flagship)")
 ap.add_argument("--out", default=None, help="json report path (default: tracked)")
-ap.add_argument("--seg", choices=("legacy", "peaks"), default="legacy",
-                help="scan segmentation; 'peaks' is the corrected P6a method, "
-                     "default 'legacy' keeps the flagship gate's numbers")
-ap.add_argument("--continuous", action="store_true",
-                help="extract render lines as continuous prose (lab page)")
+ap.add_argument("--seg", choices=("legacy", "peaks"), default="peaks",
+                help="scan segmentation; 'peaks' is the corrected P6a method "
+                     "(scan truth = 27 body lines), 'legacy' keeps the "
+                     "over-merged 21-line numbers")
+ap.add_argument("--continuous", action="store_true", default=True,
+                help="extract render lines as continuous prose — the P6b "
+                     "flagship layout and the lab page")
+ap.add_argument("--verse", action="store_true",
+                help="legacy flagship mode: per-verse rect merge (pre-P6b DOM)")
 ARGS = ap.parse_args()
 
 base = str(Path(__file__).resolve().parent.parent)
@@ -77,8 +86,8 @@ JS_CONTINUOUS = """() => {
 }"""
 
 page = ARGS.page or base + "/src/estienne-john1.html"
-viewport = {"width": 1000, "height": 900} if not ARGS.continuous \
-    else {"width": 812, "height": 1276}  # lab page: 1 CSS px == 1 scan px
+viewport = {"width": 1000, "height": 900} if ARGS.verse \
+    else {"width": 812, "height": 1276}  # continuous: scan sheet scale
 
 with sync_playwright() as p:
     b = p.chromium.launch(executable_path=chromium[-1])
@@ -86,7 +95,7 @@ with sync_playwright() as p:
     url = "file://" + (page if page.startswith("/") else base + "/" + page)
     pg.goto(url)
     pg.wait_for_timeout(700)
-    data = pg.evaluate(JS_CONTINUOUS if ARGS.continuous else JS)
+    data = pg.evaluate(JS if ARGS.verse else JS_CONTINUOUS)
     b.close()
 
 lines = data["lines"]

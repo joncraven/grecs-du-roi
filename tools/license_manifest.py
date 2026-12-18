@@ -29,6 +29,14 @@ ENTRIES = {
         "New family; exemplar-averaged revival from Estienne 1550 PD metal "
         "impressions (not a GFS Gazis derivative). Built by tools/revival_build.py "
         "from revival/ufo/GrecsDuRoi.ufo"),
+    "grecs-du-roi.woff2": (
+        "GrecsDuRoi", "OFL-1.1", "OFL-GrecsDuRoi.txt",
+        "Flagship webfont (P6b swap t_a0cc572f): woff2 flavor of "
+        "grecs-du-roi.otf (John 1 cmap + P4 marks + P5 liga/clig/dlig)"),
+    "grecs-du-roi-lab.woff2": (
+        "GrecsDuRoi", "OFL-1.1", "OFL-GrecsDuRoi.txt",
+        "P6a lab-route flavor of grecs-du-roi.otf, consumed by "
+        "src/estienne-john1-lab.html only (never deployed to the flagship URL)"),
     "grecs-roi-greek.woff2": (
         "GrecsRoi Greek", "OFL-1.1", "OFL-GFSGazis.txt",
         "Derivative of GFS Gazis (OFL); rebuilt by tools/build_typography.py"),

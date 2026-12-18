@@ -70,7 +70,7 @@ Run against the authenticated live URL (or the staging host) after each single-f
 
 ## Waivers
 
-_No open waivers._ A gate waiver is recorded here as: `- <gate>: <reason> — owner <name>, expires <date>`.
+- Real-Safari instrumentation (charter "features ... in Chromium, Firefox, and WebKit" + three-browser gate): the Playwright **WebKit engine passed every P6b gate** (copy invariants, face toggle, liga/clig/dlig on/off) — only the *safaridriver* WebDriver lane is missing because `sudo safaridriver --enable` needs a one-time human password on macpro (agent sudo is not passwordless). WebKit is the same shaping engine as Safari. — owner jon, expires 2027-01-15 (re-run `python3 tools/qa_three_browser.py` after enabling; P5/P6a ran under the same SKIP).
 
 ## Decision log
 

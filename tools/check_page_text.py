@@ -65,7 +65,12 @@ def check_copy(name, copied, verse_pairs=None, expected=None):
     pua = [c for c in copied if 0xE000 <= ord(c) <= 0xF8FF or 0xF0000 <= ord(c)]
     if pua:
         fails.append(f"{name}: {len(pua)} PUA chars in copy: {pua[:5]!r}")
-    if "ἦν ὁ λόγος" not in copied:
+    # NFC-normalize the copy for literal checks: the flagship ships NFD text
+    # (P6b t_a0cc572f) so all three engines shape through the revival cmap;
+    # NFD copy IS ordinary polytonic Greek (canonical equivalence) and the
+    # per-verse comparison below already NFC-normalizes both sides.
+    copied_nfc = unicodedata.normalize("NFC", copied)
+    if "ἦν ὁ λόγος" not in copied_nfc:
         fails.append(f"{name}: John 1:1 core phrase missing from copy")
     # Nomina-sacra letters must survive copy as real Unicode (not PUA).
     # The folio's verified contractions are the Υ-final set (ΘΥ/ΙΥ/ΧΥ,

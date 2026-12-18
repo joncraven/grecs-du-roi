@@ -108,6 +108,13 @@ Three compounding causes, in order of size:
 
 ## P6b handoff
 
+* **UPDATE (P6b t_a0cc572f, 2026-12-18):** sweep re-run after P5 landed —
+  the P5 ligature/advance work shifted the fit: **fs 30.0 / lh 1.0** now
+  yields 27 render lines at measure 499 (fs 28 yields 25; lab overlay FAIL
+  with the P5 build at the old defaults, PASS at fs 30 —
+  `qa-evidence/revival/measure/sweep.json`). Flagship bake-in: font-size
+  6.0121cqw (measure/30 ratio), line-height 1.0, continuous `.verse`
+  inline, initial 3.4em floated. Overlay flagship PASS: worst 0.0 px.
 * The overlay maps render→scan with an endpoint-anchored linear fit, so
   absolute scale is irrelevant to the gate; the line-breaking invariant is
   the **ratio measure/font-size** and pitch/font-size. Lab values: 499/28 =

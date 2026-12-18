@@ -23,11 +23,13 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from repo_paths import PAGE, CURSIVE_WOFF2, ROOT  # noqa: E402
 
-FLAGSHIP_MAX_BYTES = 20_000
+FLAGSHIP_MAX_BYTES = 24_000
 LAB_TOKENS = ("data-wkey", "scan-pane", "review-marks", "estienne-compare")
 V1_CURSIVE_SHA256_16 = "4369ee291de96580"
 V1_CURSIVE_SIZE = 38172
 V1_HTML_SIZE = 15185
+# P6b (t_a0cc572f) flagship swap: the reading face is the GrecsDuRoi revival.
+REVIVAL_WOFF2 = ROOT / "src" / "fonts" / "grecs-du-roi.woff2"
 
 
 def fail(msg: str, fails: list[str]) -> None:
@@ -73,7 +75,9 @@ def main() -> int:
         fail(f"{len(pua)} PUA codepoints in HTML", fails)
     else:
         print("ok 0 PUA")
-    if "ἦν ὁ λόγος" not in text:
+    # NFD-aware: the page ships decomposed text (P6b) — compare normalized.
+    if unicodedata.normalize("NFC", unicodedata.normalize("NFD", text)).find("ἦν ὁ λόγος") < 0 \
+       and "ἦν ὁ λόγος" not in text:
         fail("John 1:1 core phrase missing", fails)
     else:
         print("ok John 1:1 present")
@@ -111,7 +115,27 @@ def main() -> int:
                 fails,
             )
         else:
-            print("ok cursive woff2 is v1-published face")
+            print("ok cursive woff2 is v1-published face (specimen page)")
+
+    # P6b flagship swap: the @font-face must point at the revival woff2 and
+    # its ?v= cache-bust token must PAIR to that file's content sha256
+    # (rebuild lesson P5.8: stable URL + changed bytes = stale cache).
+    if not REVIVAL_WOFF2.is_file():
+        fail(f"revival woff2 missing: {REVIVAL_WOFF2}", fails)
+    else:
+        rv_bytes = REVIVAL_WOFF2.read_bytes()
+        rv_sha = hashlib.sha256(rv_bytes).hexdigest()
+        print(f"revival woff2 bytes: {len(rv_bytes)} sha256 {rv_sha}")
+        url = f'fonts/grecs-du-roi.woff2?v={rv_sha[:12]}'
+        if url not in text:
+            fail(f"@font-face src not paired to revival sha — expected {url!r} "
+                 "(run tools/build_estienne_page.py after any font rebuild)", fails)
+        else:
+            print("ok flagship @font-face = grecs-du-roi.woff2, cache-bust paired")
+        if '"GrecsDuRoi", "Cardo Polytonic"' not in text:
+            fail("body font stack does not lead with the GrecsDuRoi revival", fails)
+        else:
+            print("ok body stack leads with GrecsDuRoi")
 
     print(f"repo root: {ROOT}")
     if fails:

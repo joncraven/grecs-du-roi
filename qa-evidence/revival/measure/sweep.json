@@ -8,121 +8,121 @@
    "fs": 26.0,
    "init": "3.4",
    "lh": 1.1538,
-   "lines": 25,
-   "full_lines": 24,
+   "lines": 23,
+   "full_lines": 22,
    "render_pitch": 29.98
   },
   {
    "fs": 26.0,
    "init": "4.6",
    "lh": 1.1538,
-   "lines": 25,
+   "lines": 23,
+   "full_lines": 22,
+   "render_pitch": 29.98
+  },
+  {
+   "fs": 27.0,
+   "init": "3.4",
+   "lh": 1.1111,
+   "lines": 24,
    "full_lines": 24,
    "render_pitch": 29.98
   },
   {
    "fs": 27.0,
-   "init": "3.4",
-   "lh": 1.1111,
-   "lines": 26,
-   "full_lines": 25,
-   "render_pitch": 29.98
-  },
-  {
-   "fs": 27.0,
    "init": "4.6",
    "lh": 1.1111,
-   "lines": 26,
-   "full_lines": 25,
+   "lines": 24,
+   "full_lines": 24,
    "render_pitch": 29.98
   },
   {
    "fs": 28.0,
    "init": "3.4",
    "lh": 1.0714,
-   "lines": 27,
-   "full_lines": 26,
+   "lines": 25,
+   "full_lines": 25,
    "render_pitch": 29.98
   },
   {
    "fs": 28.0,
    "init": "4.6",
    "lh": 1.0714,
+   "lines": 25,
+   "full_lines": 25,
+   "render_pitch": 29.98
+  },
+  {
+   "fs": 28.5,
+   "init": "3.4",
+   "lh": 1.0526,
+   "lines": 25,
+   "full_lines": 25,
+   "render_pitch": 29.98
+  },
+  {
+   "fs": 28.5,
+   "init": "4.6",
+   "lh": 1.0526,
+   "lines": 25,
+   "full_lines": 25,
+   "render_pitch": 29.98
+  },
+  {
+   "fs": 29.0,
+   "init": "3.4",
+   "lh": 1.0345,
+   "lines": 26,
+   "full_lines": 25,
+   "render_pitch": 30.0
+  },
+  {
+   "fs": 29.0,
+   "init": "4.6",
+   "lh": 1.0345,
+   "lines": 26,
+   "full_lines": 25,
+   "render_pitch": 30.0
+  },
+  {
+   "fs": 30.0,
+   "init": "3.4",
+   "lh": 1.0,
    "lines": 27,
    "full_lines": 26,
-   "render_pitch": 29.98
-  },
-  {
-   "fs": 28.5,
-   "init": "3.4",
-   "lh": 1.0526,
-   "lines": 28,
-   "full_lines": 27,
-   "render_pitch": 29.98
-  },
-  {
-   "fs": 28.5,
-   "init": "4.6",
-   "lh": 1.0526,
-   "lines": 28,
-   "full_lines": 27,
-   "render_pitch": 29.98
-  },
-  {
-   "fs": 29.0,
-   "init": "3.4",
-   "lh": 1.0345,
-   "lines": 28,
-   "full_lines": 27,
-   "render_pitch": 30.0
-  },
-  {
-   "fs": 29.0,
-   "init": "4.6",
-   "lh": 1.0345,
-   "lines": 28,
-   "full_lines": 27,
-   "render_pitch": 30.0
-  },
-  {
-   "fs": 30.0,
-   "init": "3.4",
-   "lh": 1.0,
-   "lines": 29,
-   "full_lines": 28,
    "render_pitch": 30.0
   },
   {
    "fs": 30.0,
    "init": "4.6",
    "lh": 1.0,
-   "lines": 29,
-   "full_lines": 28,
+   "lines": 27,
+   "full_lines": 26,
    "render_pitch": 30.0
   },
   {
    "fs": 31.0,
    "init": "3.4",
    "lh": 0.9677,
-   "lines": 30,
-   "full_lines": 29,
+   "lines": 28,
+   "full_lines": 27,
    "render_pitch": 29.98
   },
   {
    "fs": 31.0,
    "init": "4.6",
    "lh": 0.9677,
-   "lines": 30,
-   "full_lines": 29,
+   "lines": 28,
+   "full_lines": 27,
    "render_pitch": 29.98
   }
  ],
  "winner": {
-  "fs": 28.0,
+  "fs": 30.0,
   "init": "3.4",
-  "lh": 1.0714,
+  "lh": 1.0,
   "lines": 27,
   "full_lines": 26,
-  "render_pitch": 29.98
+  "render_pitch": 30.0
  }
 }

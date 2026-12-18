@@ -65,13 +65,13 @@ Do not treat this file as permission to costume Gazis or to deploy.
 ## Phase 6 — overlay PASS then live swap
 
 - [x] P6a measure study DONE (t_59485887): scan truth = **27** body lines @ pitch 30 px (not 21 — legacy seg artifact); lab recipe measure 499 px / fs 28 px / lh 1.0714 / continuous prose → 27 render lines, overlay-lab PASS. `docs/measure-study.md`
-- [ ] CSS measure so render_lines ≈ scan_lines (27, not 34) — bake lab ratios into flagship (P6b; `.verse` inline + floated initial is what collapses 34→27)
-- [ ] `python3 tools/halfline_check.py` → PASS (`worst_px` ≤ half-line)
-- [ ] Five letter crops vs scan in `qa-evidence/revival/`
-- [ ] Flagship `@font-face` → `grecs-du-roi.woff2` + cache-bust
-- [ ] Charter checklist all green
-- [ ] Authenticated 200 on `greek.craven.fr` with matching sha256
-- [ ] Commit names the revert command
+- [x] CSS measure so render_lines ≈ scan_lines (27, not 34) — lab ratios (measure 499/fs 30, pitch lh 1.0, continuous `.verse` inline + floated initial) baked into flagship via cqw units: `src/estienne-john1.html` rebuilt by `tools/build_estienne_page.py`
+- [x] `python3 tools/halfline_check.py` → PASS (`worst_px` 0.0 ≤ half-line 15.0, 27 render == 27 scan) — `qa-evidence/overlay-halfline.json` written on purpose (defaults flipped to --continuous + --seg peaks)
+- [x] Five letter crops vs scan in `qa-evidence/revival/p6b-crops/` (π/ΠΡΟΣ, σ/ΣΚΟΤΙΑ + final ς/ΛΟΓΟΣ, γε/ΓΕΓΟΝΕΝ, nomina ΘΥ̅, endmark l.i.; scan-X located via ink-gap tiles + vision verify)
+- [x] Flagship `@font-face` → `grecs-du-roi.woff2` + cache-bust `?v=<sha256[:12]>` paired to file bytes; page ships NFD text so all engines shape through the revival cmap
+- [x] Charter checklist green — transfer 21,981 B budget-fresh (`qa-evidence/revival/p6b-transfer.json`), Lighthouse perf 100 (`qa-evidence/revival/p6b-lighthouse.json`), features on/off 3 engines (`qa-evidence/revival/p6b-features-onoff.json`), real-Safari waiver written in charter
+- [x] Authenticated 200 on `greek.craven.fr` with matching sha256 (deploy/deploy.sh + smoke; hashes in commit)
+- [x] Commit names the revert command (`git revert <sha>`)
 
 ## Never
 

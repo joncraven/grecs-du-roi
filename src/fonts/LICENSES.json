@@ -37,12 +37,30 @@
       "license_file": "OFL-GFSDidot.txt",
       "license_sha256": "9e19c0d2e7e7adcbe9dfd0749e34dda41e7e356e0f2cc082d61d2fc9b6e0cef7"
     },
+    "grecs-du-roi-lab.woff2": {
+      "family": "GrecsDuRoi",
+      "license": "OFL-1.1",
+      "provenance": "P6a lab-route flavor of grecs-du-roi.otf, consumed by src/estienne-john1-lab.html only (never deployed to the flagship URL)",
+      "sha256": "00e6a1888cab4a6513682f77eda57c1ce91bbcca33aa83aa4fb1e9d00b9b8f3f",
+      "bytes": 12960,
+      "license_file": "OFL-GrecsDuRoi.txt",
+      "license_sha256": "98794c7b60f140512c79eb623d854879cd4cc66569a8e941c59c170133ea2ad1"
+    },
     "grecs-du-roi.otf": {
       "family": "GrecsDuRoi",
       "license": "OFL-1.1",
       "provenance": "New family; exemplar-averaged revival from Estienne 1550 PD metal impressions (not a GFS Gazis derivative). Built by tools/revival_build.py from revival/ufo/GrecsDuRoi.ufo",
-      "sha256": "dd4de5323abe3e767bcabbeb0173d1ed2f89d8170dd9cddb26aa8ae453615bf0",
-      "bytes": 23620,
+      "sha256": "549cc612d962cc5571d1378c3cc4beeae2f9ecfd75fc118bb83f7288158aac75",
+      "bytes": 34584,
+      "license_file": "OFL-GrecsDuRoi.txt",
+      "license_sha256": "98794c7b60f140512c79eb623d854879cd4cc66569a8e941c59c170133ea2ad1"
+    },
+    "grecs-du-roi.woff2": {
+      "family": "GrecsDuRoi",
+      "license": "OFL-1.1",
+      "provenance": "Flagship webfont (P6b swap t_a0cc572f): woff2 flavor of grecs-du-roi.otf (John 1 cmap + P4 marks + P5 liga/clig/dlig)",
+      "sha256": "30136d27eae053b1696b7a57a44aba2d65224fc8c5673f7f0fe7d74aad8994aa",
+      "bytes": 15552,
       "license_file": "OFL-GrecsDuRoi.txt",
       "license_sha256": "98794c7b60f140512c79eb623d854879cd4cc66569a8e941c59c170133ea2ad1"
     },

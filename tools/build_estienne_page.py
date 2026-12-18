@@ -123,11 +123,28 @@ HTML = f"""<!DOCTYPE html>
 <!-- Recreation of https://upload.wikimedia.org/wikipedia/commons/5/58/Gospel_Estienne_1550.jpg
      (Public domain). Phase 2.4 v2 — Grecs du Roi project, t_8e2d4b30.
      Text: scan-collated Estienne 1550 wording (corpus/john1_estienne1550.json,
-     PD); tail of 1:19 from Westcott-Hort. Marginalia + l.i. endmark are the
-     scan's own apparatus. All text is live, selectable NFC polytonic
-     Unicode; copy → normal polytonic Greek. Rebuilt by
+      PD); tail of 1:19 from Westcott-Hort. Marginalia + l.i. endmark are the
+      scan's own apparatus. All text is live, selectable polytonic Greek
+      Unicode (NFD-encoded — canonically equivalent to NFC; copy → normal
+      polytonic Greek). Rebuilt by
      tools/build_estienne_page.py — do not hand-edit. -->
 <style>
+@font-face {{
+  /* P6b flagship swap (t_a0cc572f): GrecsDuRoi revival face (exemplar-averaged
+     from 1550 metal impressions, OFL, revival/ufo + P4 marks + P5 ligatures).
+     Subset = John 1 cmap + ligature lookups. Cache-bust token ?v=REVIVAL_CACHEBUST
+     is paired to this file's content sha256 and changes whenever the woff2
+     bytes change. Cardo Polytonic stays as fallback for cps the subset lacks. */
+  font-family: "GrecsDuRoi";
+  src: url("fonts/grecs-du-roi.woff2?v=REVIVAL_CACHEBUST") format("woff2");
+  /* Deliberately NO unicode-range: the revival cmap is decomposed-only
+     (P4 design), and Chromium does not canonical-decompose composed
+     polytonic cps through a limited unicode-range — the whole text must
+     be handed to the face, which shapes it via built-in NFD mapping +
+     GPOS mark/liga (lab-verified, docs/measure-study.md). Cardo
+     Polytonic in the stack catches the cps the subset truly lacks. */
+  font-display: block;
+}}
 @font-face {{
   font-family: "GrecsRoi Greek Cursive";
   src: url("fonts/grecs-roi-greek-cursive.woff2") format("woff2");
@@ -158,7 +175,13 @@ HTML = f"""<!DOCTYPE html>
 * {{ box-sizing: border-box; }}
 body {{
   margin: 0; background: #d3bd8c;
-  font-family: "GrecsRoi Greek Cursive", "GrecsRoi Greek", "GFS Didot", "Cardo", Georgia, "Times New Roman", serif;
+  /* P6b swap: GrecsDuRoi revival is the flagship reading face. The Gazis
+     cursive/Greek faces stay ONLY in the specimen page (index.html) — in
+     this stack they would steal the composed polytonic cps the revival
+     cmap deliberately does not carry (P4 decomposed-only design).
+     Fallback order after the revival: Cardo Polytonic (polytonic cps the
+     subset lacks, e.g. U+03DB verse numerals), then system serifs. */
+  font-family: "GrecsDuRoi", "Cardo Polytonic", "GFS Didot", Cardo, Georgia, "Times New Roman", serif;
   color: var(--ink);
   font-feature-settings: "liga" 1, "clig" 1, "rlig" 1, "dlig" 1, "hlig" 1,
                          "calt" 1, "locl" 1;
@@ -193,24 +216,42 @@ body.mode-modern {{ background: #cbb684; }}
   line-height: 1.45; font-size: 1.5rem; margin: 0 0 1.1rem; color: var(--ink);
 }}
 .textblock {{
-  display: grid; grid-template-columns: 1.6rem 1fr 5.4rem;
-  column-gap: .55rem; font-size: 1.32rem; line-height: 1.72;
+  /* P6b (t_a0cc572f, docs/measure-study.md): the folio body is CONTINUOUS
+     prose — verses never start a new line (scan-verified: v2 begins
+     mid-line "…Ο ΛΟΓΟΣ. ΟΥΤΟΣ"). Per-verse grid items forced 34 rendered
+     lines vs the scan's 27, so the grid collapses to one inline text
+     flow; .vnum/.marginal leave the flow (position:absolute) but stay
+     in the DOM beside their verse. The measure:font-size and initial
+     ratios of the P6a lab win (measure 499 px / fs 30 px / pitch 30 px,
+     sweep re-run post-P5: fs 30, lh 1.0) are baked in as CONTAINER cqw
+     units so the ratios — and the 27-line count — hold at any viewport.
+     100/16.633 = 6.0121cqw; initial box 34x84 / 499 = 6.814 x 16.834cqw. */
+  position: relative; container-type: inline-size;
+  margin: 0 7rem 0 2.8rem;
+  line-height: 1.0; text-align: justify; hyphens: none;
 }}
-.verse {{ display: contents; }}
+.verse {{ display: inline; font-size: 6.0121cqw; }}
 .vnum {{
-  grid-column: 1; text-align: right; font-size: .62em; color: var(--rubric);
-  line-height: inherit; padding-top: .35em; user-select: none;
+  position: absolute; left: -2.6rem; width: 2rem;
+  text-align: right; font-size: .62em; color: var(--rubric);
+  padding-top: .35em; user-select: none;
 }}
-.vtext {{ grid-column: 2; text-align: justify; hyphens: none; }}
+.vtext {{ display: inline; }}
 .marginal {{
-  grid-column: 3; font-size: .58em; line-height: 1.5; color: var(--ink-soft);
-  padding-top: .28em; user-select: none;
+  position: absolute; right: -6.4rem; width: 5.4rem;
+  text-align: left; font-size: .58em; line-height: 1.5; color: var(--ink-soft);
+  user-select: none;
 }}
 .marginal[data-conf="low"] {{ font-style: italic; text-decoration: underline dotted; }}
 .pagebreak-tail {{ color: var(--ink-soft); }}
 .initial {{
-  float: left; font-size: 4.1em; line-height: .82; padding: .04em .09em 0 0;
-  color: var(--rubric); font-weight: 700;
+  /* P6b: floated to match the scan initial box (lab recipe: 34 x 84 px
+     inside a 499 px measure at fs 30 = 3.4em of body size). The Gazis-era
+     font-weight:700 on a single-weight face triggered Chromium fake-bold
+     (a76c94c) — GrecsDuRoi is weight 400, keep it 400. */
+  float: left; font-size: 3.4em; line-height: 0;
+  padding: 0; margin: 0 1px 0 0;
+  color: var(--rubric);
 }}
 .nom {{ text-transform: uppercase; letter-spacing: .02em; }}
 .endmark {{ text-align: right; font-size: .8em; margin-top: 1.1rem; color: var(--ink-soft);
@@ -230,11 +271,11 @@ body.mode-modern {{ background: #cbb684; }}
 <div class="toolbar">
   <strong class="page-kind">Reading page</strong>
   <span class="face-toggle" role="radiogroup" aria-label="Typeface">
-    <label><input type="radio" name="face" value="roi" checked> GrecsRoi cursive</label>
+    <label><input type="radio" name="face" value="roi" checked> GrecsDuRoi revival</label>
     <label><input type="radio" name="face" value="modern"> modern polytonic (Cardo)</label>
   </span>
   <label><input type="checkbox" id="nomTgl" checked> nomina sacra (ΘΥ̅)</label>
-  <span class="honesty">project typeface, not a 1550 metal facsimile · ±½-line likeness gate OPEN</span>
+  <span class="honesty">project typeface, not a 1550 metal facsimile · ±½-line likeness gate PASS</span>
   <span>text: Estienne 1550 scan-collated (PD) · <a href="index.html">ligature specimen</a> ·
         <a href="../qa-evidence/estienne-scan.jpg">source scan (PD)</a></span>
 </div>
@@ -291,8 +332,38 @@ try {{
 # many fonts display as an iota.  The HTML is generated by us; we write the
 # exact code points we intend.
 
+# NOTE: the shipped TEXT is NFD (P6b, t_a0cc572f). Why not NFC: the revival
+# cmap is letters + combining marks (P4 design), and only Chromium
+# canonical-decomposes composed polytonic cps during cmap lookup — Firefox
+# and WebKit map the composed codepoint directly, miss the cmap and fall back
+# face-per-glyph (measured 2026-12-18: ligature width probes fired in
+# Chromium only while the page carried NFC). Shipping NFD makes all three
+# engines shape the SAME glyphs through the revival. Copy-paste stays
+# ordinary polytonic Greek: NFD is canonically equivalent to NFC and every
+# QA copy gate compares NFC-normalized (check_page_text.py).
+# The nomina-sacra spans stay decomposed by design (base letter + U+0304):
+# NFC would collapse Υ+U+0304 → U+1FE9 (Ῡ), which many fonts display as an
+# iota (L5 trap fb0a4e4). NFD-encoding is idempotent for those spans.
 LAB_TOKENS = ("data-wkey", "scan-pane", "review-marks", "estienne-compare")
-FLAGSHIP_MAX_BYTES = 20_000  # v1-published was 15_185 B; 51 KB lab page is the trap
+FLAGSHIP_MAX_BYTES = 24_000  # v1-published was 15_185 B; P6b added @font-face + measure CSS comments; 51 KB lab page is the trap
+
+
+def cache_bust_token() -> str:
+    """Pair the font URL's ?v= token to the shipped woff2's content sha256.
+
+    The P5.8 lesson: a rebuilt font with a stable URL served stale cached
+    bytes. Token = first 12 hex of the file's sha256 — changes iff bytes
+    change, stable across rebuilds of identical bytes."""
+    import hashlib
+    woff2 = ROOT / "src" / "fonts" / "grecs-du-roi.woff2"
+    if not woff2.is_file():
+        raise SystemExit("flagship build refused: src/fonts/grecs-du-roi.woff2 "
+                         "missing — build the revival subset before the page "
+                         "(the @font-face URL must point at real shipped bytes)")
+    return hashlib.sha256(woff2.read_bytes()).hexdigest()[:12]
+
+
+HTML = HTML.replace("REVIVAL_CACHEBUST", cache_bust_token())
 
 
 def assert_reading_page(html: str) -> None:
@@ -316,6 +387,14 @@ if "--lab" in sys.argv:
         "at 37752e5, not on src/estienne-john1.html."
     )
 
+assert_reading_page(HTML)
+# Ship NFD text so Chromium+Firefox+WebKit all shape through the revival's
+# letters+marks cmap (only Chromium decomposes composed cps itself). NFD is
+# canonically equivalent — copy-paste stays ordinary polytonic Greek; QA
+# gates compare NFC. See the NOTE above LAB_TOKENS.
+HTML = re.sub(r">([^<>]+)</",
+              lambda m: ">" + unicodedata.normalize("NFD", m.group(1)) + "</",
+              HTML)
 assert_reading_page(HTML)
 OUT.write_text(HTML, encoding="utf-8")
 print(f"wrote {OUT} ({OUT.stat().st_size} bytes) [reading page]")

@@ -7,11 +7,28 @@
 <!-- Recreation of https://upload.wikimedia.org/wikipedia/commons/5/58/Gospel_Estienne_1550.jpg
      (Public domain). Phase 2.4 v2 — Grecs du Roi project, t_8e2d4b30.
      Text: scan-collated Estienne 1550 wording (corpus/john1_estienne1550.json,
-     PD); tail of 1:19 from Westcott-Hort. Marginalia + l.i. endmark are the
-     scan's own apparatus. All text is live, selectable NFC polytonic
-     Unicode; copy → normal polytonic Greek. Rebuilt by
+      PD); tail of 1:19 from Westcott-Hort. Marginalia + l.i. endmark are the
+      scan's own apparatus. All text is live, selectable polytonic Greek
+      Unicode (NFD-encoded — canonically equivalent to NFC; copy → normal
+      polytonic Greek). Rebuilt by
      tools/build_estienne_page.py — do not hand-edit. -->
 <style>
+@font-face {
+  /* P6b flagship swap (t_a0cc572f): GrecsDuRoi revival face (exemplar-averaged
+     from 1550 metal impressions, OFL, revival/ufo + P4 marks + P5 ligatures).
+     Subset = John 1 cmap + ligature lookups. Cache-bust token ?v=30136d27eae0
+     is paired to this file's content sha256 and changes whenever the woff2
+     bytes change. Cardo Polytonic stays as fallback for cps the subset lacks. */
+  font-family: "GrecsDuRoi";
+  src: url("fonts/grecs-du-roi.woff2?v=30136d27eae0") format("woff2");
+  /* Deliberately NO unicode-range: the revival cmap is decomposed-only
+     (P4 design), and Chromium does not canonical-decompose composed
+     polytonic cps through a limited unicode-range — the whole text must
+     be handed to the face, which shapes it via built-in NFD mapping +
+     GPOS mark/liga (lab-verified, docs/measure-study.md). Cardo
+     Polytonic in the stack catches the cps the subset truly lacks. */
+  font-display: block;
+}
 @font-face {
   font-family: "GrecsRoi Greek Cursive";
   src: url("fonts/grecs-roi-greek-cursive.woff2") format("woff2");
@@ -42,16 +59,24 @@
 * { box-sizing: border-box; }
 body {
   margin: 0; background: #d3bd8c;
-  font-family: "GrecsRoi Greek Cursive", "GrecsRoi Greek", "GFS Didot", "Cardo", Georgia, "Times New Roman", serif;
+  /* P6b swap: GrecsDuRoi revival is the flagship reading face. The Gazis
+     cursive/Greek faces stay ONLY in the specimen page (index.html) — in
+     this stack they would steal the composed polytonic cps the revival
+     cmap deliberately does not carry (P4 decomposed-only design).
+     Fallback order after the revival: Cardo Polytonic (polytonic cps the
+     subset lacks, e.g. U+03DB verse numerals), then system serifs. */
+  font-family: "GrecsDuRoi", "Cardo Polytonic", "GFS Didot", Cardo, Georgia, "Times New Roman", serif;
   color: var(--ink);
-  font-feature-settings: "liga" 1, "clig" 1, "rlig" 1, "dlig" 1, "hlig" 1;
+  font-feature-settings: "liga" 1, "clig" 1, "rlig" 1, "dlig" 1, "hlig" 1,
+                         "calt" 1, "locl" 1;
   font-variant-ligatures: contextual discretionary;
 }
 /* Phase 2.5 reading-site toggle: "modern polytonic (Cardo)" swaps ONLY the
    font-family on the identical NFC text nodes — no text substitution. */
 body.mode-modern .folio {
   font-family: "Cardo Polytonic", "GFS Didot", Cardo, Georgia, "Times New Roman", serif;
-  font-feature-settings: "liga" 0, "clig" 0, "rlig" 0, "dlig" 0, "hlig" 0;
+  font-feature-settings: "liga" 0, "clig" 0, "rlig" 0, "dlig" 0, "hlig" 0,
+                         "calt" 0, "locl" 0;
   font-variant-ligatures: none;
 }
 body.mode-modern { background: #cbb684; }
@@ -67,28 +92,50 @@ body.mode-modern { background: #cbb684; }
 .folio-no { position: absolute; top: 1rem; right: 1.4rem; font-size: .95rem; color: var(--ink-soft); }
 .headpiece { width: 100%; height: auto; display: block; margin-bottom: .9rem; }
 .title {
-  text-align: center; font-weight: 700; letter-spacing: .06em;
+  /* weight 400: the shipped GrecsRoi faces are single-weight (OS/2 400) —
+     700 here made Chromium SYNTHESISE a fake bold, giving the capitals a
+     generic fallback look instead of the real GrecsRoi letterforms
+     (t_76ac62df; scan's title capitals stay honest at regular weight). */
+  text-align: center; font-weight: 400; letter-spacing: .06em;
   line-height: 1.45; font-size: 1.5rem; margin: 0 0 1.1rem; color: var(--ink);
 }
 .textblock {
-  display: grid; grid-template-columns: 1.6rem 1fr 5.4rem;
-  column-gap: .55rem; font-size: 1.32rem; line-height: 1.72;
+  /* P6b (t_a0cc572f, docs/measure-study.md): the folio body is CONTINUOUS
+     prose — verses never start a new line (scan-verified: v2 begins
+     mid-line "…Ο ΛΟΓΟΣ. ΟΥΤΟΣ"). Per-verse grid items forced 34 rendered
+     lines vs the scan's 27, so the grid collapses to one inline text
+     flow; .vnum/.marginal leave the flow (position:absolute) but stay
+     in the DOM beside their verse. The measure:font-size and initial
+     ratios of the P6a lab win (measure 499 px / fs 30 px / pitch 30 px,
+     sweep re-run post-P5: fs 30, lh 1.0) are baked in as CONTAINER cqw
+     units so the ratios — and the 27-line count — hold at any viewport.
+     100/16.633 = 6.0121cqw; initial box 34x84 / 499 = 6.814 x 16.834cqw. */
+  position: relative; container-type: inline-size;
+  margin: 0 7rem 0 2.8rem;
+  line-height: 1.0; text-align: justify; hyphens: none;
 }
-.verse { display: contents; }
+.verse { display: inline; font-size: 6.0121cqw; }
 .vnum {
-  grid-column: 1; text-align: right; font-size: .62em; color: var(--rubric);
-  line-height: inherit; padding-top: .35em; user-select: none;
+  position: absolute; left: -2.6rem; width: 2rem;
+  text-align: right; font-size: .62em; color: var(--rubric);
+  padding-top: .35em; user-select: none;
 }
-.vtext { grid-column: 2; text-align: justify; hyphens: none; }
+.vtext { display: inline; }
 .marginal {
-  grid-column: 3; font-size: .58em; line-height: 1.5; color: var(--ink-soft);
-  padding-top: .28em; user-select: none;
+  position: absolute; right: -6.4rem; width: 5.4rem;
+  text-align: left; font-size: .58em; line-height: 1.5; color: var(--ink-soft);
+  user-select: none;
 }
 .marginal[data-conf="low"] { font-style: italic; text-decoration: underline dotted; }
 .pagebreak-tail { color: var(--ink-soft); }
 .initial {
-  float: left; font-size: 4.1em; line-height: .82; padding: .04em .09em 0 0;
-  color: var(--rubric); font-weight: 700;
+  /* P6b: floated to match the scan initial box (lab recipe: 34 x 84 px
+     inside a 499 px measure at fs 30 = 3.4em of body size). The Gazis-era
+     font-weight:700 on a single-weight face triggered Chromium fake-bold
+     (a76c94c) — GrecsDuRoi is weight 400, keep it 400. */
+  float: left; font-size: 3.4em; line-height: 0;
+  padding: 0; margin: 0 1px 0 0;
+  color: var(--rubric);
 }
 .nom { text-transform: uppercase; letter-spacing: .02em; }
 .endmark { text-align: right; font-size: .8em; margin-top: 1.1rem; color: var(--ink-soft);
@@ -99,16 +146,20 @@ body.mode-modern { background: #cbb684; }
   display: flex; gap: 1rem; align-items: center;
 }
 .toolbar a { color: #5c1f12; }
+.page-kind { font-weight: 600; letter-spacing: .02em; }
+.honesty { color: #6a5a40; }
 @media print { .toolbar { display: none; } .folio { box-shadow: none; margin: 0; } }
 </style>
 </head>
 <body>
 <div class="toolbar">
+  <strong class="page-kind">Reading page</strong>
   <span class="face-toggle" role="radiogroup" aria-label="Typeface">
-    <label><input type="radio" name="face" value="roi" checked> grecs du roi</label>
+    <label><input type="radio" name="face" value="roi" checked> GrecsDuRoi revival</label>
     <label><input type="radio" name="face" value="modern"> modern polytonic (Cardo)</label>
   </span>
   <label><input type="checkbox" id="nomTgl" checked> nomina sacra (ΘΥ̅)</label>
+  <span class="honesty">project typeface, not a 1550 metal facsimile · ±½-line likeness gate PASS</span>
   <span>text: Estienne 1550 scan-collated (PD) · <a href="index.html">ligature specimen</a> ·
         <a href="../qa-evidence/estienne-scan.jpg">source scan (PD)</a></span>
 </div>
@@ -129,27 +180,27 @@ body.mode-modern { background: #cbb684; }
   <path d="M410 12 c-6 8 6 12 0 20 M404 18 c4 2 8 2 12 0"/>
  </g>
 </svg>
-  <h1 class="title" lang="grc">ΤΟ ΚΑΤΑ ΙΩΑΝΝΗΝ ΑΓΙΟΝ<br>ΕΥ ΑΓΓΕΛΙΟΝ.</h1>
+  <h1 class="title" lang="grc">ΤΟ ΚΑΤΑ ΙΩΑΝΝΗΝ ΑΓΙΟΝ<br>ΕΥΑΓΓΕΛΙΟΝ.</h1>
   <section class="textblock" id="textblock" spellcheck="false">
-<div class="verse" data-verse="1"><span class="vnum" aria-hidden="true">α´</span><aside class="marginal" data-conf="high" title="Κολοσ. α´. Γ´ — confidence high">Κολοσ. α´. Γ´</aside><span class="vtext"><span class="initial" aria-hidden="false">Ε</span><span class="initial-rest">ν ἀρχῇ</span> ἦν ὁ λόγος, καὶ ὁ λόγος ἦν πρὸς τὸν Θεόν, καὶ Θεὸς ἦν ὁ λόγος.</span></div>
-<div class="verse" data-verse="2"><span class="vnum" aria-hidden="true">β´</span><span class="vtext">Οὗτος ἦν ἐν ἀρχῇ πρὸς τὸν Θεόν.</span></div>
-<div class="verse" data-verse="3"><span class="vnum" aria-hidden="true">γ´</span><span class="vtext">Πάντα δι᾽ αὐτοῦ ἐγένετο, καὶ χωρὶς αὐτοῦ ἐγένετο οὐδὲ ἕν. ὃ γέγονεν.</span></div>
-<div class="verse" data-verse="4"><span class="vnum" aria-hidden="true">δ´</span><span class="vtext">Ἐν αὐτῷ ζωὴ ἦν, καὶ ἡ ζωὴ ἦν τὸ φῶς τῶν ἀνθρώπων:</span></div>
-<div class="verse" data-verse="5"><span class="vnum" aria-hidden="true">ε´</span><span class="vtext">καὶ τὸ φῶς ἐν τῇ σκοτίᾳ φαίνει, καὶ ἡ σκοτία αὐτὸ οὐ κατέλαβεν.</span></div>
-<div class="verse" data-verse="6"><span class="vnum" aria-hidden="true">ϛ´</span><aside class="marginal" data-conf="high" title="Ματθ. γ´. Α´ — confidence high">Ματθ. γ´. Α´</aside><span class="vtext">Ἐγένετο ἄνθρωπος ἀπεσταλμένος παρὰ <span class="nom" data-full="Θεοῦ">Θ̄Ῡ</span>, ὄνομα αὐτῷ Ἰωάννης.</span></div>
-<div class="verse" data-verse="7"><span class="vnum" aria-hidden="true">ζ´</span><aside class="marginal" data-conf="low" title="[unclear siglum]. α´. Α´ — confidence low">[unclear siglum]. α´. Α´</aside><aside class="marginal" data-conf="high" title="Λκ. γ´. Α´ — confidence high">Λκ. γ´. Α´</aside><span class="vtext">Οὗτος ἦλθεν εἰς μαρτυρίαν, ἵνα μαρτυρήσῃ περὶ τοῦ φωτός, ἵνα πάντες πιστεύσωσιν δι᾽ αὐτοῦ.</span></div>
-<div class="verse" data-verse="8"><span class="vnum" aria-hidden="true">η´</span><aside class="marginal" data-conf="low" title="[unclear siglum]. θ´. Α´ — confidence low">[unclear siglum]. θ´. Α´</aside><aside class="marginal" data-conf="medium" title="ζ´. ιβ´. Ε´. Η´ — confidence medium">ζ´. ιβ´. Ε´. Η´</aside><span class="vtext">Οὐκ ἦν ἐκεῖνος τὸ φῶς, ἀλλ᾽ ἵνα μαρτυρήσῃ περὶ τοῦ φωτός.</span></div>
-<div class="verse" data-verse="9"><span class="vnum" aria-hidden="true">θ´</span><span class="vtext">Ἦν τὸ φῶς τὸ ἀληθινόν, ὃ φωτίζει πάντα ἄνθρωπον ἐρχόμενον εἰς τὸν κόσμον.</span></div>
-<div class="verse" data-verse="10"><span class="vnum" aria-hidden="true">ι´</span><aside class="marginal" data-conf="low" title="Ε´ἐρ. ιβ´. Λ´ — confidence low">Ε´ἐρ. ιβ´. Λ´</aside><span class="vtext">Ἐν τῷ κόσμῳ ἦν, καὶ ὁ κόσμος δι᾽ αὐτοῦ ἐγένετο, καὶ ὁ κόσμος αὐτὸν οὐκ ἔγνω.</span></div>
-<div class="verse" data-verse="11"><span class="vnum" aria-hidden="true">ια´</span><span class="vtext">Εἰς τὰ ἴδια ἦλθε, καὶ οἱ ἴδιοι αὐτὸν οὐ παρέλαβον.</span></div>
-<div class="verse" data-verse="12"><span class="vnum" aria-hidden="true">ιβ´</span><aside class="marginal" data-conf="high" title="Ματθ. α´. Γ´ — confidence high">Ματθ. α´. Γ´</aside><span class="vtext">Ὅσοι δὲ ἔλαβον αὐτόν, ἔδωκεν αὐτοῖς ἐξουσίαν τέκνα <span class="nom" data-full="Θεοῦ">Θ̄Ῡ</span> γενέσθαι, τοῖς πιστεύουσιν εἰς τὸ ὄνομα αὐτοῦ:</span></div>
-<div class="verse" data-verse="13"><span class="vnum" aria-hidden="true">ιγ´</span><aside class="marginal" data-conf="high" title="Λκ. β´. Δ´ — confidence high">Λκ. β´. Δ´</aside><span class="vtext">Οἳ ἐκ αἵματος οὐδὲ ἐκ θελήματος σαρκός, οὐδὲ ἐκ θελήματος ἀνδρός, ἀλλ᾽ ἐκ <span class="nom" data-full="Θεοῦ">Θ̄Ῡ</span> ἐγεννήθησαν.</span></div>
-<div class="verse" data-verse="14"><span class="vnum" aria-hidden="true">ιδ´</span><aside class="marginal" data-conf="medium" title="Ματθ. ιζ´. Λ´ — confidence medium">Ματθ. ιζ´. Λ´</aside><span class="vtext">Καὶ ὁ λόγος σὰρξ ἐγένετο, καὶ ἐσκήνωσεν ἐν ἡμῖν, (καὶ ἐθεασάμεθα τὴν δόξαν αὐτοῦ, δόξαν ὡς μονογενοῦς παρὰ πατρός,) πλήρης χάριτος καὶ ἀληθείας.</span></div>
-<div class="verse" data-verse="15"><span class="vnum" aria-hidden="true">ιε´</span><aside class="marginal" data-conf="medium" title="β´. πε. α´. Δ´ — confidence medium">β´. πε. α´. Δ´</aside><span class="vtext">Ἰωάννης μαρτυρεῖ περὶ αὐτοῦ, καὶ κέκραγε λέγων, Οὗτος ἦν ὃν εἶπον, Ὁ ὀπίσω μου ἐρχόμενος ἔμπροσθέν μου γέγονεν, ὅτι πρῶτός μου ἦν.</span></div>
-<div class="verse" data-verse="16"><span class="vnum" aria-hidden="true">ιϛ´</span><aside class="marginal" data-conf="high" title="Κολοσ. α´. Γ´ — confidence high">Κολοσ. α´. Γ´</aside><aside class="marginal" data-conf="medium" title="ζ´. β´. Β´ — confidence medium">ζ´. β´. Β´</aside><span class="vtext">Καὶ ἐκ τοῦ πληρώματος αὐτοῦ ἡμεῖς πάντες ἐλάβομεν, καὶ χάριν ἀντὶ χάριτος.</span></div>
-<div class="verse" data-verse="17"><span class="vnum" aria-hidden="true">ιζ´</span><aside class="marginal" data-conf="medium" title="Κσφ. ε´. Ε´ — confidence medium">Κσφ. ε´. Ε´</aside><span class="vtext">ὅτι ὁ νόμος διὰ Μωσέως ἐδόθη, ἡ χάρις καὶ ἡ ἀλήθεια διὰ <span class="nom" data-full="Ἰησοῦ">ῙῩ</span> <span class="nom" data-full="Χριστοῦ">Χ̄Ῡ</span> ἐγένετο.</span></div>
-<div class="verse" data-verse="18"><span class="vnum" aria-hidden="true">ιη´</span><aside class="marginal" data-conf="medium" title="α´. ιω´. η´. Γ´ — confidence medium">α´. ιω´. η´. Γ´</aside><aside class="marginal" data-conf="low" title="α´. ιμ´. ε´. Δ´ — confidence low">α´. ιμ´. ε´. Δ´</aside><span class="vtext">Θεὸν οὐδεὶς ἑώρακεν πώποτε· ὁ μονογενὴς υἱός, ὁ ὢν εἰς τὸν κόλπον τοῦ πατρός, ἐκεῖνος ἐξηγήσατο.</span></div>
-<div class="verse" data-verse="19"><span class="vnum" aria-hidden="true">ιθ´</span><aside class="marginal" data-conf="high" title="Ματθ. γ´. Α´ — confidence high">Ματθ. γ´. Α´</aside><aside class="marginal" data-conf="medium" title="[unclear siglum]. α´. Α´ — confidence medium">[unclear siglum]. α´. Α´</aside><aside class="marginal" data-conf="high" title="Λκ. γ´. Δ´ — confidence high">Λκ. γ´. Δ´</aside><span class="vtext"><span title="attested to here on fol. 161">Καὶ αὕτη ἐστὶν ἡ μαρτυρία τοῦ Ἰωάννου, ὅτε</span><span class="pagebreak-tail" title="continues on fol. 162; supplied from WH"></span></span></div>
+<div class="verse" data-verse="1"><span class="vnum" aria-hidden="true">α´</span><aside class="marginal" data-conf="high" title="Κολοσ. α´. Γ´ — confidence high">Κολοσ. α´. Γ´</aside><span class="vtext"><span class="initial" aria-hidden="false">Ε</span><span class="initial-rest">ν ἀρχῇ</span> ἦν ὁ λόγος, καὶ ὁ λόγος ἦν πρὸς τὸν Θεόν, καὶ Θεὸς ἦν ὁ λόγος.</span></div>
+<div class="verse" data-verse="2"><span class="vnum" aria-hidden="true">β´</span><span class="vtext">Οὗτος ἦν ἐν ἀρχῇ πρὸς τὸν Θεόν.</span></div>
+<div class="verse" data-verse="3"><span class="vnum" aria-hidden="true">γ´</span><span class="vtext">Πάντα δι᾽ αὐτοῦ ἐγένετο, καὶ χωρὶς αὐτοῦ ἐγένετο οὐδὲ ἕν. ὃ γέγονεν.</span></div>
+<div class="verse" data-verse="4"><span class="vnum" aria-hidden="true">δ´</span><span class="vtext">Ἐν αὐτῷ ζωὴ ἦν, καὶ ἡ ζωὴ ἦν τὸ φῶς τῶν ἀνθρώπων:</span></div>
+<div class="verse" data-verse="5"><span class="vnum" aria-hidden="true">ε´</span><span class="vtext">καὶ τὸ φῶς ἐν τῇ σκοτίᾳ φαίνει, καὶ ἡ σκοτία αὐτὸ οὐ κατέλαβεν.</span></div>
+<div class="verse" data-verse="6"><span class="vnum" aria-hidden="true">ϛ´</span><aside class="marginal" data-conf="high" title="Ματθ. γ´. Α´ — confidence high">Ματθ. γ´. Α´</aside><span class="vtext">Ἐγένετο ἄνθρωπος ἀπεσταλμένος παρὰ <span class="nom" data-full="Θεοῦ">Θ̄Ῡ</span>, ὄνομα αὐτῷ Ἰωάννης.</span></div>
+<div class="verse" data-verse="7"><span class="vnum" aria-hidden="true">ζ´</span><aside class="marginal" data-conf="low" title="[unclear siglum]. α´. Α´ — confidence low">[unclear siglum]. α´. Α´</aside><aside class="marginal" data-conf="high" title="Λκ. γ´. Α´ — confidence high">Λκ. γ´. Α´</aside><span class="vtext">Οὗτος ἦλθεν εἰς μαρτυρίαν, ἵνα μαρτυρήσῃ περὶ τοῦ φωτός, ἵνα πάντες πιστεύσωσιν δι᾽ αὐτοῦ.</span></div>
+<div class="verse" data-verse="8"><span class="vnum" aria-hidden="true">η´</span><aside class="marginal" data-conf="low" title="[unclear siglum]. θ´. Α´ — confidence low">[unclear siglum]. θ´. Α´</aside><aside class="marginal" data-conf="medium" title="ζ´. ιβ´. Ε´. Η´ — confidence medium">ζ´. ιβ´. Ε´. Η´</aside><span class="vtext">Οὐκ ἦν ἐκεῖνος τὸ φῶς, ἀλλ᾽ ἵνα μαρτυρήσῃ περὶ τοῦ φωτός.</span></div>
+<div class="verse" data-verse="9"><span class="vnum" aria-hidden="true">θ´</span><span class="vtext">Ἦν τὸ φῶς τὸ ἀληθινόν, ὃ φωτίζει πάντα ἄνθρωπον ἐρχόμενον εἰς τὸν κόσμον.</span></div>
+<div class="verse" data-verse="10"><span class="vnum" aria-hidden="true">ι´</span><aside class="marginal" data-conf="low" title="Ε´ἐρ. ιβ´. Λ´ — confidence low">Ε´ἐρ. ιβ´. Λ´</aside><span class="vtext">Ἐν τῷ κόσμῳ ἦν, καὶ ὁ κόσμος δι᾽ αὐτοῦ ἐγένετο, καὶ ὁ κόσμος αὐτὸν οὐκ ἔγνω.</span></div>
+<div class="verse" data-verse="11"><span class="vnum" aria-hidden="true">ια´</span><span class="vtext">Εἰς τὰ ἴδια ἦλθε, καὶ οἱ ἴδιοι αὐτὸν οὐ παρέλαβον.</span></div>
+<div class="verse" data-verse="12"><span class="vnum" aria-hidden="true">ιβ´</span><aside class="marginal" data-conf="high" title="Ματθ. α´. Γ´ — confidence high">Ματθ. α´. Γ´</aside><span class="vtext">Ὅσοι δὲ ἔλαβον αὐτόν, ἔδωκεν αὐτοῖς ἐξουσίαν τέκνα <span class="nom" data-full="Θεοῦ">Θ̄Ῡ</span> γενέσθαι, τοῖς πιστεύουσιν εἰς τὸ ὄνομα αὐτοῦ:</span></div>
+<div class="verse" data-verse="13"><span class="vnum" aria-hidden="true">ιγ´</span><aside class="marginal" data-conf="high" title="Λκ. β´. Δ´ — confidence high">Λκ. β´. Δ´</aside><span class="vtext">Οἳ ἐκ αἵματος οὐδὲ ἐκ θελήματος σαρκός, οὐδὲ ἐκ θελήματος ἀνδρός, ἀλλ᾽ ἐκ <span class="nom" data-full="Θεοῦ">Θ̄Ῡ</span> ἐγεννήθησαν.</span></div>
+<div class="verse" data-verse="14"><span class="vnum" aria-hidden="true">ιδ´</span><aside class="marginal" data-conf="medium" title="Ματθ. ιζ´. Λ´ — confidence medium">Ματθ. ιζ´. Λ´</aside><span class="vtext">Καὶ ὁ λόγος σὰρξ ἐγένετο, καὶ ἐσκήνωσεν ἐν ἡμῖν, (καὶ ἐθεασάμεθα τὴν δόξαν αὐτοῦ, δόξαν ὡς μονογενοῦς παρὰ πατρός,) πλήρης χάριτος καὶ ἀληθείας.</span></div>
+<div class="verse" data-verse="15"><span class="vnum" aria-hidden="true">ιε´</span><aside class="marginal" data-conf="medium" title="β´. πε. α´. Δ´ — confidence medium">β´. πε. α´. Δ´</aside><span class="vtext">Ἰωάννης μαρτυρεῖ περὶ αὐτοῦ, καὶ κέκραγε λέγων, Οὗτος ἦν ὃν εἶπον, Ὁ ὀπίσω μου ἐρχόμενος ἔμπροσθέν μου γέγονεν, ὅτι πρῶτός μου ἦν.</span></div>
+<div class="verse" data-verse="16"><span class="vnum" aria-hidden="true">ιϛ´</span><aside class="marginal" data-conf="high" title="Κολοσ. α´. Γ´ — confidence high">Κολοσ. α´. Γ´</aside><aside class="marginal" data-conf="medium" title="ζ´. β´. Β´ — confidence medium">ζ´. β´. Β´</aside><span class="vtext">Καὶ ἐκ τοῦ πληρώματος αὐτοῦ ἡμεῖς πάντες ἐλάβομεν, καὶ χάριν ἀντὶ χάριτος.</span></div>
+<div class="verse" data-verse="17"><span class="vnum" aria-hidden="true">ιζ´</span><aside class="marginal" data-conf="medium" title="Κσφ. ε´. Ε´ — confidence medium">Κσφ. ε´. Ε´</aside><span class="vtext">ὅτι ὁ νόμος διὰ Μωσέως ἐδόθη, ἡ χάρις καὶ ἡ ἀλήθεια διὰ <span class="nom" data-full="Ἰησοῦ">ῙῩ</span> <span class="nom" data-full="Χριστοῦ">Χ̄Ῡ</span> ἐγένετο.</span></div>
+<div class="verse" data-verse="18"><span class="vnum" aria-hidden="true">ιη´</span><aside class="marginal" data-conf="medium" title="α´. ιω´. η´. Γ´ — confidence medium">α´. ιω´. η´. Γ´</aside><aside class="marginal" data-conf="low" title="α´. ιμ´. ε´. Δ´ — confidence low">α´. ιμ´. ε´. Δ´</aside><span class="vtext">Θεὸν οὐδεὶς ἑώρακεν πώποτε· ὁ μονογενὴς υἱός, ὁ ὢν εἰς τὸν κόλπον τοῦ πατρός, ἐκεῖνος ἐξηγήσατο.</span></div>
+<div class="verse" data-verse="19"><span class="vnum" aria-hidden="true">ιθ´</span><aside class="marginal" data-conf="high" title="Ματθ. γ´. Α´ — confidence high">Ματθ. γ´. Α´</aside><aside class="marginal" data-conf="medium" title="[unclear siglum]. α´. Α´ — confidence medium">[unclear siglum]. α´. Α´</aside><aside class="marginal" data-conf="high" title="Λκ. γ´. Δ´ — confidence high">Λκ. γ´. Δ´</aside><span class="vtext"><span title="attested to here on fol. 161">Καὶ αὕτη ἐστὶν ἡ μαρτυρία τοῦ Ἰωάννου, ὅτε</span><span class="pagebreak-tail" title="continues on fol. 162; supplied from WH"></span></span></div>
   </section>
   <div class="endmark" aria-hidden="true" title="end-of-page mark attested below the last line (right side)">l. i.</div>
 </main>

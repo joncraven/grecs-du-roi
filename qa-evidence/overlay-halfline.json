@@ -1,1 +1,1 @@
-{"worst_px": 26.28267267831427, "half_line_px": 15.6625, "render_lines": 36, "scan_lines": 21, "verdict": "FAIL"}
+{"worst_px": 0.0, "half_line_px": 15.0, "render_lines": 27, "scan_lines": 27, "verdict": "PASS", "page": "/Volumes/RAID10/Projects/grecs-du-roi/src/estienne-john1.html", "seg": "peaks", "continuous": true}

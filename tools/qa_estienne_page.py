@@ -35,7 +35,8 @@ with sync_playwright() as p:
         # t_8e2d4b30: the folio's attested nomina are Υ-final (ΘΥ/ΧΥ/ΙΥ);
         # accept either contraction family as "letters survive paste".
         print(name, "| PUA chars:", len(pua),
-              "| John1:1 present:", "ἦν ὁ λόγος" in txt,
+              # NFC before the literal: flagship ships NFD text (P6b t_a0cc572f)
+              "| John1:1 present:", "ἦν ὁ λόγος" in unicodedata.normalize("NFC", txt),
               "| nomina letters in copy:", any(f in stripped for f in ("ΘΥ", "ΘΣ", "ΧΥ")))
         b.close()
 print("shots done")

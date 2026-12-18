@@ -55,7 +55,8 @@ def run(name, launch):
 
         fam_roi = page.evaluate(
             "getComputedStyle(document.querySelector('.vtext')).fontFamily")
-        if "GrecsRoi Greek Cursive" not in fam_roi:
+        # P6b swap (t_a0cc572f): roi mode is the GrecsDuRoi revival face.
+        if "GrecsDuRoi" not in fam_roi:
             fails.append(f"roi mode family wrong: {fam_roi}")
 
         text_before = page.evaluate(

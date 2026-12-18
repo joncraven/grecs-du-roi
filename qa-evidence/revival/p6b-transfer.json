@@ -1,0 +1,18 @@
+{
+ "html_bytes": 18729,
+ "html_gzip_bytes": 6429,
+ "html_sha256": "2ae085b65c4eaefa4155124866747a3a421008a2d6f5384ce6c9712d71d9c29c",
+ "font_file": "grecs-du-roi.woff2",
+ "cache_bust": "30136d27eae0",
+ "font_bytes": 15552,
+ "font_sha256": "30136d27eae053b1696b7a57a44aba2d65224fc8c5673f7f0fe7d74aad8994aa",
+ "fonts_fetched_on_default_load": {
+  "estienne-john1.html": 18729,
+  "grecs-du-roi.woff2?v=30136d27eae0": 15552,
+  "cardo-polytonic.woff2": 56872
+ },
+ "total_transfer_bytes": 21981,
+ "budget_bytes": 200000,
+ "within_budget": true,
+ "note": "CSS/JS are inline in the flagship HTML (no separate requests); Cardo Polytonic woff2 (56,872 B) is a @font-face fallback that fetches only for cps the subset lacks (none in John 1 \u2014 verified fonts.check)."
+}
